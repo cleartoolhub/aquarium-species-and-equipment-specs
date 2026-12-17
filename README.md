@@ -1,0 +1,62 @@
+# Aquarium Species Husbandry Baselines & Commercial Equipment Specs
+
+Clean-room, zero-scraped-copy reference datasets covering **289 aquarium species (141 saltwater, 147 freshwater, 1 brackish)** and **104 commercial aquarium equipment & standard tank specs (30 commercial tank footprints + filters, protein skimmers, heaters, lights, and wavemakers)**.
+
+> **Interactive 3D Stocking & Compatibility Simulator:** Want automated bioload calculations, territorial & predation conflict checks, coral reef-safety audits, and 3D swim-zone previews? Use **[TankScale](https://tank.cleartoolhub.com)** ([Technical Dossier](https://cleartoolhub.com/workbenches/tankscale/)).
+
+## Dataset Inventory
+
+| File | Records | Format | Contents |
+| --- | :---: | :---: | --- |
+| `data/species.json` / `.csv` | 289 | JSON + CSV | Scientific name, family, adult length, minimum tank volume & horizontal swim length, temperature/pH/salinity/GH ranges, schooling minimums, reef-safety ratings, and stocking order tiers |
+| `data/equipment.json` / `.csv` | 104 | JSON + CSV | Official manufacturer flow rates (GPH), tank gallon ratings, heavy-bioload skimmer ratings, and exact L x W x H dimensions for 30 standard commercial aquariums |
+
+## Benchmark Preview: Species Husbandry & Reef-Safety Baselines
+
+| Common Name | Scientific Name | Water | Adult (in) | Min Gal / Len (in) | Temp (F) | Reef Safe | Tier |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ocellaris Clownfish | Amphiprion ocellaris | saltwater | 3 | 20g / 20" | 74-80 | safe | Tier 2 |
+| Yellow Tang | Zebrasoma flavescens | saltwater | 8 | 100g / 48" | 75-80 | safe | Tier 4 |
+| Blue Hippo Tang | Paracanthurus hepatus | saltwater | 12 | 180g / 72" | 75-80 | safe | Tier 4 |
+| Flame Angelfish | Centropyge loricula | saltwater | 4 | 55g / 36" | 74-80 | caution | Tier 3 |
+| Neon Tetra | Paracheirodon innesi | freshwater | 1.5 | 10g / 20" | 70-78 | na | Tier 1 |
+| Oscar Cichlid | Astronotus ocellatus | freshwater | 14 | 75g / 48" | 74-81 | na | Tier 4 |
+| Otocinclus Dwarf Catfish | Otocinclus vittatus | freshwater | 1.75 | 10g / 20" | 72-79 | na | Tier 3 |
+| Amano Algae-Eating Shrimp | Caridina multidentata | freshwater | 2 | 10g / 16" | 65-79 | na | Tier 1 |
+
+## Benchmark Preview: Commercial Tank Dimensions
+
+| Brand & Model | Gallons | Length (in) | Width (in) | Height (in) | Source |
+| --- | --- | --- | --- | --- | --- |
+| Aqueon 5.5 Gallon Standard Glass | 5.5 | 16 | 8.4 | 10.5 | Aqueon standard aquarium chart (16.19 x 8.38 x 10.5 in) |
+| Aqueon 10 Gallon Standard Glass | 10 | 20.25 | 10.5 | 12.5 | Aqueon standard aquarium chart (20.25 x 10.5 x 12.56 in) |
+| Aqueon 15 Gallon Standard Glass | 15 | 24.25 | 12.5 | 12.75 | Aqueon standard aquarium chart (24.25 x 12.5 x 12.75 in) |
+| Aqueon 20 Gallon High Standard | 20 | 24 | 12 | 16 | Aqueon standard aquarium chart (24.25 x 12.5 x 16.75 in nominal 24x12x16) |
+| Aqueon 20 Gallon Long Standard | 20 | 30 | 12 | 12 | Aqueon standard aquarium chart (30.25 x 12.5 x 12.75 in nominal 30x12x12) |
+| Aqueon 29 Gallon Standard Glass | 29 | 30.25 | 12.5 | 18.75 | Aqueon standard aquarium chart (30.25 x 12.5 x 18.75 in) |
+| Coralife LED BioCube 32 AIO | 32 | 20.25 | 21.88 | 21.5 | Coralife BioCube 32 official specs (20.25 x 21.875 x 21.5 in) |
+| Aqueon 40 Gallon Breeder | 40 | 36 | 18 | 16 | Aqueon standard aquarium chart (36.19 x 18.25 x 16.94 in nominal 36x18x16) |
+
+## Quick Start
+
+```bash
+npm test
+```
+
+```python
+import pandas as pd
+sp = pd.read_csv("data/species.csv")
+tangs = sp[sp["family"] == "Acanthuridae"][["commonName", "minTankGallons", "minTankLengthInches", "stockingOrderTier"]]
+print(tangs.to_string(index=False))
+```
+
+## Husbandry Disclaimer
+
+Biological temperament varies by individual animal, aquascape cover, feeding schedule, and tank maturity. Minimum tank volumes and horizontal swim lengths reflect conservative long-term welfare consensus rather than short-term juvenile holding.
+
+## Report a Taxonomic or Husbandry Correction
+
+Reefers and freshwater aquarists can open a structured **[Data Correction Issue](https://github.com/cleartoolhub/aquarium-species-and-equipment-specs/issues/new/choose)** citing FishBase, manufacturer datasheets, or documented husbandry consensus.
+
+---
+Maintained by **[ClearToolHub](https://cleartoolhub.com)** | Live 3D Stocking Simulator: **[https://tank.cleartoolhub.com](https://tank.cleartoolhub.com)**

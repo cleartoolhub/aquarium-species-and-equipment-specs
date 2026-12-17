@@ -1,0 +1,105 @@
+id,brand,model,category,waterTypes,flowGph,ratedTankMinGal,ratedTankMaxGal,heavyBioloadGal,lengthIn,widthIn,heightIn,gallons,specSource
+aquaclear-20,Fluval,AquaClear 20 Power Filter,hob,freshwater; saltwater,100,5,20,15,,,,,"Fluval AquaClear official datasheet (100 GPH max, 5-20 gal)"
+aquaclear-30,Fluval,AquaClear 30 Power Filter,hob,freshwater; saltwater,150,10,30,22,,,,,"Fluval AquaClear official datasheet (150 GPH max, 10-30 gal)"
+aquaclear-50,Fluval,AquaClear 50 Power Filter,hob,freshwater; saltwater,200,20,50,35,,,,,"Fluval AquaClear official datasheet (200 GPH max, 20-50 gal)"
+aquaclear-70,Fluval,AquaClear 70 Power Filter,hob,freshwater; saltwater,300,40,70,52,,,,,"Fluval AquaClear official datasheet (300 GPH max, 40-70 gal)"
+aquaclear-110,Fluval,AquaClear 110 Power Filter,hob,freshwater; saltwater,500,60,110,80,,,,,"Fluval AquaClear official datasheet (500 GPH max, 60-110 gal)"
+seachem-tidal-35,Seachem,Tidal 35 Power Filter,hob,freshwater; saltwater,130,10,35,25,,,,,"Seachem Tidal official specs (130 GPH / 500 LPH, up to 35 gal, 0.7L media)"
+seachem-tidal-55,Seachem,Tidal 55 Power Filter,hob,freshwater; saltwater,250,20,55,40,,,,,"Seachem Tidal official specs (250 GPH / 1000 LPH, up to 55 gal, 1.2L media)"
+seachem-tidal-75,Seachem,Tidal 75 Power Filter,hob,freshwater; saltwater,350,40,75,58,,,,,"Seachem Tidal official specs (350 GPH / 1500 LPH, up to 75 gal, 1.9L media)"
+seachem-tidal-110,Seachem,Tidal 110 Power Filter,hob,freshwater; saltwater,450,55,110,85,,,,,"Seachem Tidal official specs (450 GPH / 2000 LPH, up to 110 gal, 3.2L media)"
+fluval-107,Fluval,107 Performance Canister Filter,canister,freshwater; saltwater,145,10,30,25,,,,,"Fluval 07 official datasheet (145 GPH / 550 LPH, 10-30 gal, 10W)"
+fluval-207,Fluval,207 Performance Canister Filter,canister,freshwater; saltwater,206,20,45,38,,,,,"Fluval 07 official datasheet (206 GPH / 780 LPH, 20-45 gal, 10W)"
+fluval-307,Fluval,307 Performance Canister Filter,canister,freshwater; saltwater,303,40,70,55,,,,,"Fluval 07 official datasheet (303 GPH / 1150 LPH, 40-70 gal, 16W)"
+fluval-407,Fluval,407 Performance Canister Filter,canister,freshwater; saltwater,383,50,100,80,,,,,"Fluval 07 official datasheet (383 GPH / 1450 LPH, 50-100 gal, 23W)"
+fluval-fx4,Fluval,FX4 High Performance Canister Filter,canister,freshwater; saltwater,700,75,250,175,,,,,"Fluval FX official datasheet (700 GPH pump / 450 GPH loaded, up to 250 gal, 30W)"
+fluval-fx6,Fluval,FX6 High Performance Canister Filter,canister,freshwater; saltwater,925,125,400,275,,,,,"Fluval FX official datasheet (925 GPH pump / 563 GPH loaded, up to 400 gal, 43W)"
+eheim-classic-2213,Eheim,Classic 250 (2213) Canister Filter,canister,freshwater; saltwater,116,15,62,40,,,,,"Eheim Classic datasheet (440 LPH / ~116 GPH, up to 62 gal, 8W)"
+eheim-classic-2215,Eheim,Classic 350 (2215) Canister Filter,canister,freshwater; saltwater,164,30,92,60,,,,,"Eheim Classic datasheet (620 LPH / 164 GPH, up to 92 gal, 15W)"
+eheim-classic-2217,Eheim,Classic 600 (2217) Canister Filter,canister,freshwater; saltwater,264,55,158,100,,,,,"Eheim Classic datasheet (1000 LPH / 264 GPH, up to 158 gal, 20W)"
+eheim-pro4-250,Eheim,Professionel 4+ 250 Canister Filter,canister,freshwater; saltwater,250,25,65,50,,,,,"Eheim Pro 4+ official specs (950 LPH / 250 GPH, up to 65 gal, 12W)"
+eheim-pro4-350,Eheim,Professionel 4+ 350 Canister Filter,canister,freshwater; saltwater,277,45,92,70,,,,,"Eheim Pro 4+ official specs (1050 LPH / 277 GPH, up to 92 gal, 16W)"
+eheim-pro4-600,Eheim,Professionel 4+ 600 Canister Filter,canister,freshwater; saltwater,330,65,158,115,,,,,"Eheim Pro 4+ official specs (1250 LPH / 330 GPH, up to 158 gal, 16W)"
+oase-biomaster-thermo-250,Oase,BioMaster Thermo 250 Canister,canister,freshwater; saltwater,238,20,70,50,,,,,"Oase official specs (900 LPH / 238 GPH, up to 70 gal, integrated 150W heater)"
+oase-biomaster-thermo-350,Oase,BioMaster Thermo 350 Canister,canister,freshwater; saltwater,290,40,90,70,,,,,"Oase official specs (1100 LPH / 290 GPH, up to 90 gal, integrated 200W heater)"
+oase-biomaster-thermo-600,Oase,BioMaster Thermo 600 Canister,canister,freshwater; saltwater,330,65,160,115,,,,,"Oase official specs (1250 LPH / 330 GPH, up to 160 gal, integrated 300W heater)"
+sponge-filter-nano-10,Aquarium Co-Op,Coarse Sponge Filter Small (10g),sponge,freshwater,40,5,15,10,,,,,Air-driven coarse bio-sponge filter spec (~10-15 gal low-flow nano/shrimp)
+sponge-filter-medium-20,Aquarium Co-Op,Coarse Sponge Filter Medium (20g),sponge,freshwater,65,10,29,20,,,,,Air-driven coarse bio-sponge filter spec (20-29 gal fry/betta/shrimp)
+sponge-filter-large-40,Aquarium Co-Op,Coarse Sponge Filter Large (40g+),sponge,freshwater,95,29,55,35,,,,,Air-driven coarse bio-sponge filter spec (40-55 gal biological filtration)
+fluval-u4-internal,Fluval,U4 Underwater Internal Filter,internal,freshwater; saltwater,260,34,65,45,,,,,"Fluval U-Series official specs (260 GPH / 1000 LPH, 34-65 gal, 3-stage)"
+reef-octopus-classic-110int,Reef Octopus,"Classic 110INT 4"" In-Sump Skimmer",skimmer,saltwater,180,30,130,60,,,,,"CoralVue/Reef Octopus specs (Heavy 60g / Medium 90g / Light 130g, Aquatrance 1000s)"
+reef-octopus-classic-150int,Reef Octopus,"Classic 150INT 6"" In-Sump Skimmer",skimmer,saltwater,320,65,210,115,,,,,"CoralVue/Reef Octopus specs (Heavy 110-120g / Med 150g / Light 210g, Aquatrance 2000s)"
+reef-octopus-classic-1000hob,Reef Octopus,Classic 1000HOB Hang-On-Back Skimmer,skimmer,saltwater,160,25,100,60,,,,,"CoralVue/Reef Octopus specs (Heavy 60g / Med 80g / Light 130g, Aquatrance 1000s, sumpless)"
+reef-octopus-classic-2000hob,Reef Octopus,Classic 2000HOB Hang-On-Back Skimmer,skimmer,saltwater,240,40,125,80,,,,,"CoralVue/Reef Octopus specs (Heavy 80g / Med 100g / Light 125g, Aquatrance 2000s)"
+reef-octopus-essence-s130,Reef Octopus,"eSsence S-130 5"" Internal Skimmer",skimmer,saltwater,210,40,160,75,,,,,"CoralVue specs (Heavy 75g / Med 120g / Light 160g, Aquatrance 1800s, 16-step valve)"
+reef-octopus-regal-150sss,Reef Octopus,"Regal 150SSS 6"" Space Saver DC Skimmer",skimmer,saltwater,340,75,210,100,,,,,"CoralVue specs (Heavy 100g / Med 160g / Light 210g, VarioS-2S controllable DC pump)"
+reef-octopus-regal-200int,Reef Octopus,"Regal 200INT 8"" DC In-Sump Skimmer",skimmer,saltwater,480,125,400,180,,,,,"CoralVue specs (Heavy 180g / Med 250g / Light 400g, VarioS-4S DC pinwheel)"
+bubble-magus-curve-5,Bubble Magus,Curve 5 In-Sump Protein Skimmer,skimmer,saltwater,165,30,120,55,,,,,"BRS/Bubble Magus specs (Heavy 55g / Med 90g / Light 120g, SP1000 8W, 300 LPH air)"
+bubble-magus-curve-7,Bubble Magus,Curve 7 In-Sump Protein Skimmer,skimmer,saltwater,260,60,180,90,,,,,"BRS/Bubble Magus specs (Heavy 90g / Med 125g / Light 180g, SP2000 16W, 520 LPH air)"
+bubble-magus-curve-9,Bubble Magus,Curve 9 In-Sump Protein Skimmer,skimmer,saltwater,390,100,240,130,,,,,"BRS/Bubble Magus specs (Heavy 125-130g / Med 180g / Light 240g, SP4000, 900 LPH air)"
+tunze-comline-doc-9001,Tunze,Comline DOC Skimmer 9001,skimmer,saltwater,80,5,37,16,,,,,"Tunze official specs (5-37 gal, SPS/heavy reef 16 gal, 2.5W, 100 LPH air)"
+tunze-comline-doc-9004,Tunze,Comline DOC Skimmer 9004,skimmer,saltwater,135,15,65,35,,,,,"Tunze official specs (15-65 gal, SPS/heavy ~35 gal, 4W, 150 LPH air)"
+tunze-comline-doc-9012,Tunze,Comline DOC Skimmer 9012 DC,skimmer,saltwater,280,55,250,110,,,,,"Tunze official specs (55-317 gal light / ~110 gal heavy reef, 450 LPH air)"
+nyos-quantum-120,Nyos,Quantum 120 Protein Skimmer,skimmer,saltwater,230,30,125,65,,,,,"Nyos official specs (Mixed/Heavy 65g / Light 125g, Quantum 1.0 8W, 500 LPH air)"
+nyos-quantum-160,Nyos,Quantum 160 Protein Skimmer,skimmer,saltwater,360,65,250,130,,,,,"Nyos official specs (Mixed/Heavy 130g / Light 250g, Quantum 3.0 18W, 850 LPH air)"
+red-sea-rsk-300,Red Sea,REEFER Skimmer RSK 300,skimmer,saltwater,265,40,160,75,,,,,"Red Sea official specs (SPS/Heavy 75-80g / Mixed 160g, Sicce PSK-600, 500 LPH air)"
+red-sea-rsk-600,Red Sea,REEFER Skimmer RSK 600,skimmer,saltwater,400,90,320,155,,,,,"Red Sea official specs (SPS/Heavy 150-160g / Mixed 320g, Sicce PSK-1000, 750 LPH air)"
+icecap-k1-nano,IceCap,K1 Nano Protein Skimmer,skimmer,saltwater,55,5,30,12,,,,,"CoralVue/IceCap specs (Heavy 10-12g / Med 20g / Light 30g, DCair 200 5W, 100 LPH air)"
+icecap-k2-120,IceCap,K2-120 In-Sump Protein Skimmer,skimmer,saltwater,195,35,100,60,,,,,"CoralVue/IceCap specs (Up to 100g / Heavy ~60g, Sicce PSK-200 10W, 400 LPH air)"
+im-nuvoskim-dc-desktop,Innovative Marine,NuvoSkim DC Desktop AIO Skimmer,skimmer,saltwater,75,10,25,18,,,,,"Innovative Marine official specs (Up to 25g AIO tanks, controllable DC needlewheel)"
+im-nuvoskim-dc-midsize,Innovative Marine,NuvoSkim DC Midsize AIO Skimmer,skimmer,saltwater,130,25,50,38,,,,,"Innovative Marine official specs (Up to 50g AIO tanks, controllable DC needlewheel)"
+sicce-syncra-silent-2,Sicce,Syncra Silent 2.0 Return Pump,sump_return,freshwater; saltwater,568,30,75,55,,,,,"Sicce official specs (568 GPH / 2150 LPH, 6.5 ft max head, 35W)"
+sicce-syncra-silent-3,Sicce,Syncra Silent 3.0 Return Pump,sump_return,freshwater; saltwater,714,55,125,90,,,,,"Sicce official specs (714 GPH / 2700 LPH, 9.9 ft max head, 48W)"
+ecotech-vectra-s2,EcoTech Marine,Vectra S2 DC Return Pump,sump_return,saltwater,1400,75,180,140,,,,,"EcoTech Marine official specs (1400 GPH max, 11.5 ft head, 55W Mobius DC)"
+tank-5g-standard,Aqueon,5.5 Gallon Standard Glass,tank_preset,freshwater; saltwater,,5,5,,16,8.4,10.5,5.5,Aqueon standard aquarium chart (16.19 x 8.38 x 10.5 in)
+tank-10g-standard,Aqueon,10 Gallon Standard Glass,tank_preset,freshwater; saltwater,,10,10,,20.25,10.5,12.5,10,Aqueon standard aquarium chart (20.25 x 10.5 x 12.56 in)
+tank-15g-standard,Aqueon,15 Gallon Standard Glass,tank_preset,freshwater; saltwater,,15,15,,24.25,12.5,12.75,15,Aqueon standard aquarium chart (24.25 x 12.5 x 12.75 in)
+tank-20g-high,Aqueon,20 Gallon High Standard,tank_preset,freshwater; saltwater,,20,20,,24,12,16,20,Aqueon standard aquarium chart (24.25 x 12.5 x 16.75 in nominal 24x12x16)
+tank-20g-long,Aqueon,20 Gallon Long Standard,tank_preset,freshwater; saltwater,,20,20,,30,12,12,20,Aqueon standard aquarium chart (30.25 x 12.5 x 12.75 in nominal 30x12x12)
+tank-29g-standard,Aqueon,29 Gallon Standard Glass,tank_preset,freshwater; saltwater,,29,29,,30.25,12.5,18.75,29,Aqueon standard aquarium chart (30.25 x 12.5 x 18.75 in)
+tank-biocube-32,Coralife,LED BioCube 32 AIO,tank_preset,freshwater; saltwater,,32,32,,20.25,21.88,21.5,32,Coralife BioCube 32 official specs (20.25 x 21.875 x 21.5 in)
+tank-40g-breeder,Aqueon,40 Gallon Breeder,tank_preset,freshwater; saltwater,,40,40,,36,18,16,40,Aqueon standard aquarium chart (36.19 x 18.25 x 16.94 in nominal 36x18x16)
+tank-55g-standard,Aqueon,55 Gallon Standard Glass,tank_preset,freshwater; saltwater,,55,55,,48,13,21,55,Aqueon standard aquarium chart (48.25 x 12.75 x 21 in)
+tank-75g-standard,Aqueon,75 Gallon Standard Glass,tank_preset,freshwater; saltwater,,75,75,,48,18,21,75,Aqueon standard aquarium chart (48.5 x 18.5 x 21.13 in)
+tank-90g-standard,Aqueon,90 Gallon Standard Glass,tank_preset,freshwater; saltwater,,90,90,,48.5,18.5,25.1,90,Aqueon standard aquarium chart (48.5 x 18.5 x 25.13 in)
+tank-120g-standard,Aqueon,120 Gallon Standard Wide,tank_preset,freshwater; saltwater,,120,120,,48.5,24.5,25.5,120,Aqueon standard aquarium chart (48.5 x 24.5 x 25.5 in)
+tank-125g-standard,Aqueon,125 Gallon 6-Foot Standard,tank_preset,freshwater; saltwater,,125,125,,72,18,22,125,Aqueon standard aquarium chart (72.5 x 18.5 x 23.38 in nominal 72x18x22)
+tank-180g-standard,Aqueon,180 Gallon 6-Foot Reef Ready,tank_preset,freshwater; saltwater,,180,180,,72,24,24,180,Aqueon standard aquarium chart (72.5 x 24.5 x 25.63 in nominal 72x24x24)
+red-sea-reefer-170,Red Sea,REEFER 170 G2+ System,tank_preset,saltwater,,44,44,,24,20,20,44,"Red Sea Reefer 170 specs (24x20x20 in display, 34g display / 44g total system)"
+red-sea-reefer-250,Red Sea,REEFER 250 G2+ System,tank_preset,saltwater,,65,65,,35.5,20,21,65,"Red Sea Reefer 250 specs (35.5x20x21 in display, 54g display / 65g total)"
+red-sea-reefer-350,Red Sea,REEFER 350 G2+ System,tank_preset,saltwater,,91,91,,47,20,21,91,"Red Sea Reefer 350 specs (47x20x21 in display, 73g display / 91g total)"
+red-sea-reefer-425,Red Sea,REEFER XL 425 G2+ System,tank_preset,saltwater,,112,112,,47,22.6,22,112,"Red Sea Reefer XL 425 specs (47x22.6x22 in display, 88g display / 112g total)"
+red-sea-reefer-525,Red Sea,REEFER XL 525 G2+ System,tank_preset,saltwater,,139,139,,59,22.6,22,139,"Red Sea Reefer XL 525 specs (59x22.6x22 in display, 108g display / 139g total)"
+red-sea-reefer-625,Red Sea,REEFER XXL 625 G2+ System,tank_preset,saltwater,,165,165,,59,25.6,23.6,165,"Red Sea Reefer XXL 625 specs (59x25.6x23.6 in display, 133g display / 165g total)"
+waterbox-marine-x-60-2,Waterbox,MARINE X 60.2 Reef System,tank_preset,saltwater,,55,55,,23.6,19.7,19.7,55,"Waterbox Marine X 60.2 specs (23.6x19.7x19.7 in display, 36g display / 55g total)"
+waterbox-marine-x-90-3,Waterbox,MARINE X 90.3 Reef System,tank_preset,saltwater,,90,90,,35.4,19.7,21.7,90,"Waterbox Marine X 90.3 specs (35.4x19.7x21.7 in display, 60g display / 90g total)"
+waterbox-marine-x-110-4,Waterbox,MARINE X 110.4 Reef System,tank_preset,saltwater,,110,110,,47.2,19.7,21.7,110,"Waterbox Marine X 110.4 specs (47.2x19.7x21.7 in display, 80g display / 110g total)"
+im-nuvo-fusion-15,Innovative Marine,Nuvo Fusion 15 Cube AIO,tank_preset,saltwater,,15,15,,15,15,15,15,Innovative Marine Nuvo Fusion 15 official specs (15x15x15 in)
+im-nuvo-fusion-20,Innovative Marine,Nuvo Fusion Pro 2 20 AIO,tank_preset,saltwater,,20,20,,23.6,15,13,20,Innovative Marine Nuvo Fusion 20 official specs (23.6x15x13 in)
+im-nuvo-fusion-40,Innovative Marine,Nuvo Fusion Pro 2 40L AIO,tank_preset,saltwater,,40,40,,35.4,15,13,40,Innovative Marine Nuvo Fusion 40L official specs (35.4x15x13 in)
+im-nuvo-fusion-50,Innovative Marine,Nuvo Fusion Pro 2 50 Lagoon AIO,tank_preset,saltwater,,50,50,,29.9,23.6,16.1,50,Innovative Marine Nuvo Fusion 50 Lagoon specs (29.92x23.62x16.14 in)
+ada-60p,ADA,Cube Garden 60-P Rimless,tank_preset,freshwater,,17,17,,23.6,11.8,14.2,17,"ADA Cube Garden 60-P specs (60x30x36 cm / 23.6x11.8x14.2 in, ~17 gal)"
+ada-90p,ADA,Cube Garden 90-P Rimless,tank_preset,freshwater,,48,48,,35.4,17.7,17.7,48,"ADA Cube Garden 90-P specs (90x45x45 cm / 35.4x17.7x17.7 in, ~48 gal)"
+ada-120p,ADA,Cube Garden 120-P Rimless,tank_preset,freshwater,,79,79,,47.2,19.7,19.7,79,"ADA Cube Garden 120-P specs (120x50x50 cm / 47.2x19.7x19.7 in, ~79 gal)"
+ecotech-vortech-mp10,EcoTech Marine,VorTech MP10mQD QuietDrive Wavemaker,wavemaker,saltwater,1500,10,50,,,,,,"EcoTech official specs (500-2500 GPH rated, 1500 GPH avg reef flow, 2.5-50g, 8-19W)"
+ecotech-vortech-mp40,EcoTech Marine,VorTech MP40mQD QuietDrive Wavemaker,wavemaker,saltwater,4500,50,500,,,,,,"EcoTech official specs (up to 5000 GPH, 50-500g, 9-37W, max 3/4 in glass)"
+ai-nero-3,AquaIllumination,Nero 3 Submersible Wave Pump,wavemaker,saltwater,2000,10,60,,,,,,"AquaIllumination official specs (up to 2000 GPH, 20W max, 1/2 in max glass)"
+ai-nero-5,AquaIllumination,Nero 5 Submersible Wave Pump,wavemaker,saltwater,3000,40,125,,,,,,"AquaIllumination official specs (up to 3000 GPH, 30W max, 0.63 in max glass)"
+sicce-voyager-nano-1000,Sicce,Voyager Nano 1000 Stream Pump,wavemaker,freshwater; saltwater,270,5,30,,,,,,"Sicce official specs (270 GPH / 1000 LPH, 2.8W, magnetic mount)"
+sicce-voyager-nano-2000,Sicce,Voyager Nano 2000 Stream Pump,wavemaker,freshwater; saltwater,530,20,55,,,,,,"Sicce official specs (530 GPH / 2000 LPH, 3W, magnetic mount)"
+ai-prime-16hd-reef,AquaIllumination,Prime 16HD Reef LED Light,light,saltwater,,10,40,,,,,,"AquaIllumination official specs (59W max, 24x24 in spread, HyperDrive LEDs)"
+ecotech-radion-xr15-g6,EcoTech Marine,Radion XR15 G6 Blue LED Fixture,light,saltwater,,25,75,,,,,,"EcoTech Marine official specs (95W, HEI2 126.3 deg optics, 24x24 in SPS coverage)"
+ecotech-radion-xr30-g6,EcoTech Marine,Radion XR30 G6 Pro LED Fixture,light,saltwater,,60,180,,,,,,"EcoTech Marine official specs (205W, HEI2 optics, 36x24 in SPS coverage)"
+kessil-a360x-tuna-blue,Kessil,A360X Tuna Blue Reef LED,light,saltwater,,25,90,,,,,,"Kessil official specs (90W Dense Matrix LED, 24x24 in mixed reef / 20x20 SPS)"
+ai-blade-coral-grow-21,AquaIllumination,"Blade Smart LED Strip Coral Grow 21""",light,saltwater,,15,40,,,,,,"AquaIllumination specs (40W, 95 deg EdgeField optics, IP66 waterproof)"
+fluval-plant-3-0-24,Fluval,"Plant Spectrum 3.0 LED (24-34"")",light,freshwater,,15,40,,,,,,"Fluval official specs (32W, 2350 lm, 120 deg dispersion, IP67, FluvalSmart app)"
+fluval-plant-3-0-36,Fluval,"Plant Spectrum 3.0 LED (36-46"")",light,freshwater,,40,90,,,,,,"Fluval official specs (46W, 3300 lm, 120 deg dispersion, IP67)"
+chihiros-wrgb2-60,Chihiros,WRGB II 60cm Aquascape LED,light,freshwater,,15,35,,,,,,"Chihiros official specs (67W, 4500 lm, RGB 3-in-1 high-tech aquascaping spectrum)"
+eheim-jager-75w,Eheim,Jager TruTemp 75W Submersible Heater,heater,freshwater; saltwater,,15,26,,,,,,"Eheim official specs (75W, 10.2 in glass jacket, 16-26 gal, TruTemp +/-2F)"
+eheim-jager-150w,Eheim,Jager TruTemp 150W Submersible Heater,heater,freshwater; saltwater,,40,79,,,,,,"Eheim official specs (150W, 13.4 in glass jacket, 53-79 gal, dry shutoff)"
+eheim-jager-300w,Eheim,Jager TruTemp 300W Submersible Heater,heater,freshwater; saltwater,,100,260,,,,,,"Eheim official specs (300W, 19.5 in glass jacket, 159-264 gal)"
+im-helio-ptc-200w,Innovative Marine,Helio PTC 200W Smart Titanium Heater,heater,freshwater; saltwater,,25,55,,,,,,"Innovative Marine specs (Dual 100W PTC titanium elements, 25-55 gal, triple redundant)"
+im-helio-ptc-350w,Innovative Marine,Helio PTC 350W Smart Titanium Heater,heater,freshwater; saltwater,,50,95,,,,,,"Innovative Marine specs (350W PTC solid-state titanium element, 50-95 gal)"
+brs-4-stage-value-plus-75gpd,Bulk Reef Supply,4-Stage Value Plus 75GPD RO/DI System,rodi,saltwater,,10,120,,,,,,"BRS official specs (75 GPD DOW Filmtec 99% rejection, inline dual TDS, pressure gauge)"
+brs-5-stage-premium-plus-75gpd,Bulk Reef Supply,5-Stage Premium Plus 75GPD RO/DI System,rodi,saltwater,,40,200,,,,,,"BRS official specs (75 GPD, dual carbon blocks for chloramines, single DI stage)"
+brs-6-stage-watersaver-150gpd,Bulk Reef Supply,6-Stage Universal Plus 150GPD Water Saver,rodi,saltwater,,90,350,,,,,,"BRS official specs (Dual 75GPD membranes = 150GPD, dual DI resin, 50% less waste water)"

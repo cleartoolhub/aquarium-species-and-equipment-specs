@@ -1,0 +1,1932 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "aquarium-equipment-and-tank-specs",
+  "generatedAt": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "maintainer": "ClearToolHub",
+  "sourceWorkbench": "https://tank.cleartoolhub.com",
+  "attribution": "Manufacturer datasheet specifications from Fluval/Hagen, Seachem, Sicce, Eheim, Oase, Reef Octopus, Bubble Magus, Tunze, Nyos, Red Sea, Aqueon, Waterbox, Innovative Marine, and ADA.",
+  "recordCount": 104,
+  "records": [
+    {
+      "id": "aquaclear-20",
+      "brand": "Fluval",
+      "model": "AquaClear 20 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 100,
+      "ratedTankMinGal": 5,
+      "ratedTankMaxGal": 20,
+      "heavyBioloadGal": 15,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval AquaClear official datasheet (100 GPH max, 5-20 gal)"
+    },
+    {
+      "id": "aquaclear-30",
+      "brand": "Fluval",
+      "model": "AquaClear 30 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 150,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 30,
+      "heavyBioloadGal": 22,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval AquaClear official datasheet (150 GPH max, 10-30 gal)"
+    },
+    {
+      "id": "aquaclear-50",
+      "brand": "Fluval",
+      "model": "AquaClear 50 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 200,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 50,
+      "heavyBioloadGal": 35,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval AquaClear official datasheet (200 GPH max, 20-50 gal)"
+    },
+    {
+      "id": "aquaclear-70",
+      "brand": "Fluval",
+      "model": "AquaClear 70 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 300,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 70,
+      "heavyBioloadGal": 52,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval AquaClear official datasheet (300 GPH max, 40-70 gal)"
+    },
+    {
+      "id": "aquaclear-110",
+      "brand": "Fluval",
+      "model": "AquaClear 110 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 500,
+      "ratedTankMinGal": 60,
+      "ratedTankMaxGal": 110,
+      "heavyBioloadGal": 80,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval AquaClear official datasheet (500 GPH max, 60-110 gal)"
+    },
+    {
+      "id": "seachem-tidal-35",
+      "brand": "Seachem",
+      "model": "Tidal 35 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 130,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 35,
+      "heavyBioloadGal": 25,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Seachem Tidal official specs (130 GPH / 500 LPH, up to 35 gal, 0.7L media)"
+    },
+    {
+      "id": "seachem-tidal-55",
+      "brand": "Seachem",
+      "model": "Tidal 55 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 250,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 55,
+      "heavyBioloadGal": 40,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Seachem Tidal official specs (250 GPH / 1000 LPH, up to 55 gal, 1.2L media)"
+    },
+    {
+      "id": "seachem-tidal-75",
+      "brand": "Seachem",
+      "model": "Tidal 75 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 350,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 75,
+      "heavyBioloadGal": 58,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Seachem Tidal official specs (350 GPH / 1500 LPH, up to 75 gal, 1.9L media)"
+    },
+    {
+      "id": "seachem-tidal-110",
+      "brand": "Seachem",
+      "model": "Tidal 110 Power Filter",
+      "category": "hob",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 450,
+      "ratedTankMinGal": 55,
+      "ratedTankMaxGal": 110,
+      "heavyBioloadGal": 85,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Seachem Tidal official specs (450 GPH / 2000 LPH, up to 110 gal, 3.2L media)"
+    },
+    {
+      "id": "fluval-107",
+      "brand": "Fluval",
+      "model": "107 Performance Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 145,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 30,
+      "heavyBioloadGal": 25,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval 07 official datasheet (145 GPH / 550 LPH, 10-30 gal, 10W)"
+    },
+    {
+      "id": "fluval-207",
+      "brand": "Fluval",
+      "model": "207 Performance Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 206,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 45,
+      "heavyBioloadGal": 38,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval 07 official datasheet (206 GPH / 780 LPH, 20-45 gal, 10W)"
+    },
+    {
+      "id": "fluval-307",
+      "brand": "Fluval",
+      "model": "307 Performance Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 303,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 70,
+      "heavyBioloadGal": 55,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval 07 official datasheet (303 GPH / 1150 LPH, 40-70 gal, 16W)"
+    },
+    {
+      "id": "fluval-407",
+      "brand": "Fluval",
+      "model": "407 Performance Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 383,
+      "ratedTankMinGal": 50,
+      "ratedTankMaxGal": 100,
+      "heavyBioloadGal": 80,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval 07 official datasheet (383 GPH / 1450 LPH, 50-100 gal, 23W)"
+    },
+    {
+      "id": "fluval-fx4",
+      "brand": "Fluval",
+      "model": "FX4 High Performance Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 700,
+      "ratedTankMinGal": 75,
+      "ratedTankMaxGal": 250,
+      "heavyBioloadGal": 175,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval FX official datasheet (700 GPH pump / 450 GPH loaded, up to 250 gal, 30W)"
+    },
+    {
+      "id": "fluval-fx6",
+      "brand": "Fluval",
+      "model": "FX6 High Performance Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 925,
+      "ratedTankMinGal": 125,
+      "ratedTankMaxGal": 400,
+      "heavyBioloadGal": 275,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval FX official datasheet (925 GPH pump / 563 GPH loaded, up to 400 gal, 43W)"
+    },
+    {
+      "id": "eheim-classic-2213",
+      "brand": "Eheim",
+      "model": "Classic 250 (2213) Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 116,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 62,
+      "heavyBioloadGal": 40,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim Classic datasheet (440 LPH / ~116 GPH, up to 62 gal, 8W)"
+    },
+    {
+      "id": "eheim-classic-2215",
+      "brand": "Eheim",
+      "model": "Classic 350 (2215) Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 164,
+      "ratedTankMinGal": 30,
+      "ratedTankMaxGal": 92,
+      "heavyBioloadGal": 60,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim Classic datasheet (620 LPH / 164 GPH, up to 92 gal, 15W)"
+    },
+    {
+      "id": "eheim-classic-2217",
+      "brand": "Eheim",
+      "model": "Classic 600 (2217) Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 264,
+      "ratedTankMinGal": 55,
+      "ratedTankMaxGal": 158,
+      "heavyBioloadGal": 100,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim Classic datasheet (1000 LPH / 264 GPH, up to 158 gal, 20W)"
+    },
+    {
+      "id": "eheim-pro4-250",
+      "brand": "Eheim",
+      "model": "Professionel 4+ 250 Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 250,
+      "ratedTankMinGal": 25,
+      "ratedTankMaxGal": 65,
+      "heavyBioloadGal": 50,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim Pro 4+ official specs (950 LPH / 250 GPH, up to 65 gal, 12W)"
+    },
+    {
+      "id": "eheim-pro4-350",
+      "brand": "Eheim",
+      "model": "Professionel 4+ 350 Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 277,
+      "ratedTankMinGal": 45,
+      "ratedTankMaxGal": 92,
+      "heavyBioloadGal": 70,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim Pro 4+ official specs (1050 LPH / 277 GPH, up to 92 gal, 16W)"
+    },
+    {
+      "id": "eheim-pro4-600",
+      "brand": "Eheim",
+      "model": "Professionel 4+ 600 Canister Filter",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 330,
+      "ratedTankMinGal": 65,
+      "ratedTankMaxGal": 158,
+      "heavyBioloadGal": 115,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim Pro 4+ official specs (1250 LPH / 330 GPH, up to 158 gal, 16W)"
+    },
+    {
+      "id": "oase-biomaster-thermo-250",
+      "brand": "Oase",
+      "model": "BioMaster Thermo 250 Canister",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 238,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 70,
+      "heavyBioloadGal": 50,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Oase official specs (900 LPH / 238 GPH, up to 70 gal, integrated 150W heater)"
+    },
+    {
+      "id": "oase-biomaster-thermo-350",
+      "brand": "Oase",
+      "model": "BioMaster Thermo 350 Canister",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 290,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 90,
+      "heavyBioloadGal": 70,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Oase official specs (1100 LPH / 290 GPH, up to 90 gal, integrated 200W heater)"
+    },
+    {
+      "id": "oase-biomaster-thermo-600",
+      "brand": "Oase",
+      "model": "BioMaster Thermo 600 Canister",
+      "category": "canister",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 330,
+      "ratedTankMinGal": 65,
+      "ratedTankMaxGal": 160,
+      "heavyBioloadGal": 115,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Oase official specs (1250 LPH / 330 GPH, up to 160 gal, integrated 300W heater)"
+    },
+    {
+      "id": "sponge-filter-nano-10",
+      "brand": "Aquarium Co-Op",
+      "model": "Coarse Sponge Filter Small (10g)",
+      "category": "sponge",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": 40,
+      "ratedTankMinGal": 5,
+      "ratedTankMaxGal": 15,
+      "heavyBioloadGal": 10,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Air-driven coarse bio-sponge filter spec (~10-15 gal low-flow nano/shrimp)"
+    },
+    {
+      "id": "sponge-filter-medium-20",
+      "brand": "Aquarium Co-Op",
+      "model": "Coarse Sponge Filter Medium (20g)",
+      "category": "sponge",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": 65,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 29,
+      "heavyBioloadGal": 20,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Air-driven coarse bio-sponge filter spec (20-29 gal fry/betta/shrimp)"
+    },
+    {
+      "id": "sponge-filter-large-40",
+      "brand": "Aquarium Co-Op",
+      "model": "Coarse Sponge Filter Large (40g+)",
+      "category": "sponge",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": 95,
+      "ratedTankMinGal": 29,
+      "ratedTankMaxGal": 55,
+      "heavyBioloadGal": 35,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Air-driven coarse bio-sponge filter spec (40-55 gal biological filtration)"
+    },
+    {
+      "id": "fluval-u4-internal",
+      "brand": "Fluval",
+      "model": "U4 Underwater Internal Filter",
+      "category": "internal",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 260,
+      "ratedTankMinGal": 34,
+      "ratedTankMaxGal": 65,
+      "heavyBioloadGal": 45,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval U-Series official specs (260 GPH / 1000 LPH, 34-65 gal, 3-stage)"
+    },
+    {
+      "id": "reef-octopus-classic-110int",
+      "brand": "Reef Octopus",
+      "model": "Classic 110INT 4\" In-Sump Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 180,
+      "ratedTankMinGal": 30,
+      "ratedTankMaxGal": 130,
+      "heavyBioloadGal": 60,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue/Reef Octopus specs (Heavy 60g / Medium 90g / Light 130g, Aquatrance 1000s)"
+    },
+    {
+      "id": "reef-octopus-classic-150int",
+      "brand": "Reef Octopus",
+      "model": "Classic 150INT 6\" In-Sump Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 320,
+      "ratedTankMinGal": 65,
+      "ratedTankMaxGal": 210,
+      "heavyBioloadGal": 115,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue/Reef Octopus specs (Heavy 110-120g / Med 150g / Light 210g, Aquatrance 2000s)"
+    },
+    {
+      "id": "reef-octopus-classic-1000hob",
+      "brand": "Reef Octopus",
+      "model": "Classic 1000HOB Hang-On-Back Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 160,
+      "ratedTankMinGal": 25,
+      "ratedTankMaxGal": 100,
+      "heavyBioloadGal": 60,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue/Reef Octopus specs (Heavy 60g / Med 80g / Light 130g, Aquatrance 1000s, sumpless)"
+    },
+    {
+      "id": "reef-octopus-classic-2000hob",
+      "brand": "Reef Octopus",
+      "model": "Classic 2000HOB Hang-On-Back Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 240,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 125,
+      "heavyBioloadGal": 80,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue/Reef Octopus specs (Heavy 80g / Med 100g / Light 125g, Aquatrance 2000s)"
+    },
+    {
+      "id": "reef-octopus-essence-s130",
+      "brand": "Reef Octopus",
+      "model": "eSsence S-130 5\" Internal Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 210,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 160,
+      "heavyBioloadGal": 75,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue specs (Heavy 75g / Med 120g / Light 160g, Aquatrance 1800s, 16-step valve)"
+    },
+    {
+      "id": "reef-octopus-regal-150sss",
+      "brand": "Reef Octopus",
+      "model": "Regal 150SSS 6\" Space Saver DC Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 340,
+      "ratedTankMinGal": 75,
+      "ratedTankMaxGal": 210,
+      "heavyBioloadGal": 100,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue specs (Heavy 100g / Med 160g / Light 210g, VarioS-2S controllable DC pump)"
+    },
+    {
+      "id": "reef-octopus-regal-200int",
+      "brand": "Reef Octopus",
+      "model": "Regal 200INT 8\" DC In-Sump Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 480,
+      "ratedTankMinGal": 125,
+      "ratedTankMaxGal": 400,
+      "heavyBioloadGal": 180,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue specs (Heavy 180g / Med 250g / Light 400g, VarioS-4S DC pinwheel)"
+    },
+    {
+      "id": "bubble-magus-curve-5",
+      "brand": "Bubble Magus",
+      "model": "Curve 5 In-Sump Protein Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 165,
+      "ratedTankMinGal": 30,
+      "ratedTankMaxGal": 120,
+      "heavyBioloadGal": 55,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "BRS/Bubble Magus specs (Heavy 55g / Med 90g / Light 120g, SP1000 8W, 300 LPH air)"
+    },
+    {
+      "id": "bubble-magus-curve-7",
+      "brand": "Bubble Magus",
+      "model": "Curve 7 In-Sump Protein Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 260,
+      "ratedTankMinGal": 60,
+      "ratedTankMaxGal": 180,
+      "heavyBioloadGal": 90,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "BRS/Bubble Magus specs (Heavy 90g / Med 125g / Light 180g, SP2000 16W, 520 LPH air)"
+    },
+    {
+      "id": "bubble-magus-curve-9",
+      "brand": "Bubble Magus",
+      "model": "Curve 9 In-Sump Protein Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 390,
+      "ratedTankMinGal": 100,
+      "ratedTankMaxGal": 240,
+      "heavyBioloadGal": 130,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "BRS/Bubble Magus specs (Heavy 125-130g / Med 180g / Light 240g, SP4000, 900 LPH air)"
+    },
+    {
+      "id": "tunze-comline-doc-9001",
+      "brand": "Tunze",
+      "model": "Comline DOC Skimmer 9001",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 80,
+      "ratedTankMinGal": 5,
+      "ratedTankMaxGal": 37,
+      "heavyBioloadGal": 16,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Tunze official specs (5-37 gal, SPS/heavy reef 16 gal, 2.5W, 100 LPH air)"
+    },
+    {
+      "id": "tunze-comline-doc-9004",
+      "brand": "Tunze",
+      "model": "Comline DOC Skimmer 9004",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 135,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 65,
+      "heavyBioloadGal": 35,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Tunze official specs (15-65 gal, SPS/heavy ~35 gal, 4W, 150 LPH air)"
+    },
+    {
+      "id": "tunze-comline-doc-9012",
+      "brand": "Tunze",
+      "model": "Comline DOC Skimmer 9012 DC",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 280,
+      "ratedTankMinGal": 55,
+      "ratedTankMaxGal": 250,
+      "heavyBioloadGal": 110,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Tunze official specs (55-317 gal light / ~110 gal heavy reef, 450 LPH air)"
+    },
+    {
+      "id": "nyos-quantum-120",
+      "brand": "Nyos",
+      "model": "Quantum 120 Protein Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 230,
+      "ratedTankMinGal": 30,
+      "ratedTankMaxGal": 125,
+      "heavyBioloadGal": 65,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Nyos official specs (Mixed/Heavy 65g / Light 125g, Quantum 1.0 8W, 500 LPH air)"
+    },
+    {
+      "id": "nyos-quantum-160",
+      "brand": "Nyos",
+      "model": "Quantum 160 Protein Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 360,
+      "ratedTankMinGal": 65,
+      "ratedTankMaxGal": 250,
+      "heavyBioloadGal": 130,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Nyos official specs (Mixed/Heavy 130g / Light 250g, Quantum 3.0 18W, 850 LPH air)"
+    },
+    {
+      "id": "red-sea-rsk-300",
+      "brand": "Red Sea",
+      "model": "REEFER Skimmer RSK 300",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 265,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 160,
+      "heavyBioloadGal": 75,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Red Sea official specs (SPS/Heavy 75-80g / Mixed 160g, Sicce PSK-600, 500 LPH air)"
+    },
+    {
+      "id": "red-sea-rsk-600",
+      "brand": "Red Sea",
+      "model": "REEFER Skimmer RSK 600",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 400,
+      "ratedTankMinGal": 90,
+      "ratedTankMaxGal": 320,
+      "heavyBioloadGal": 155,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Red Sea official specs (SPS/Heavy 150-160g / Mixed 320g, Sicce PSK-1000, 750 LPH air)"
+    },
+    {
+      "id": "icecap-k1-nano",
+      "brand": "IceCap",
+      "model": "K1 Nano Protein Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 55,
+      "ratedTankMinGal": 5,
+      "ratedTankMaxGal": 30,
+      "heavyBioloadGal": 12,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue/IceCap specs (Heavy 10-12g / Med 20g / Light 30g, DCair 200 5W, 100 LPH air)"
+    },
+    {
+      "id": "icecap-k2-120",
+      "brand": "IceCap",
+      "model": "K2-120 In-Sump Protein Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 195,
+      "ratedTankMinGal": 35,
+      "ratedTankMaxGal": 100,
+      "heavyBioloadGal": 60,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "CoralVue/IceCap specs (Up to 100g / Heavy ~60g, Sicce PSK-200 10W, 400 LPH air)"
+    },
+    {
+      "id": "im-nuvoskim-dc-desktop",
+      "brand": "Innovative Marine",
+      "model": "NuvoSkim DC Desktop AIO Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 75,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 25,
+      "heavyBioloadGal": 18,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Innovative Marine official specs (Up to 25g AIO tanks, controllable DC needlewheel)"
+    },
+    {
+      "id": "im-nuvoskim-dc-midsize",
+      "brand": "Innovative Marine",
+      "model": "NuvoSkim DC Midsize AIO Skimmer",
+      "category": "skimmer",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 130,
+      "ratedTankMinGal": 25,
+      "ratedTankMaxGal": 50,
+      "heavyBioloadGal": 38,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Innovative Marine official specs (Up to 50g AIO tanks, controllable DC needlewheel)"
+    },
+    {
+      "id": "sicce-syncra-silent-2",
+      "brand": "Sicce",
+      "model": "Syncra Silent 2.0 Return Pump",
+      "category": "sump_return",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 568,
+      "ratedTankMinGal": 30,
+      "ratedTankMaxGal": 75,
+      "heavyBioloadGal": 55,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Sicce official specs (568 GPH / 2150 LPH, 6.5 ft max head, 35W)"
+    },
+    {
+      "id": "sicce-syncra-silent-3",
+      "brand": "Sicce",
+      "model": "Syncra Silent 3.0 Return Pump",
+      "category": "sump_return",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 714,
+      "ratedTankMinGal": 55,
+      "ratedTankMaxGal": 125,
+      "heavyBioloadGal": 90,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Sicce official specs (714 GPH / 2700 LPH, 9.9 ft max head, 48W)"
+    },
+    {
+      "id": "ecotech-vectra-s2",
+      "brand": "EcoTech Marine",
+      "model": "Vectra S2 DC Return Pump",
+      "category": "sump_return",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 1400,
+      "ratedTankMinGal": 75,
+      "ratedTankMaxGal": 180,
+      "heavyBioloadGal": 140,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "EcoTech Marine official specs (1400 GPH max, 11.5 ft head, 55W Mobius DC)"
+    },
+    {
+      "id": "tank-5g-standard",
+      "brand": "Aqueon",
+      "model": "5.5 Gallon Standard Glass",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 5,
+      "ratedTankMaxGal": 5,
+      "heavyBioloadGal": null,
+      "lengthIn": 16,
+      "widthIn": 8.4,
+      "heightIn": 10.5,
+      "gallons": 5.5,
+      "specSource": "Aqueon standard aquarium chart (16.19 x 8.38 x 10.5 in)"
+    },
+    {
+      "id": "tank-10g-standard",
+      "brand": "Aqueon",
+      "model": "10 Gallon Standard Glass",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 10,
+      "heavyBioloadGal": null,
+      "lengthIn": 20.25,
+      "widthIn": 10.5,
+      "heightIn": 12.5,
+      "gallons": 10,
+      "specSource": "Aqueon standard aquarium chart (20.25 x 10.5 x 12.56 in)"
+    },
+    {
+      "id": "tank-15g-standard",
+      "brand": "Aqueon",
+      "model": "15 Gallon Standard Glass",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 15,
+      "heavyBioloadGal": null,
+      "lengthIn": 24.25,
+      "widthIn": 12.5,
+      "heightIn": 12.75,
+      "gallons": 15,
+      "specSource": "Aqueon standard aquarium chart (24.25 x 12.5 x 12.75 in)"
+    },
+    {
+      "id": "tank-20g-high",
+      "brand": "Aqueon",
+      "model": "20 Gallon High Standard",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 20,
+      "heavyBioloadGal": null,
+      "lengthIn": 24,
+      "widthIn": 12,
+      "heightIn": 16,
+      "gallons": 20,
+      "specSource": "Aqueon standard aquarium chart (24.25 x 12.5 x 16.75 in nominal 24x12x16)"
+    },
+    {
+      "id": "tank-20g-long",
+      "brand": "Aqueon",
+      "model": "20 Gallon Long Standard",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 20,
+      "heavyBioloadGal": null,
+      "lengthIn": 30,
+      "widthIn": 12,
+      "heightIn": 12,
+      "gallons": 20,
+      "specSource": "Aqueon standard aquarium chart (30.25 x 12.5 x 12.75 in nominal 30x12x12)"
+    },
+    {
+      "id": "tank-29g-standard",
+      "brand": "Aqueon",
+      "model": "29 Gallon Standard Glass",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 29,
+      "ratedTankMaxGal": 29,
+      "heavyBioloadGal": null,
+      "lengthIn": 30.25,
+      "widthIn": 12.5,
+      "heightIn": 18.75,
+      "gallons": 29,
+      "specSource": "Aqueon standard aquarium chart (30.25 x 12.5 x 18.75 in)"
+    },
+    {
+      "id": "tank-biocube-32",
+      "brand": "Coralife",
+      "model": "LED BioCube 32 AIO",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 32,
+      "ratedTankMaxGal": 32,
+      "heavyBioloadGal": null,
+      "lengthIn": 20.25,
+      "widthIn": 21.88,
+      "heightIn": 21.5,
+      "gallons": 32,
+      "specSource": "Coralife BioCube 32 official specs (20.25 x 21.875 x 21.5 in)"
+    },
+    {
+      "id": "tank-40g-breeder",
+      "brand": "Aqueon",
+      "model": "40 Gallon Breeder",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 40,
+      "heavyBioloadGal": null,
+      "lengthIn": 36,
+      "widthIn": 18,
+      "heightIn": 16,
+      "gallons": 40,
+      "specSource": "Aqueon standard aquarium chart (36.19 x 18.25 x 16.94 in nominal 36x18x16)"
+    },
+    {
+      "id": "tank-55g-standard",
+      "brand": "Aqueon",
+      "model": "55 Gallon Standard Glass",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 55,
+      "ratedTankMaxGal": 55,
+      "heavyBioloadGal": null,
+      "lengthIn": 48,
+      "widthIn": 13,
+      "heightIn": 21,
+      "gallons": 55,
+      "specSource": "Aqueon standard aquarium chart (48.25 x 12.75 x 21 in)"
+    },
+    {
+      "id": "tank-75g-standard",
+      "brand": "Aqueon",
+      "model": "75 Gallon Standard Glass",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 75,
+      "ratedTankMaxGal": 75,
+      "heavyBioloadGal": null,
+      "lengthIn": 48,
+      "widthIn": 18,
+      "heightIn": 21,
+      "gallons": 75,
+      "specSource": "Aqueon standard aquarium chart (48.5 x 18.5 x 21.13 in)"
+    },
+    {
+      "id": "tank-90g-standard",
+      "brand": "Aqueon",
+      "model": "90 Gallon Standard Glass",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 90,
+      "ratedTankMaxGal": 90,
+      "heavyBioloadGal": null,
+      "lengthIn": 48.5,
+      "widthIn": 18.5,
+      "heightIn": 25.1,
+      "gallons": 90,
+      "specSource": "Aqueon standard aquarium chart (48.5 x 18.5 x 25.13 in)"
+    },
+    {
+      "id": "tank-120g-standard",
+      "brand": "Aqueon",
+      "model": "120 Gallon Standard Wide",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 120,
+      "ratedTankMaxGal": 120,
+      "heavyBioloadGal": null,
+      "lengthIn": 48.5,
+      "widthIn": 24.5,
+      "heightIn": 25.5,
+      "gallons": 120,
+      "specSource": "Aqueon standard aquarium chart (48.5 x 24.5 x 25.5 in)"
+    },
+    {
+      "id": "tank-125g-standard",
+      "brand": "Aqueon",
+      "model": "125 Gallon 6-Foot Standard",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 125,
+      "ratedTankMaxGal": 125,
+      "heavyBioloadGal": null,
+      "lengthIn": 72,
+      "widthIn": 18,
+      "heightIn": 22,
+      "gallons": 125,
+      "specSource": "Aqueon standard aquarium chart (72.5 x 18.5 x 23.38 in nominal 72x18x22)"
+    },
+    {
+      "id": "tank-180g-standard",
+      "brand": "Aqueon",
+      "model": "180 Gallon 6-Foot Reef Ready",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 180,
+      "ratedTankMaxGal": 180,
+      "heavyBioloadGal": null,
+      "lengthIn": 72,
+      "widthIn": 24,
+      "heightIn": 24,
+      "gallons": 180,
+      "specSource": "Aqueon standard aquarium chart (72.5 x 24.5 x 25.63 in nominal 72x24x24)"
+    },
+    {
+      "id": "red-sea-reefer-170",
+      "brand": "Red Sea",
+      "model": "REEFER 170 G2+ System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 44,
+      "ratedTankMaxGal": 44,
+      "heavyBioloadGal": null,
+      "lengthIn": 24,
+      "widthIn": 20,
+      "heightIn": 20,
+      "gallons": 44,
+      "specSource": "Red Sea Reefer 170 specs (24x20x20 in display, 34g display / 44g total system)"
+    },
+    {
+      "id": "red-sea-reefer-250",
+      "brand": "Red Sea",
+      "model": "REEFER 250 G2+ System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 65,
+      "ratedTankMaxGal": 65,
+      "heavyBioloadGal": null,
+      "lengthIn": 35.5,
+      "widthIn": 20,
+      "heightIn": 21,
+      "gallons": 65,
+      "specSource": "Red Sea Reefer 250 specs (35.5x20x21 in display, 54g display / 65g total)"
+    },
+    {
+      "id": "red-sea-reefer-350",
+      "brand": "Red Sea",
+      "model": "REEFER 350 G2+ System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 91,
+      "ratedTankMaxGal": 91,
+      "heavyBioloadGal": null,
+      "lengthIn": 47,
+      "widthIn": 20,
+      "heightIn": 21,
+      "gallons": 91,
+      "specSource": "Red Sea Reefer 350 specs (47x20x21 in display, 73g display / 91g total)"
+    },
+    {
+      "id": "red-sea-reefer-425",
+      "brand": "Red Sea",
+      "model": "REEFER XL 425 G2+ System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 112,
+      "ratedTankMaxGal": 112,
+      "heavyBioloadGal": null,
+      "lengthIn": 47,
+      "widthIn": 22.6,
+      "heightIn": 22,
+      "gallons": 112,
+      "specSource": "Red Sea Reefer XL 425 specs (47x22.6x22 in display, 88g display / 112g total)"
+    },
+    {
+      "id": "red-sea-reefer-525",
+      "brand": "Red Sea",
+      "model": "REEFER XL 525 G2+ System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 139,
+      "ratedTankMaxGal": 139,
+      "heavyBioloadGal": null,
+      "lengthIn": 59,
+      "widthIn": 22.6,
+      "heightIn": 22,
+      "gallons": 139,
+      "specSource": "Red Sea Reefer XL 525 specs (59x22.6x22 in display, 108g display / 139g total)"
+    },
+    {
+      "id": "red-sea-reefer-625",
+      "brand": "Red Sea",
+      "model": "REEFER XXL 625 G2+ System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 165,
+      "ratedTankMaxGal": 165,
+      "heavyBioloadGal": null,
+      "lengthIn": 59,
+      "widthIn": 25.6,
+      "heightIn": 23.6,
+      "gallons": 165,
+      "specSource": "Red Sea Reefer XXL 625 specs (59x25.6x23.6 in display, 133g display / 165g total)"
+    },
+    {
+      "id": "waterbox-marine-x-60-2",
+      "brand": "Waterbox",
+      "model": "MARINE X 60.2 Reef System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 55,
+      "ratedTankMaxGal": 55,
+      "heavyBioloadGal": null,
+      "lengthIn": 23.6,
+      "widthIn": 19.7,
+      "heightIn": 19.7,
+      "gallons": 55,
+      "specSource": "Waterbox Marine X 60.2 specs (23.6x19.7x19.7 in display, 36g display / 55g total)"
+    },
+    {
+      "id": "waterbox-marine-x-90-3",
+      "brand": "Waterbox",
+      "model": "MARINE X 90.3 Reef System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 90,
+      "ratedTankMaxGal": 90,
+      "heavyBioloadGal": null,
+      "lengthIn": 35.4,
+      "widthIn": 19.7,
+      "heightIn": 21.7,
+      "gallons": 90,
+      "specSource": "Waterbox Marine X 90.3 specs (35.4x19.7x21.7 in display, 60g display / 90g total)"
+    },
+    {
+      "id": "waterbox-marine-x-110-4",
+      "brand": "Waterbox",
+      "model": "MARINE X 110.4 Reef System",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 110,
+      "ratedTankMaxGal": 110,
+      "heavyBioloadGal": null,
+      "lengthIn": 47.2,
+      "widthIn": 19.7,
+      "heightIn": 21.7,
+      "gallons": 110,
+      "specSource": "Waterbox Marine X 110.4 specs (47.2x19.7x21.7 in display, 80g display / 110g total)"
+    },
+    {
+      "id": "im-nuvo-fusion-15",
+      "brand": "Innovative Marine",
+      "model": "Nuvo Fusion 15 Cube AIO",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 15,
+      "heavyBioloadGal": null,
+      "lengthIn": 15,
+      "widthIn": 15,
+      "heightIn": 15,
+      "gallons": 15,
+      "specSource": "Innovative Marine Nuvo Fusion 15 official specs (15x15x15 in)"
+    },
+    {
+      "id": "im-nuvo-fusion-20",
+      "brand": "Innovative Marine",
+      "model": "Nuvo Fusion Pro 2 20 AIO",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 20,
+      "heavyBioloadGal": null,
+      "lengthIn": 23.6,
+      "widthIn": 15,
+      "heightIn": 13,
+      "gallons": 20,
+      "specSource": "Innovative Marine Nuvo Fusion 20 official specs (23.6x15x13 in)"
+    },
+    {
+      "id": "im-nuvo-fusion-40",
+      "brand": "Innovative Marine",
+      "model": "Nuvo Fusion Pro 2 40L AIO",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 40,
+      "heavyBioloadGal": null,
+      "lengthIn": 35.4,
+      "widthIn": 15,
+      "heightIn": 13,
+      "gallons": 40,
+      "specSource": "Innovative Marine Nuvo Fusion 40L official specs (35.4x15x13 in)"
+    },
+    {
+      "id": "im-nuvo-fusion-50",
+      "brand": "Innovative Marine",
+      "model": "Nuvo Fusion Pro 2 50 Lagoon AIO",
+      "category": "tank_preset",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 50,
+      "ratedTankMaxGal": 50,
+      "heavyBioloadGal": null,
+      "lengthIn": 29.9,
+      "widthIn": 23.6,
+      "heightIn": 16.1,
+      "gallons": 50,
+      "specSource": "Innovative Marine Nuvo Fusion 50 Lagoon specs (29.92x23.62x16.14 in)"
+    },
+    {
+      "id": "ada-60p",
+      "brand": "ADA",
+      "model": "Cube Garden 60-P Rimless",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 17,
+      "ratedTankMaxGal": 17,
+      "heavyBioloadGal": null,
+      "lengthIn": 23.6,
+      "widthIn": 11.8,
+      "heightIn": 14.2,
+      "gallons": 17,
+      "specSource": "ADA Cube Garden 60-P specs (60x30x36 cm / 23.6x11.8x14.2 in, ~17 gal)"
+    },
+    {
+      "id": "ada-90p",
+      "brand": "ADA",
+      "model": "Cube Garden 90-P Rimless",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 48,
+      "ratedTankMaxGal": 48,
+      "heavyBioloadGal": null,
+      "lengthIn": 35.4,
+      "widthIn": 17.7,
+      "heightIn": 17.7,
+      "gallons": 48,
+      "specSource": "ADA Cube Garden 90-P specs (90x45x45 cm / 35.4x17.7x17.7 in, ~48 gal)"
+    },
+    {
+      "id": "ada-120p",
+      "brand": "ADA",
+      "model": "Cube Garden 120-P Rimless",
+      "category": "tank_preset",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 79,
+      "ratedTankMaxGal": 79,
+      "heavyBioloadGal": null,
+      "lengthIn": 47.2,
+      "widthIn": 19.7,
+      "heightIn": 19.7,
+      "gallons": 79,
+      "specSource": "ADA Cube Garden 120-P specs (120x50x50 cm / 47.2x19.7x19.7 in, ~79 gal)"
+    },
+    {
+      "id": "ecotech-vortech-mp10",
+      "brand": "EcoTech Marine",
+      "model": "VorTech MP10mQD QuietDrive Wavemaker",
+      "category": "wavemaker",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 1500,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 50,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "EcoTech official specs (500-2500 GPH rated, 1500 GPH avg reef flow, 2.5-50g, 8-19W)"
+    },
+    {
+      "id": "ecotech-vortech-mp40",
+      "brand": "EcoTech Marine",
+      "model": "VorTech MP40mQD QuietDrive Wavemaker",
+      "category": "wavemaker",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 4500,
+      "ratedTankMinGal": 50,
+      "ratedTankMaxGal": 500,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "EcoTech official specs (up to 5000 GPH, 50-500g, 9-37W, max 3/4 in glass)"
+    },
+    {
+      "id": "ai-nero-3",
+      "brand": "AquaIllumination",
+      "model": "Nero 3 Submersible Wave Pump",
+      "category": "wavemaker",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 2000,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 60,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "AquaIllumination official specs (up to 2000 GPH, 20W max, 1/2 in max glass)"
+    },
+    {
+      "id": "ai-nero-5",
+      "brand": "AquaIllumination",
+      "model": "Nero 5 Submersible Wave Pump",
+      "category": "wavemaker",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": 3000,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 125,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "AquaIllumination official specs (up to 3000 GPH, 30W max, 0.63 in max glass)"
+    },
+    {
+      "id": "sicce-voyager-nano-1000",
+      "brand": "Sicce",
+      "model": "Voyager Nano 1000 Stream Pump",
+      "category": "wavemaker",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 270,
+      "ratedTankMinGal": 5,
+      "ratedTankMaxGal": 30,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Sicce official specs (270 GPH / 1000 LPH, 2.8W, magnetic mount)"
+    },
+    {
+      "id": "sicce-voyager-nano-2000",
+      "brand": "Sicce",
+      "model": "Voyager Nano 2000 Stream Pump",
+      "category": "wavemaker",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": 530,
+      "ratedTankMinGal": 20,
+      "ratedTankMaxGal": 55,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Sicce official specs (530 GPH / 2000 LPH, 3W, magnetic mount)"
+    },
+    {
+      "id": "ai-prime-16hd-reef",
+      "brand": "AquaIllumination",
+      "model": "Prime 16HD Reef LED Light",
+      "category": "light",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 40,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "AquaIllumination official specs (59W max, 24x24 in spread, HyperDrive LEDs)"
+    },
+    {
+      "id": "ecotech-radion-xr15-g6",
+      "brand": "EcoTech Marine",
+      "model": "Radion XR15 G6 Blue LED Fixture",
+      "category": "light",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 25,
+      "ratedTankMaxGal": 75,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "EcoTech Marine official specs (95W, HEI2 126.3 deg optics, 24x24 in SPS coverage)"
+    },
+    {
+      "id": "ecotech-radion-xr30-g6",
+      "brand": "EcoTech Marine",
+      "model": "Radion XR30 G6 Pro LED Fixture",
+      "category": "light",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 60,
+      "ratedTankMaxGal": 180,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "EcoTech Marine official specs (205W, HEI2 optics, 36x24 in SPS coverage)"
+    },
+    {
+      "id": "kessil-a360x-tuna-blue",
+      "brand": "Kessil",
+      "model": "A360X Tuna Blue Reef LED",
+      "category": "light",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 25,
+      "ratedTankMaxGal": 90,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Kessil official specs (90W Dense Matrix LED, 24x24 in mixed reef / 20x20 SPS)"
+    },
+    {
+      "id": "ai-blade-coral-grow-21",
+      "brand": "AquaIllumination",
+      "model": "Blade Smart LED Strip Coral Grow 21\"",
+      "category": "light",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 40,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "AquaIllumination specs (40W, 95 deg EdgeField optics, IP66 waterproof)"
+    },
+    {
+      "id": "fluval-plant-3-0-24",
+      "brand": "Fluval",
+      "model": "Plant Spectrum 3.0 LED (24-34\")",
+      "category": "light",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 40,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval official specs (32W, 2350 lm, 120 deg dispersion, IP67, FluvalSmart app)"
+    },
+    {
+      "id": "fluval-plant-3-0-36",
+      "brand": "Fluval",
+      "model": "Plant Spectrum 3.0 LED (36-46\")",
+      "category": "light",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 90,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Fluval official specs (46W, 3300 lm, 120 deg dispersion, IP67)"
+    },
+    {
+      "id": "chihiros-wrgb2-60",
+      "brand": "Chihiros",
+      "model": "WRGB II 60cm Aquascape LED",
+      "category": "light",
+      "waterTypes": [
+        "freshwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 35,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Chihiros official specs (67W, 4500 lm, RGB 3-in-1 high-tech aquascaping spectrum)"
+    },
+    {
+      "id": "eheim-jager-75w",
+      "brand": "Eheim",
+      "model": "Jager TruTemp 75W Submersible Heater",
+      "category": "heater",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 15,
+      "ratedTankMaxGal": 26,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim official specs (75W, 10.2 in glass jacket, 16-26 gal, TruTemp +/-2F)"
+    },
+    {
+      "id": "eheim-jager-150w",
+      "brand": "Eheim",
+      "model": "Jager TruTemp 150W Submersible Heater",
+      "category": "heater",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 79,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim official specs (150W, 13.4 in glass jacket, 53-79 gal, dry shutoff)"
+    },
+    {
+      "id": "eheim-jager-300w",
+      "brand": "Eheim",
+      "model": "Jager TruTemp 300W Submersible Heater",
+      "category": "heater",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 100,
+      "ratedTankMaxGal": 260,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Eheim official specs (300W, 19.5 in glass jacket, 159-264 gal)"
+    },
+    {
+      "id": "im-helio-ptc-200w",
+      "brand": "Innovative Marine",
+      "model": "Helio PTC 200W Smart Titanium Heater",
+      "category": "heater",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 25,
+      "ratedTankMaxGal": 55,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Innovative Marine specs (Dual 100W PTC titanium elements, 25-55 gal, triple redundant)"
+    },
+    {
+      "id": "im-helio-ptc-350w",
+      "brand": "Innovative Marine",
+      "model": "Helio PTC 350W Smart Titanium Heater",
+      "category": "heater",
+      "waterTypes": [
+        "freshwater",
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 50,
+      "ratedTankMaxGal": 95,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "Innovative Marine specs (350W PTC solid-state titanium element, 50-95 gal)"
+    },
+    {
+      "id": "brs-4-stage-value-plus-75gpd",
+      "brand": "Bulk Reef Supply",
+      "model": "4-Stage Value Plus 75GPD RO/DI System",
+      "category": "rodi",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 10,
+      "ratedTankMaxGal": 120,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "BRS official specs (75 GPD DOW Filmtec 99% rejection, inline dual TDS, pressure gauge)"
+    },
+    {
+      "id": "brs-5-stage-premium-plus-75gpd",
+      "brand": "Bulk Reef Supply",
+      "model": "5-Stage Premium Plus 75GPD RO/DI System",
+      "category": "rodi",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 40,
+      "ratedTankMaxGal": 200,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "BRS official specs (75 GPD, dual carbon blocks for chloramines, single DI stage)"
+    },
+    {
+      "id": "brs-6-stage-watersaver-150gpd",
+      "brand": "Bulk Reef Supply",
+      "model": "6-Stage Universal Plus 150GPD Water Saver",
+      "category": "rodi",
+      "waterTypes": [
+        "saltwater"
+      ],
+      "flowGph": null,
+      "ratedTankMinGal": 90,
+      "ratedTankMaxGal": 350,
+      "heavyBioloadGal": null,
+      "lengthIn": null,
+      "widthIn": null,
+      "heightIn": null,
+      "gallons": null,
+      "specSource": "BRS official specs (Dual 75GPD membranes = 150GPD, dual DI resin, 50% less waste water)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@cleartoolhub/aquarium-species-and-equipment-specs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean-room aquarium husbandry dataset: 289 freshwater/saltwater species parameters (min swim length, water chemistry, reef safety) and 104 commercial tank & filter specs.",
+  "homepage": "https://tank.cleartoolhub.com",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  }
+}
