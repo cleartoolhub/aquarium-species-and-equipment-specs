@@ -1,6 +1,6 @@
 # Aquarium Species Husbandry Baselines & Commercial Equipment Specs
 
-Clean-room, zero-scraped-copy reference datasets covering **289 aquarium species (141 saltwater, 147 freshwater, 1 brackish)** and **104 commercial aquarium equipment & standard tank specs (30 commercial tank footprints + filters, protein skimmers, heaters, lights, and wavemakers)**.
+Clean-room, zero-scraped-copy reference datasets covering **289 aquarium species (141 saltwater, 147 freshwater, 1 brackish — 208 linked to FishBase SpecCodes and 154 linked to WoRMS AphiaIDs)** and **104 commercial aquarium equipment & standard tank specs (30 commercial tank footprints + filters, protein skimmers, heaters, lights, and wavemakers)**.
 
 > **Interactive 3D Stocking & Compatibility Simulator:** Want automated bioload calculations, territorial & predation conflict checks, coral reef-safety audits, and 3D swim-zone previews? Use **[TankScale](https://tank.cleartoolhub.com)** ([Technical Dossier](https://cleartoolhub.com/workbenches/tankscale/)).
 
@@ -8,7 +8,7 @@ Clean-room, zero-scraped-copy reference datasets covering **289 aquarium species
 
 | File | Records | Format | Contents |
 | --- | :---: | :---: | --- |
-| `data/species.json` / `.csv` | 289 | JSON + CSV | Scientific name, family, adult length, minimum tank volume & horizontal swim length, temperature/pH/salinity/GH ranges, schooling minimums, reef-safety ratings, and stocking order tiers |
+| `data/species.json` / `.csv` | 289 | JSON + CSV | Scientific name, family, adult length, minimum tank volume & horizontal swim length, temperature/pH/salinity/GH ranges, schooling minimums, reef-safety ratings, stocking order tiers, and FishBase/WoRMS taxonomic provenance IDs |
 | `data/equipment.json` / `.csv` | 104 | JSON + CSV | Official manufacturer flow rates (GPH), tank gallon ratings, heavy-bioload skimmer ratings, and exact L x W x H dimensions for 30 standard commercial aquariums |
 
 ## Benchmark Preview: Species Husbandry & Reef-Safety Baselines

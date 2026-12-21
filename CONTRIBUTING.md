@@ -5,7 +5,7 @@ Thank you for helping improve the accuracy of ClearToolHub's public reference da
 ## Verification Standard
 
 Every proposed correction or addition must cite a primary, verifiable reference:
-- Cite FishBase taxonomy/size pages, manufacturer equipment datasheets (Fluval/Eheim/Red Sea/Waterbox), or Reef2Reef/aquarist husbandry standards.
+- Cite FishBase taxonomy/size pages, WoRMS AphiaIDs, manufacturer equipment datasheets (Fluval/Eheim/Red Sea/Waterbox), or Reef2Reef/aquarist husbandry standards.
 
 Submissions based solely on unverified rumors, scraped commercial copy, or AI-generated guesses
 cannot be merged.

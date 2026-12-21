@@ -1,11 +1,11 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "datasetId": "aquarium-species-husbandry-baselines",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-21",
   "license": "CC-BY-4.0",
   "maintainer": "ClearToolHub",
   "sourceWorkbench": "https://tank.cleartoolhub.com",
-  "attribution": "Objective taxonomic and husbandry parameters compiled from FishBase morphometrics and Reef2Reef / r/ReefTank / r/Aquariums community consensus baselines.",
+  "attribution": "Objective taxonomic and husbandry parameters compiled from FishBase SpecCodes, WoRMS AphiaIDs, GBIF, Flowgrow/Tropica botanical baselines, and Reef2Reef / r/ReefTank / r/Aquariums community consensus.",
   "recordCount": 289,
   "records": [
     {
@@ -40,6 +40,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 6509,
+      "wormsAphiaId": 278400,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6509",
       "sourceNotes": "Verified against FishBase (SpecCode 6509) & WoRMS (AphiaID 278400); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -74,6 +78,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 9209,
+      "wormsAphiaId": 278402,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/9209",
       "sourceNotes": "Verified against FishBase (SpecCode 9209) & WoRMS (AphiaID 278402); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -108,6 +116,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 6632,
+      "wormsAphiaId": 1605249,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6632",
       "sourceNotes": "Verified against FishBase (SpecCode 6632) & WoRMS (AphiaID 1605249); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -142,6 +154,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 5448,
+      "wormsAphiaId": 212783,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5448",
       "sourceNotes": "Verified against FishBase (SpecCode 5448) & WoRMS (AphiaID 212783); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -176,6 +192,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 2024,
+      "wormsAphiaId": 278403,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/2024",
       "sourceNotes": "Verified against FishBase (SpecCode 2024) & WoRMS (AphiaID 278403); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -210,6 +230,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 6522,
+      "wormsAphiaId": 278394,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6522",
       "sourceNotes": "Verified against FishBase (SpecCode 6522) & WoRMS (AphiaID 278394); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -244,6 +268,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 6018,
+      "wormsAphiaId": 219683,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6018",
       "sourceNotes": "Verified against FishBase (SpecCode 6018) & WoRMS (AphiaID 219683); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -278,6 +306,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 6017,
+      "wormsAphiaId": 219676,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6017",
       "sourceNotes": "Verified against FishBase (SpecCode 6017) & WoRMS (AphiaID 219676); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -312,6 +344,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "expert",
+      "fishbaseId": 4306,
+      "wormsAphiaId": 272957,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4306",
       "sourceNotes": "Verified against FishBase (SpecCode 4306) & WoRMS (AphiaID 272957); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -346,6 +382,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 6015,
+      "wormsAphiaId": 219658,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6015",
       "sourceNotes": "Verified against FishBase (SpecCode 6015) & WoRMS (AphiaID 219658); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -380,6 +420,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 6016,
+      "wormsAphiaId": 277562,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6016",
       "sourceNotes": "Verified against FishBase (SpecCode 6016) & WoRMS (AphiaID 277562); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -414,6 +458,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 1266,
+      "wormsAphiaId": 712902,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/1266",
       "sourceNotes": "Verified against FishBase (SpecCode 1266) & WoRMS (AphiaID 712902); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -448,6 +496,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 1257,
+      "wormsAphiaId": 219628,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/1257",
       "sourceNotes": "Verified against FishBase (SpecCode 1257) & WoRMS (AphiaID 219628); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -482,6 +534,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 12023,
+      "wormsAphiaId": 219681,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12023",
       "sourceNotes": "Verified against FishBase (SpecCode 12023) & WoRMS (AphiaID 219681); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -516,6 +572,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 60074,
+      "wormsAphiaId": 278005,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/60074",
       "sourceNotes": "Verified against FishBase (SpecCode 60074) & WoRMS (AphiaID 278005); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -550,6 +610,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 23375,
+      "wormsAphiaId": 272962,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/23375",
       "sourceNotes": "Verified against FishBase (SpecCode 23375) & WoRMS (AphiaID 272962); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -584,6 +648,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 5951,
+      "wormsAphiaId": 219679,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5951",
       "sourceNotes": "Verified against FishBase (SpecCode 5951) & WoRMS (AphiaID 219679); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -618,6 +686,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 7208,
+      "wormsAphiaId": 278326,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7208",
       "sourceNotes": "Verified against FishBase (SpecCode 7208) & WoRMS (AphiaID 278326); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -652,6 +724,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 7246,
+      "wormsAphiaId": 219595,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7246",
       "sourceNotes": "Verified against FishBase (SpecCode 7246) & WoRMS (AphiaID 219595); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -686,6 +762,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 3876,
+      "wormsAphiaId": 280616,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3876",
       "sourceNotes": "Verified against FishBase (SpecCode 3876) & WoRMS (AphiaID 280616); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -722,6 +802,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 7217,
+      "wormsAphiaId": 276931,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7217",
       "sourceNotes": "Verified against FishBase (SpecCode 7217) & WoRMS (AphiaID 276931); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -758,6 +842,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 7789,
+      "wormsAphiaId": 219479,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7789",
       "sourceNotes": "Verified against FishBase (SpecCode 7789) & WoRMS (AphiaID 219479); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -792,6 +880,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 58585,
+      "wormsAphiaId": 279110,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/58585",
       "sourceNotes": "Verified against FishBase (SpecCode 58585) & WoRMS (AphiaID 279110); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -826,6 +918,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 4312,
+      "wormsAphiaId": 219571,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4312",
       "sourceNotes": "Verified against FishBase (SpecCode 4312) & WoRMS (AphiaID 219571); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -860,6 +956,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 25799,
+      "wormsAphiaId": 278334,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/25799",
       "sourceNotes": "Verified against FishBase (SpecCode 25799) & WoRMS (AphiaID 278334); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -894,6 +994,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 6629,
+      "wormsAphiaId": 219611,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6629",
       "sourceNotes": "Verified against FishBase (SpecCode 6629) & WoRMS (AphiaID 219611); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -928,6 +1032,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 6616,
+      "wormsAphiaId": 219612,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6616",
       "sourceNotes": "Verified against FishBase (SpecCode 6616) & WoRMS (AphiaID 219612); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -962,6 +1070,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 12750,
+      "wormsAphiaId": 277115,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12750",
       "sourceNotes": "Verified against FishBase (SpecCode 12750) & WoRMS (AphiaID 277115); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -996,6 +1108,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 7663,
+      "wormsAphiaId": 277686,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7663",
       "sourceNotes": "Verified against FishBase (SpecCode 7663) & WoRMS (AphiaID 277686); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1030,6 +1146,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 7561,
+      "wormsAphiaId": 219271,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7561",
       "sourceNotes": "Verified against FishBase (SpecCode 7561) & WoRMS (AphiaID 219271); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1064,6 +1184,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 6058,
+      "wormsAphiaId": 219340,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6058",
       "sourceNotes": "Verified against FishBase (SpecCode 6058) & WoRMS (AphiaID 219340); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1101,6 +1225,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 6033,
+      "wormsAphiaId": 277652,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6033",
       "sourceNotes": "Verified against FishBase (SpecCode 6033) & WoRMS (AphiaID 277652); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1135,6 +1263,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 59272,
+      "wormsAphiaId": 278376,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/59272",
       "sourceNotes": "Verified against FishBase (SpecCode 59272) & WoRMS (AphiaID 278376); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1169,6 +1301,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 6067,
+      "wormsAphiaId": 279304,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6067",
       "sourceNotes": "Verified against FishBase (SpecCode 6067) & WoRMS (AphiaID 279304); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1205,6 +1341,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5617,
+      "wormsAphiaId": 208915,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5617",
       "sourceNotes": "Verified against FishBase (SpecCode 5617) & WoRMS (AphiaID 208915); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1241,6 +1381,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4855,
+      "wormsAphiaId": 275759,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4855",
       "sourceNotes": "Verified against FishBase (SpecCode 4855) & WoRMS (AphiaID 275759); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1278,6 +1422,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4858,
+      "wormsAphiaId": 275776,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4858",
       "sourceNotes": "Verified against FishBase (SpecCode 4858) & WoRMS (AphiaID 275776); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1312,6 +1460,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "intermediate",
+      "fishbaseId": 4842,
+      "wormsAphiaId": 219042,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4842",
       "sourceNotes": "Verified against FishBase (SpecCode 4842) & WoRMS (AphiaID 219042); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1346,6 +1498,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "intermediate",
+      "fishbaseId": 4843,
+      "wormsAphiaId": 278282,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4843",
       "sourceNotes": "Verified against FishBase (SpecCode 4843) & WoRMS (AphiaID 278282); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1380,6 +1536,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "intermediate",
+      "fishbaseId": 5614,
+      "wormsAphiaId": 218954,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5614",
       "sourceNotes": "Verified against FishBase (SpecCode 5614) & WoRMS (AphiaID 218954); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1414,6 +1574,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 13041,
+      "wormsAphiaId": 277854,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/13041",
       "sourceNotes": "Verified against FishBase (SpecCode 13041) & WoRMS (AphiaID 277854); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1448,6 +1612,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "expert",
+      "fishbaseId": 5459,
+      "wormsAphiaId": 219014,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5459",
       "sourceNotes": "Verified against FishBase (SpecCode 5459) & WoRMS (AphiaID 219014); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1482,6 +1650,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "males",
       "careLevel": "expert",
+      "fishbaseId": 7801,
+      "wormsAphiaId": 219032,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7801",
       "sourceNotes": "Verified against FishBase (SpecCode 7801) & WoRMS (AphiaID 219032); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1516,6 +1688,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 15426,
+      "wormsAphiaId": 282494,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/15426",
       "sourceNotes": "Verified against FishBase (SpecCode 15426) & WoRMS (AphiaID 282494); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1550,6 +1726,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 5778,
+      "wormsAphiaId": 278349,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5778",
       "sourceNotes": "Verified against FishBase (SpecCode 5778) & WoRMS (AphiaID 278349); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1584,6 +1764,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 5773,
+      "wormsAphiaId": 713323,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5773",
       "sourceNotes": "Verified against FishBase (SpecCode 5773) & WoRMS (AphiaID 713323); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1618,6 +1802,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "intermediate",
+      "fishbaseId": 6568,
+      "wormsAphiaId": 218278,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6568",
       "sourceNotes": "Verified against FishBase (SpecCode 6568) & WoRMS (AphiaID 218278); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1652,6 +1840,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "intermediate",
+      "fishbaseId": 12719,
+      "wormsAphiaId": 1908909,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12719",
       "sourceNotes": "Verified against FishBase (SpecCode 12719) & WoRMS (AphiaID 1908909); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1686,6 +1878,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "intermediate",
+      "fishbaseId": 23766,
+      "wormsAphiaId": 1908920,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/23766",
       "sourceNotes": "Verified against FishBase (SpecCode 23766) & WoRMS (AphiaID 1908920); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1720,6 +1916,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 10771,
+      "wormsAphiaId": 282763,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10771",
       "sourceNotes": "Verified against FishBase (SpecCode 10771) & WoRMS (AphiaID 282763); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1758,6 +1958,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 7814,
+      "wormsAphiaId": 402161,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7814",
       "sourceNotes": "Verified against FishBase (SpecCode 7814) & WoRMS (AphiaID 402161); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1796,6 +2000,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5458,
+      "wormsAphiaId": 278830,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5458",
       "sourceNotes": "Verified against FishBase (SpecCode 5458) & WoRMS (AphiaID 278830); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1833,6 +2041,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 3607,
+      "wormsAphiaId": 278827,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3607",
       "sourceNotes": "Verified against FishBase (SpecCode 3607) & WoRMS (AphiaID 278827); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1870,6 +2082,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 7812,
+      "wormsAphiaId": 278848,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7812",
       "sourceNotes": "Verified against FishBase (SpecCode 7812) & WoRMS (AphiaID 278848); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1909,6 +2125,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 5454,
+      "wormsAphiaId": 211780,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5454",
       "sourceNotes": "Verified against FishBase (SpecCode 5454) & WoRMS (AphiaID 211780); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1948,6 +2168,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 6504,
+      "wormsAphiaId": 220001,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6504",
       "sourceNotes": "Verified against FishBase (SpecCode 6504) & WoRMS (AphiaID 220001); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -1987,6 +2211,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 3609,
+      "wormsAphiaId": 276012,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3609",
       "sourceNotes": "Verified against FishBase (SpecCode 3609) & WoRMS (AphiaID 276012); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2025,6 +2253,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "expert",
+      "fishbaseId": 6572,
+      "wormsAphiaId": 211773,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6572",
       "sourceNotes": "Verified against FishBase (SpecCode 6572) & WoRMS (AphiaID 211773); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2063,6 +2295,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 5661,
+      "wormsAphiaId": 276024,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5661",
       "sourceNotes": "Verified against FishBase (SpecCode 5661) & WoRMS (AphiaID 276024); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2101,6 +2337,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 5483,
+      "wormsAphiaId": 218758,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5483",
       "sourceNotes": "Verified against FishBase (SpecCode 5483) & WoRMS (AphiaID 218758); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2141,6 +2381,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 5565,
+      "wormsAphiaId": 218733,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5565",
       "sourceNotes": "Verified against FishBase (SpecCode 5565) & WoRMS (AphiaID 218733); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2181,6 +2425,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 5557,
+      "wormsAphiaId": 218730,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5557",
       "sourceNotes": "Verified against FishBase (SpecCode 5557) & WoRMS (AphiaID 218730); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2221,6 +2469,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 5580,
+      "wormsAphiaId": 218717,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5580",
       "sourceNotes": "Verified against FishBase (SpecCode 5580) & WoRMS (AphiaID 218717); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2260,6 +2512,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 5446,
+      "wormsAphiaId": 218738,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5446",
       "sourceNotes": "Verified against FishBase (SpecCode 5446) & WoRMS (AphiaID 218738); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2294,6 +2550,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 5586,
+      "wormsAphiaId": 277575,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5586",
       "sourceNotes": "Verified against FishBase (SpecCode 5586) & WoRMS (AphiaID 277575); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2328,6 +2588,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 5679,
+      "wormsAphiaId": 212811,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5679",
       "sourceNotes": "Verified against FishBase (SpecCode 5679) & WoRMS (AphiaID 212811); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2362,6 +2626,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 6919,
+      "wormsAphiaId": 276832,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6919",
       "sourceNotes": "Verified against FishBase (SpecCode 6919) & WoRMS (AphiaID 276832); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2396,6 +2664,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 12448,
+      "wormsAphiaId": 276836,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12448",
       "sourceNotes": "Verified against FishBase (SpecCode 12448) & WoRMS (AphiaID 276836); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2430,6 +2702,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 5700,
+      "wormsAphiaId": 276845,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5700",
       "sourceNotes": "Verified against FishBase (SpecCode 5700) & WoRMS (AphiaID 276845); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2464,6 +2740,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5110,
+      "wormsAphiaId": 212843,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5110",
       "sourceNotes": "Verified against FishBase (SpecCode 5110) & WoRMS (AphiaID 212843); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2498,6 +2778,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5281,
+      "wormsAphiaId": 280932,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5281",
       "sourceNotes": "Verified against FishBase (SpecCode 5281) & WoRMS (AphiaID 280932); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2532,6 +2816,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 12131,
+      "wormsAphiaId": 280933,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12131",
       "sourceNotes": "Verified against FishBase (SpecCode 12131) & WoRMS (AphiaID 280933); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2568,6 +2856,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 3332,
+      "wormsAphiaId": 275954,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3332",
       "sourceNotes": "Verified against FishBase (SpecCode 3332) & WoRMS (AphiaID 275954); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2604,6 +2896,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 12741,
+      "wormsAphiaId": 218336,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12741",
       "sourceNotes": "Verified against FishBase (SpecCode 12741) & WoRMS (AphiaID 218336); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2640,6 +2936,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 26181,
+      "wormsAphiaId": 218333,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/26181",
       "sourceNotes": "Verified against FishBase (SpecCode 26181) & WoRMS (AphiaID 218333); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2676,6 +2976,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5832,
+      "wormsAphiaId": 281678,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5832",
       "sourceNotes": "Verified against FishBase (SpecCode 5832) & WoRMS (AphiaID 281678); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2712,6 +3016,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 5833,
+      "wormsAphiaId": 218865,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5833",
       "sourceNotes": "Verified against FishBase (SpecCode 5833) & WoRMS (AphiaID 218865); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2748,6 +3056,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5445,
+      "wormsAphiaId": 218854,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5445",
       "sourceNotes": "Verified against FishBase (SpecCode 5445) & WoRMS (AphiaID 218854); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2785,6 +3097,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 4629,
+      "wormsAphiaId": 273929,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4629",
       "sourceNotes": "Verified against FishBase (SpecCode 4629) & WoRMS (AphiaID 273929); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2822,6 +3138,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 4628,
+      "wormsAphiaId": 273917,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4628",
       "sourceNotes": "Verified against FishBase (SpecCode 4628) & WoRMS (AphiaID 273917); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2856,6 +3176,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "advanced",
+      "fishbaseId": 12644,
+      "wormsAphiaId": 273264,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12644",
       "sourceNotes": "Verified against FishBase (SpecCode 12644) & WoRMS (AphiaID 273264); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2890,6 +3214,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "advanced",
+      "fishbaseId": 12740,
+      "wormsAphiaId": 273257,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12740",
       "sourceNotes": "Verified against FishBase (SpecCode 12740) & WoRMS (AphiaID 273257); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2924,6 +3252,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "intermediate",
+      "fishbaseId": 7981,
+      "wormsAphiaId": 315019,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7981",
       "sourceNotes": "Verified against FishBase (SpecCode 7981) & WoRMS (AphiaID 315019); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2958,6 +3290,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 3684,
+      "wormsAphiaId": 276442,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3684",
       "sourceNotes": "Verified against FishBase (SpecCode 3684) & WoRMS (AphiaID 276442); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -2992,6 +3328,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "expert",
+      "fishbaseId": 46578,
+      "wormsAphiaId": 276476,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/46578",
       "sourceNotes": "Verified against FishBase (SpecCode 46578) & WoRMS (AphiaID 276476); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3028,6 +3368,10 @@
       "predatorRisk": "all_smaller",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 5195,
+      "wormsAphiaId": 159559,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5195",
       "sourceNotes": "Verified against FishBase (SpecCode 5195) & WoRMS (AphiaID 159559); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3064,6 +3408,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "males",
       "careLevel": "intermediate",
+      "fishbaseId": 4912,
+      "wormsAphiaId": 1871495,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4912",
       "sourceNotes": "Verified against FishBase (SpecCode 4912) & WoRMS (AphiaID 1871495); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3103,6 +3451,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 1311,
+      "wormsAphiaId": 219883,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/1311",
       "sourceNotes": "Verified against FishBase (SpecCode 1311) & WoRMS (AphiaID 219883); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3143,6 +3495,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5839,
+      "wormsAphiaId": 219890,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5839",
       "sourceNotes": "Verified against FishBase (SpecCode 5839) & WoRMS (AphiaID 219890); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3179,6 +3535,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "males",
       "careLevel": "intermediate",
+      "fishbaseId": 6030,
+      "wormsAphiaId": 219897,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6030",
       "sourceNotes": "Verified against FishBase (SpecCode 6030) & WoRMS (AphiaID 219897); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3219,6 +3579,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 6544,
+      "wormsAphiaId": 219947,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6544",
       "sourceNotes": "Verified against FishBase (SpecCode 6544) & WoRMS (AphiaID 219947); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3259,6 +3623,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 4659,
+      "wormsAphiaId": 127402,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4659",
       "sourceNotes": "Verified against FishBase (SpecCode 4659) & WoRMS (AphiaID 127402); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3297,6 +3665,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 7849,
+      "wormsAphiaId": 220054,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7849",
       "sourceNotes": "Verified against FishBase (SpecCode 7849) & WoRMS (AphiaID 220054); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3333,6 +3705,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 5388,
+      "wormsAphiaId": 217469,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5388",
       "sourceNotes": "Verified against FishBase (SpecCode 5388) & WoRMS (AphiaID 217469); Reef2Reef / r/ReefTank husbandry consensus."
     },
     {
@@ -3367,6 +3743,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": null,
+      "wormsAphiaId": 207032,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207032",
       "sourceNotes": "Verified against WoRMS (AphiaID 207032); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3401,6 +3781,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": null,
+      "wormsAphiaId": 207023,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207023",
       "sourceNotes": "Verified against WoRMS (AphiaID 207023); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3435,6 +3819,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "expert",
+      "fishbaseId": null,
+      "wormsAphiaId": 207105,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207105",
       "sourceNotes": "Verified against WoRMS (AphiaID 207105); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3469,6 +3857,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 287698,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287698",
       "sourceNotes": "Verified against WoRMS (AphiaID 287698); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3503,6 +3895,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 207185,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207185",
       "sourceNotes": "Verified against WoRMS (AphiaID 207185); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3537,6 +3933,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 763800,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=763800",
       "sourceNotes": "Verified against WoRMS (AphiaID 763800); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3571,6 +3971,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 206982,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206982",
       "sourceNotes": "Verified against WoRMS (AphiaID 206982); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3605,6 +4009,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 206953,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206953",
       "sourceNotes": "Verified against WoRMS (AphiaID 206953); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3639,6 +4047,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 207617,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207617",
       "sourceNotes": "Verified against WoRMS (AphiaID 207617); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3673,6 +4085,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1048073,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1048073",
       "sourceNotes": "Verified against WoRMS (AphiaID 1048073); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3707,6 +4123,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1048074,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1048074",
       "sourceNotes": "Verified against WoRMS (AphiaID 1048074); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3741,6 +4161,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 886929,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=886929",
       "sourceNotes": "Verified against WoRMS (AphiaID 886929); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3775,6 +4199,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 550314,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=550314",
       "sourceNotes": "Verified against WoRMS (AphiaID 550314); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3809,6 +4237,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": null,
+      "wormsAphiaId": 207618,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207618",
       "sourceNotes": "Verified against WoRMS (AphiaID 207618); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3843,6 +4275,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 289843,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289843",
       "sourceNotes": "Verified against WoRMS (AphiaID 289843); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3877,6 +4313,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 289577,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289577",
       "sourceNotes": "Verified against WoRMS (AphiaID 289577); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3911,6 +4351,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 207495,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207495",
       "sourceNotes": "Verified against WoRMS (AphiaID 207495); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3945,6 +4389,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 207386,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207386",
       "sourceNotes": "Verified against WoRMS (AphiaID 207386); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -3979,6 +4427,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": null,
+      "wormsAphiaId": 207219,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207219",
       "sourceNotes": "Verified against WoRMS (AphiaID 207219); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4013,6 +4465,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 207446,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207446",
       "sourceNotes": "Verified against WoRMS (AphiaID 207446); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4047,6 +4503,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 206284,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206284",
       "sourceNotes": "Verified against WoRMS (AphiaID 206284); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4081,6 +4541,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 288461,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=288461",
       "sourceNotes": "Verified against WoRMS (AphiaID 288461); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4115,6 +4579,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 267394,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=267394",
       "sourceNotes": "Verified against WoRMS (AphiaID 267394); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4149,6 +4617,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 290995,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290995",
       "sourceNotes": "Verified against WoRMS (AphiaID 290995); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4183,6 +4655,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 146763,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=146763",
       "sourceNotes": "Verified against WoRMS (AphiaID 146763); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4217,6 +4693,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 517640,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=517640",
       "sourceNotes": "Verified against WoRMS (AphiaID 517640); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4251,6 +4731,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 205483,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205483",
       "sourceNotes": "Verified against WoRMS (AphiaID 205483); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4285,6 +4769,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 287872,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287872",
       "sourceNotes": "Verified against WoRMS (AphiaID 287872); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4319,6 +4807,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1608860,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1608860",
       "sourceNotes": "Verified against WoRMS (AphiaID 1608860); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4353,6 +4845,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 241289,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=241289",
       "sourceNotes": "Verified against WoRMS (AphiaID 241289); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4390,6 +4886,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 158365,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158365",
       "sourceNotes": "Verified against WoRMS (AphiaID 158365); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4424,6 +4924,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 515365,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515365",
       "sourceNotes": "Verified against WoRMS (AphiaID 515365); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4460,6 +4964,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 210370,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210370",
       "sourceNotes": "Verified against WoRMS (AphiaID 210370); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4498,6 +5006,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 107534,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107534",
       "sourceNotes": "Verified against WoRMS (AphiaID 107534); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4535,6 +5047,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 421990,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=421990",
       "sourceNotes": "Verified against WoRMS (AphiaID 421990); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4571,6 +5087,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 367527,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367527",
       "sourceNotes": "Verified against WoRMS (AphiaID 367527); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4605,6 +5125,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 368215,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=368215",
       "sourceNotes": "Verified against WoRMS (AphiaID 368215); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4639,6 +5163,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 567234,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=567234",
       "sourceNotes": "Verified against WoRMS (AphiaID 567234); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4673,6 +5201,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 877061,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=877061",
       "sourceNotes": "Verified against WoRMS (AphiaID 877061); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4707,6 +5239,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 413380,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=413380",
       "sourceNotes": "Verified against WoRMS (AphiaID 413380); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4741,6 +5277,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 137760,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137760",
       "sourceNotes": "Verified against WoRMS (AphiaID 137760); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4775,6 +5315,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 419499,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=419499",
       "sourceNotes": "Verified against WoRMS (AphiaID 419499); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4809,6 +5353,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 565370,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=565370",
       "sourceNotes": "Verified against WoRMS (AphiaID 565370); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4843,6 +5391,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 214476,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=214476",
       "sourceNotes": "Verified against WoRMS (AphiaID 214476); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4877,6 +5429,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": null,
+      "wormsAphiaId": 207675,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207675",
       "sourceNotes": "Verified against WoRMS (AphiaID 207675); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4911,6 +5467,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 382205,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=382205",
       "sourceNotes": "Verified against WoRMS (AphiaID 382205); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4949,6 +5509,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 289898,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289898",
       "sourceNotes": "Verified against WoRMS (AphiaID 289898); Reef2Reef / Tidal Gardens reef husbandry consensus."
     },
     {
@@ -4983,6 +5547,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10691,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10691",
       "sourceNotes": "Verified against FishBase (SpecCode 10691); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5017,6 +5585,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 8195,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/8195",
       "sourceNotes": "Verified against FishBase (SpecCode 8195); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5051,6 +5623,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 12370,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12370",
       "sourceNotes": "Verified against FishBase (SpecCode 12370); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5085,6 +5661,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12376,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12376",
       "sourceNotes": "Verified against FishBase (SpecCode 12376); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5119,6 +5699,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4682,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4682",
       "sourceNotes": "Verified against FishBase (SpecCode 4682); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5153,6 +5737,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 10660,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10660",
       "sourceNotes": "Verified against FishBase (SpecCode 10660); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5187,6 +5775,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 46294,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/46294",
       "sourceNotes": "Verified against FishBase (SpecCode 46294); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5221,6 +5813,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10654,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10654",
       "sourceNotes": "Verified against FishBase (SpecCode 10654); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5255,6 +5851,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10656,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10656",
       "sourceNotes": "Verified against FishBase (SpecCode 10656); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5289,6 +5889,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10664,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10664",
       "sourceNotes": "Verified against FishBase (SpecCode 10664); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5323,6 +5927,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10642,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10642",
       "sourceNotes": "Verified against FishBase (SpecCode 10642); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5357,6 +5965,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10683,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10683",
       "sourceNotes": "Verified against FishBase (SpecCode 10683); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5391,6 +6003,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10881,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10881",
       "sourceNotes": "Verified against FishBase (SpecCode 10881); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5425,6 +6041,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 22509,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/22509",
       "sourceNotes": "Verified against FishBase (SpecCode 22509); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5459,6 +6079,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 27073,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/27073",
       "sourceNotes": "Verified against FishBase (SpecCode 27073); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5493,6 +6117,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 63298,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/63298",
       "sourceNotes": "Verified against FishBase (SpecCode 63298); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5527,6 +6155,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 24410,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/24410",
       "sourceNotes": "Verified against FishBase (SpecCode 24410); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5561,6 +6193,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4771,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4771",
       "sourceNotes": "Verified against FishBase (SpecCode 4771); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5597,6 +6233,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4768,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4768",
       "sourceNotes": "Verified against FishBase (SpecCode 4768); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5633,6 +6273,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 4768,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4768",
       "sourceNotes": "Verified against FishBase (SpecCode 4768); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5669,6 +6313,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "males",
       "careLevel": "intermediate",
+      "fishbaseId": 4768,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4768",
       "sourceNotes": "Verified against FishBase (SpecCode 4768, Betta splendens species complex; ornamental wild-type hybrid involving B. mahachaiensis and B. smaragdina) & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5703,6 +6351,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4774,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4774",
       "sourceNotes": "Verified against FishBase (SpecCode 4774); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5737,6 +6389,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 11201,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/11201",
       "sourceNotes": "Verified against FishBase (SpecCode 11201); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5771,6 +6427,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4674,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4674",
       "sourceNotes": "Verified against FishBase (SpecCode 4674); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5807,6 +6467,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12082,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12082",
       "sourceNotes": "Verified against FishBase (SpecCode 12082); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5841,6 +6505,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4729,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4729",
       "sourceNotes": "Verified against FishBase (SpecCode 4729); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5875,6 +6543,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4675,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4675",
       "sourceNotes": "Verified against FishBase (SpecCode 4675); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5909,6 +6581,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": 11235,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/11235",
       "sourceNotes": "Verified against FishBase (SpecCode 11235); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5945,6 +6621,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4777,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4777",
       "sourceNotes": "Verified against FishBase (SpecCode 4777); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -5983,6 +6663,10 @@
       "predatorRisk": "all_smaller",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 3612,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3612",
       "sourceNotes": "Verified against FishBase (SpecCode 3612); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6019,6 +6703,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 4717,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4717",
       "sourceNotes": "Verified against FishBase (SpecCode 4717); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6053,6 +6741,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": 11185,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/11185",
       "sourceNotes": "Verified against FishBase (SpecCode 11185); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6089,6 +6781,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 12305,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12305",
       "sourceNotes": "Verified against FishBase (SpecCode 12305); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6123,6 +6819,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 15902,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/15902",
       "sourceNotes": "Verified against FishBase (SpecCode 15902); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6159,6 +6859,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "beginner",
+      "fishbaseId": 12282,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12282",
       "sourceNotes": "Verified against FishBase (SpecCode 12282); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6195,6 +6899,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "intermediate",
+      "fishbaseId": 26703,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/26703",
       "sourceNotes": "Verified against FishBase (SpecCode 26703); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6231,6 +6939,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 4727,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4727",
       "sourceNotes": "Verified against FishBase (SpecCode 4727); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6268,6 +6980,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 3615,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3615",
       "sourceNotes": "Verified against FishBase (SpecCode 3615); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6304,6 +7020,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 4676,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4676",
       "sourceNotes": "Verified against FishBase (SpecCode 4676); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6341,6 +7061,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 52199,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/52199",
       "sourceNotes": "Verified against FishBase (SpecCode 52199); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6375,6 +7099,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 11136,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/11136",
       "sourceNotes": "Verified against FishBase (SpecCode 11136); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6412,6 +7140,10 @@
       "predatorRisk": "all_smaller",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 3616,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3616",
       "sourceNotes": "Verified against FishBase (SpecCode 3616); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6449,6 +7181,10 @@
       "predatorRisk": "all_smaller",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "intermediate",
+      "fishbaseId": 12209,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12209",
       "sourceNotes": "Verified against FishBase (SpecCode 12209); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6485,6 +7221,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "territorial_pairs",
       "careLevel": "beginner",
+      "fishbaseId": 7778,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7778",
       "sourceNotes": "Verified against FishBase (SpecCode 7778); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6522,6 +7262,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "beginner",
+      "fishbaseId": 2327,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/2327",
       "sourceNotes": "Verified against FishBase (SpecCode 2327); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6559,6 +7303,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "crowd_dispersal",
       "careLevel": "intermediate",
+      "fishbaseId": 53380,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/53380",
       "sourceNotes": "Verified against FishBase (SpecCode 53380); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6596,6 +7344,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "beginner",
+      "fishbaseId": 60044,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/60044",
       "sourceNotes": "Verified against FishBase (SpecCode 60044); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6632,6 +7384,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 2173,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/2173",
       "sourceNotes": "Verified against FishBase (SpecCode 2173); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6666,6 +7422,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 8744,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/8744",
       "sourceNotes": "Verified against FishBase (SpecCode 8744); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6700,6 +7460,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 3228,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3228",
       "sourceNotes": "Verified against FishBase (SpecCode 3228); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6734,6 +7498,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 63223,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/63223",
       "sourceNotes": "Verified against FishBase (SpecCode 63223); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6768,6 +7536,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 3232,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3232",
       "sourceNotes": "Verified against FishBase (SpecCode 3232); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6802,6 +7574,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 3226,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3226",
       "sourceNotes": "Verified against FishBase (SpecCode 3226); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6836,6 +7612,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4680,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4680",
       "sourceNotes": "Verified against FishBase (SpecCode 4680); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6870,6 +7650,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "harem_only",
       "careLevel": "beginner",
+      "fishbaseId": 3231,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3231",
       "sourceNotes": "Verified against FishBase (SpecCode 3231); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6904,6 +7688,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 3224,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3224",
       "sourceNotes": "Verified against FishBase (SpecCode 3224); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6938,6 +7726,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 7777,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/7777",
       "sourceNotes": "Verified against FishBase (SpecCode 7777); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -6972,6 +7764,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12188,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12188",
       "sourceNotes": "Verified against FishBase (SpecCode 12188); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7006,6 +7802,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12194,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12194",
       "sourceNotes": "Verified against FishBase (SpecCode 12194); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7040,6 +7840,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 46235,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/46235",
       "sourceNotes": "Verified against FishBase (SpecCode 46235); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7074,6 +7878,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10926,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10926",
       "sourceNotes": "Verified against FishBase (SpecCode 10926); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7108,6 +7916,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12199,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12199",
       "sourceNotes": "Verified against FishBase (SpecCode 12199); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7142,6 +7954,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 46083,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/46083",
       "sourceNotes": "Verified against FishBase (SpecCode 46083); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7176,6 +7992,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 67132,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/67132",
       "sourceNotes": "Verified against FishBase (SpecCode 67132); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7212,6 +8032,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 13115,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/13115",
       "sourceNotes": "Verified against FishBase (SpecCode 13115); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7246,6 +8070,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 9599,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/9599",
       "sourceNotes": "Verified against FishBase (SpecCode 9599); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7280,6 +8108,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12276,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12276",
       "sourceNotes": "Verified against FishBase (SpecCode 12276); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7317,6 +8149,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 10897,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10897",
       "sourceNotes": "Verified against FishBase (SpecCode 10897); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7354,6 +8190,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 24687,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/24687",
       "sourceNotes": "Verified against FishBase (SpecCode 24687); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7391,6 +8231,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10910,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10910",
       "sourceNotes": "Verified against FishBase (SpecCode 10910); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7425,6 +8269,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 26831,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/26831",
       "sourceNotes": "Verified against FishBase (SpecCode 26831); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7461,6 +8309,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 3016,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/3016",
       "sourceNotes": "Verified against FishBase (SpecCode 3016); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7498,6 +8350,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12255,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12255",
       "sourceNotes": "Verified against FishBase (SpecCode 12255); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7532,6 +8388,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 23347,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/23347",
       "sourceNotes": "Verified against FishBase (SpecCode 23347); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7566,6 +8426,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 50462,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/50462",
       "sourceNotes": "Verified against FishBase (SpecCode 50462); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7600,6 +8464,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12063,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12063",
       "sourceNotes": "Verified against FishBase (SpecCode 12063); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7636,6 +8504,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 25741,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/25741",
       "sourceNotes": "Verified against FishBase (SpecCode 25741, Pterygoplichthys pardalis, max 57.8 cm TL; aquarium trade 'Common Sailfin Pleco' also includes P. gibbiceps, both 18-24 in adults unlike true Hypostomus plecostomus) & USGS NAS / r/Aquariums consensus."
     },
     {
@@ -7670,6 +8542,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": 53570,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/53570",
       "sourceNotes": "Verified against FishBase (SpecCode 53570); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7704,6 +8580,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 52350,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/52350",
       "sourceNotes": "Verified against FishBase (SpecCode 52350); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7738,6 +8618,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 50053,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/50053",
       "sourceNotes": "Verified against FishBase (SpecCode 50053); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7772,6 +8656,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 12298,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12298",
       "sourceNotes": "Verified against FishBase (SpecCode 12298); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7806,6 +8694,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 6147,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/6147",
       "sourceNotes": "Verified against FishBase (SpecCode 6147); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7840,6 +8732,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4766,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4766",
       "sourceNotes": "Verified against FishBase (SpecCode 4766); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7874,6 +8770,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 64645,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/64645",
       "sourceNotes": "Verified against FishBase (SpecCode 64645); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7910,6 +8810,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4714,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4714",
       "sourceNotes": "Verified against FishBase (SpecCode 4714); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7944,6 +8848,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 24148,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/24148",
       "sourceNotes": "Verified against FishBase (SpecCode 24148); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -7978,6 +8886,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 12143,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12143",
       "sourceNotes": "Verified against FishBase (SpecCode 12143); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8012,6 +8924,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4653,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4653",
       "sourceNotes": "Verified against FishBase (SpecCode 4653); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8046,6 +8962,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10824,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10824",
       "sourceNotes": "Verified against FishBase (SpecCode 10824); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8080,6 +9000,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10829,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10829",
       "sourceNotes": "Verified against FishBase (SpecCode 10829); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8114,6 +9038,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4758,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4758",
       "sourceNotes": "Verified against FishBase (SpecCode 4758); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8148,6 +9076,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4758,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4758",
       "sourceNotes": "Verified against FishBase (SpecCode 4758); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8182,6 +9114,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 9821,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/9821",
       "sourceNotes": "Verified against FishBase (SpecCode 9821); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8218,6 +9154,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 4690,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4690",
       "sourceNotes": "Verified against FishBase (SpecCode 4690); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8254,6 +9194,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "males",
       "careLevel": "beginner",
+      "fishbaseId": 9739,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/9739",
       "sourceNotes": "Verified against FishBase (SpecCode 9739); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8288,6 +9232,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10489,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10489",
       "sourceNotes": "Verified against FishBase (SpecCode 10489); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8322,6 +9270,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10516,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10516",
       "sourceNotes": "Verified against FishBase (SpecCode 10516); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8356,6 +9308,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10497,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10497",
       "sourceNotes": "Verified against FishBase (SpecCode 10497); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8390,6 +9346,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 22673,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/22673",
       "sourceNotes": "Verified against FishBase (SpecCode 22673); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8424,6 +9384,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 10530,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10530",
       "sourceNotes": "Verified against FishBase (SpecCode 10530); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8458,6 +9422,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 69397,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/69397",
       "sourceNotes": "Verified against FishBase (SpecCode 69397); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8495,6 +9463,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 271,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/271",
       "sourceNotes": "Verified against FishBase (SpecCode 271); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8532,6 +9504,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 271,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/271",
       "sourceNotes": "Verified against FishBase (SpecCode 271); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8569,6 +9545,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 271,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/271",
       "sourceNotes": "Verified against FishBase (SpecCode 271); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8603,6 +9583,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": 4785,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4785",
       "sourceNotes": "Verified against FishBase (SpecCode 4785); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8639,6 +9623,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 5024,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/5024",
       "sourceNotes": "Verified against FishBase (SpecCode 5024); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8676,6 +9664,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 25293,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/25293",
       "sourceNotes": "Verified against FishBase (SpecCode 25293); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8713,6 +9705,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": 51376,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/51376",
       "sourceNotes": "Verified against FishBase (SpecCode 51376); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8750,6 +9746,10 @@
       "predatorRisk": "inverts_only",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 25175,
+      "wormsAphiaId": 994327,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/25175",
       "sourceNotes": "Verified against FishBase (SpecCode 25175) & WoRMS (AphiaID 994327); SeriouslyFish & r/Aquariums brackish husbandry consensus."
     },
     {
@@ -8784,6 +9784,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "intermediate",
+      "fishbaseId": 2075,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/2075",
       "sourceNotes": "Verified against FishBase (SpecCode 2075); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8820,6 +9824,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "advanced",
+      "fishbaseId": 12220,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12220",
       "sourceNotes": "Verified against FishBase (SpecCode 12220); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8856,6 +9864,10 @@
       "predatorRisk": "small_fish",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": 4830,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/4830",
       "sourceNotes": "Verified against FishBase (SpecCode 4830); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8890,6 +9902,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 10835,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/10835",
       "sourceNotes": "Verified against FishBase (SpecCode 10835); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8924,6 +9940,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": 12069,
+      "wormsAphiaId": null,
+      "sourceAuthority": "FishBase",
+      "sourceUrl": "https://www.fishbase.se/summary/12069",
       "sourceNotes": "Verified against FishBase (SpecCode 12069); SeriouslyFish & r/Aquariums / r/PlantedTank husbandry consensus."
     },
     {
@@ -8958,6 +9978,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1579333,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1579333",
       "sourceNotes": "Verified against WoRMS (AphiaID 1579333) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -8992,6 +10016,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1579333,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1579333",
       "sourceNotes": "Verified against WoRMS (AphiaID 1579333) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9026,6 +10054,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 586329,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=586329",
       "sourceNotes": "Verified against WoRMS (AphiaID 586329) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9060,6 +10092,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": null,
+      "wormsAphiaId": 877335,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=877335",
       "sourceNotes": "Verified against WoRMS (AphiaID 877335) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9094,6 +10130,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": 586093,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=586093",
       "sourceNotes": "Verified against WoRMS (AphiaID 586093) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9128,6 +10168,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 932400,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=932400",
       "sourceNotes": "Verified against WoRMS (AphiaID 932400) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9162,6 +10206,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1353177,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1353177",
       "sourceNotes": "Verified against WoRMS (AphiaID 1353177) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9196,6 +10244,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 848365,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=848365",
       "sourceNotes": "Verified against WoRMS (AphiaID 848365) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9232,6 +10284,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1027029,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1027029",
       "sourceNotes": "Verified against WoRMS (AphiaID 1027029) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9266,6 +10322,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 1001496,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1001496",
       "sourceNotes": "Verified against WoRMS (AphiaID 1001496) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9300,6 +10360,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 225694,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=225694",
       "sourceNotes": "Verified against WoRMS (AphiaID 225694) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9336,6 +10400,10 @@
       "predatorRisk": "tiny_inverts",
       "sameSpeciesConflict": "conspecifics",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": 885124,
+      "sourceAuthority": "WoRMS",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=885124",
       "sourceNotes": "Verified against WoRMS (AphiaID 885124) & GBIF; r/Aquariums / r/PlantedTank freshwater invertebrate consensus."
     },
     {
@@ -9370,6 +10438,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/anubias-barteri-var-barteri",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 2871871); aquascaping cultivation consensus."
     },
     {
@@ -9404,6 +10476,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/anubias-barteri-var-nana-petite-bonsai",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 2871871); aquascaping cultivation consensus."
     },
     {
@@ -9438,6 +10514,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/microsorum-pteropus",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 8451579); aquascaping cultivation consensus."
     },
     {
@@ -9472,6 +10552,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/microsorum-pteropus-windelov",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 8451579); aquascaping cultivation consensus."
     },
     {
@@ -9506,6 +10590,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/rotala-rotundifolia",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 7122825); aquascaping cultivation consensus."
     },
     {
@@ -9540,6 +10628,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/rotala-rotundifolia-h-ra",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 7122825); aquascaping cultivation consensus."
     },
     {
@@ -9574,6 +10666,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/micranthemum-tweediei-monte-carlo-025-tc",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 7542227); aquascaping cultivation consensus."
     },
     {
@@ -9608,6 +10704,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "advanced",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/hemianthus-callitrichoides-cuba",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 3724241); aquascaping cultivation consensus. Accepted botanical name Micranthemum callitrichoides (POWO/GBIF 3724241; widely sold under synonym Hemianthus callitrichoides 'Cuba')."
     },
     {
@@ -9642,6 +10742,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/echinodorus-grisebachii-bleherae",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 10282035); aquascaping cultivation consensus."
     },
     {
@@ -9676,6 +10780,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/vallisneria-americana",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 2865501); aquascaping cultivation consensus."
     },
     {
@@ -9710,6 +10818,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/vallisneria-spiralis",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 2865526); aquascaping cultivation consensus."
     },
     {
@@ -9744,6 +10856,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/cryptocoryne-wendtii-green-109-tc",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 2869214); aquascaping cultivation consensus."
     },
     {
@@ -9778,6 +10894,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/cryptocoryne-parva-106-tc",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 2869202); aquascaping cultivation consensus."
     },
     {
@@ -9812,6 +10932,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/bucephalandra-kedagang-139b-tc",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 2869473); aquascaping cultivation consensus."
     },
     {
@@ -9846,6 +10970,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "GBIF",
+      "sourceUrl": "https://www.gbif.org/species/2869473",
       "sourceNotes": "Verified against GBIF & GBIF Backbone Taxonomy (GBIF 2869473); aquascaping cultivation consensus. Bornean locality cultivar of genus Bucephalandra (Araceae, GBIF 2869473)."
     },
     {
@@ -9880,6 +11008,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/taxiphyllum-barbieri-bogor-moss-003-tc",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 12264430); aquascaping cultivation consensus."
     },
     {
@@ -9914,6 +11046,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/vesicularia-montagnei-christmas-moss-003a-tc",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 5283694); aquascaping cultivation consensus."
     },
     {
@@ -9948,6 +11084,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/ludwigia-palustris-super-red",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 5421025); aquascaping cultivation consensus."
     },
     {
@@ -9982,6 +11122,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/eleocharis-acicularis",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 2717570); aquascaping cultivation consensus."
     },
     {
@@ -10016,6 +11160,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "intermediate",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Tropica",
+      "sourceUrl": "https://tropica.com/products/alternanthera-reineckii-mini",
       "sourceNotes": "Verified against Tropica & GBIF Backbone Taxonomy (GBIF 3674859); aquascaping cultivation consensus."
     },
     {
@@ -10050,6 +11198,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/staurogyne-repens",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 3773480); aquascaping cultivation consensus."
     },
     {
@@ -10084,6 +11236,10 @@
       "predatorRisk": "none",
       "sameSpeciesConflict": "none",
       "careLevel": "beginner",
+      "fishbaseId": null,
+      "wormsAphiaId": null,
+      "sourceAuthority": "Flowgrow",
+      "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/phyllanthus-fluitans",
       "sourceNotes": "Verified against Flowgrow & GBIF Backbone Taxonomy (GBIF 5381811); aquascaping cultivation consensus."
     }
   ]

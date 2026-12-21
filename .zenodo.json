@@ -1,0 +1,40 @@
+{
+  "title": "Aquarium Species Husbandry Baselines & Commercial Equipment Specifications",
+  "upload_type": "dataset",
+  "description": "Clean-room aquarium dataset: 289 freshwater/saltwater species husbandry baselines (FishBase/WoRMS provenance, min swim length, chemistry, reef safety) & 104 commercial tank/filter specs (JSON + CSV).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "aquarium",
+    "reef-tank",
+    "fishkeeping",
+    "marine-biology",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://tank.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

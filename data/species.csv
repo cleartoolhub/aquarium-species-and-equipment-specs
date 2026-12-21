@@ -1,290 +1,290 @@
-id,commonName,scientificName,waterType,category,family,adultSizeInches,minTankGallons,minTankLengthInches,tempMinF,tempMaxF,phMin,phMax,salinityMinSg,salinityMaxSg,aggression,schoolingMin,reefSafe,stockingOrderTier,careLevel
-ocellaris-clownfish,Ocellaris Clownfish,Amphiprion ocellaris,saltwater,fish,Pomacentridae,3,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-percula-clownfish,True Percula Clownfish,Amphiprion percula,saltwater,fish,Pomacentridae,3,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-maroon-clownfish,Maroon Clownfish,Amphiprion biaculeatus,saltwater,fish,Pomacentridae,6,40,36,74,80,8,8.4,1.023,1.026,4,1,safe,4,intermediate
-clarkii-clownfish,Clarkii Clownfish,Amphiprion clarkii,saltwater,fish,Pomacentridae,5,30,30,74,80,8,8.4,1.023,1.026,3,1,safe,3,beginner
-pink-skunk-clownfish,Pink Skunk Clownfish,Amphiprion perideraion,saltwater,fish,Pomacentridae,3.5,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-tomato-clownfish,Tomato Clownfish,Amphiprion frenatus,saltwater,fish,Pomacentridae,5,30,30,74,80,8,8.4,1.023,1.026,4,1,safe,4,beginner
-yellow-tang,Yellow Tang,Zebrasoma flavescens,saltwater,fish,Acanthuridae,8,100,48,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate
-blue-hippo-tang,Blue Hippo Tang,Paracanthurus hepatus,saltwater,fish,Acanthuridae,12,180,72,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate
-achilles-tang,Achilles Tang,Acanthurus achilles,saltwater,fish,Acanthuridae,9.5,180,72,75,79,8.1,8.4,1.024,1.026,5,1,safe,4,expert
-kole-yellow-eye-tang,Kole Yellow Eye Tang,Ctenochaetus strigosus,saltwater,fish,Acanthuridae,7,75,48,75,80,8.1,8.4,1.023,1.026,2,1,safe,4,intermediate
-tomini-tang,Tomini Tang,Ctenochaetus tominiensis,saltwater,fish,Acanthuridae,6,70,48,75,80,8.1,8.4,1.023,1.026,2,1,safe,4,intermediate
-sailfin-tang,Sailfin Tang,Zebrasoma velifer,saltwater,fish,Acanthuridae,15,180,72,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate
-powder-blue-tang,Powder Blue Tang,Acanthurus leucosternon,saltwater,fish,Acanthuridae,9,125,60,75,80,8.1,8.4,1.024,1.026,5,1,safe,4,advanced
-purple-tang,Purple Tang,Zebrasoma xanthurum,saltwater,fish,Acanthuridae,10,100,48,75,80,8.1,8.4,1.023,1.026,4,1,safe,4,intermediate
-naso-tang,Blonde Naso Tang,Naso elegans,saltwater,fish,Acanthuridae,18,220,72,75,80,8.1,8.4,1.023,1.026,2,1,safe,4,advanced
-powder-brown-tang,Powder Brown Tang,Acanthurus japonicus,saltwater,fish,Acanthuridae,8.5,125,60,75,80,8.1,8.4,1.024,1.026,4,1,safe,4,advanced
-scopas-tang,Scopas Tang,Zebrasoma scopas,saltwater,fish,Acanthuridae,8,75,48,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate
-yellow-watchman-goby,Yellow Watchman Goby,Cryptocentrus cinctus,saltwater,fish,Gobiidae,4,20,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-diamond-watchman-goby,Diamond Watchman Goby,Valenciennea puellaris,saltwater,fish,Gobiidae,6,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,3,intermediate
-neon-blue-goby,Neon Blue Goby,Elacatinus oceanops,saltwater,fish,Gobiidae,2,10,16,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-yellow-clown-goby,Yellow Clown Goby,Gobiodon okinawae,saltwater,fish,Gobiidae,1.5,10,16,74,80,8,8.4,1.023,1.026,1,1,caution,1,beginner
-citron-clown-goby,Citron Clown Goby,Gobiodon citrinus,saltwater,fish,Gobiidae,2.5,15,20,74,80,8,8.4,1.023,1.026,1,1,caution,1,intermediate
-yasha-hase-goby,Yasha Hase Goby,Stonogobiops yasha,saltwater,fish,Gobiidae,2.5,10,16,74,80,8,8.4,1.023,1.026,1,1,safe,1,intermediate
-hi-fin-red-banded-goby,Hi Fin Red Banded Goby,Stonogobiops nematodes,saltwater,fish,Gobiidae,2.5,10,16,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-pink-spotted-watchman-goby,Pink Spotted Watchman Goby,Cryptocentrus leptocephalus,saltwater,fish,Gobiidae,4.5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-red-firefish,Red Firefish Goby,Nemateleotris magnifica,saltwater,fish,Microdesmidae,3,15,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-purple-firefish,Purple Firefish,Nemateleotris decora,saltwater,fish,Microdesmidae,3,15,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-helfrichi-firefish,Helfrichi Firefish,Nemateleotris helfrichi,saltwater,fish,Microdesmidae,2.5,15,20,72,78,8,8.4,1.023,1.026,1,1,safe,1,intermediate
-tailspot-blenny,Tailspot Blenny,Ecsenius stigmatura,saltwater,fish,Blenniidae,2.5,15,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-midas-blenny,Midas Blenny,Ecsenius midas,saltwater,fish,Blenniidae,5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-lawnmower-blenny,Lawnmower Blenny,Salarias fasciatus,saltwater,fish,Blenniidae,5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,3,beginner
-bicolor-blenny,Bicolor Blenny,Ecsenius bicolor,saltwater,fish,Blenniidae,4,29,30,74,80,8,8.4,1.023,1.026,2,1,caution,2,beginner
-starry-blenny,Starry Blenny,Salarias ramosus,saltwater,fish,Blenniidae,5.5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-forktail-blenny,Forktail Fang Blenny,Meiacanthus atrodorsalis,saltwater,fish,Blenniidae,4,30,30,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-six-line-wrasse,Six Line Wrasse,Pseudocheilinus hexataenia,saltwater,fish,Labridae,3,30,30,74,80,8,8.4,1.023,1.026,4,1,caution,4,beginner
-yellow-coris-wrasse,Yellow Coris Wrasse,Halichoeres chrysus,saltwater,fish,Labridae,5,50,36,74,80,8,8.4,1.023,1.026,2,1,caution,2,beginner
-melanurus-wrasse,Melanurus Wrasse,Halichoeres melanurus,saltwater,fish,Labridae,5.5,55,48,74,80,8,8.4,1.023,1.026,2,1,caution,3,beginner
-mccoskers-flasher-wrasse,McCosker's Flasher Wrasse,Paracheilinus mccoskeri,saltwater,fish,Labridae,3.5,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,2,intermediate
-carpenters-flasher-wrasse,Carpenter's Flasher Wrasse,Paracheilinus carpenteri,saltwater,fish,Labridae,3.5,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,2,intermediate
-exquisite-fairy-wrasse,Exquisite Fairy Wrasse,Cirrhilabrus exquisitus,saltwater,fish,Labridae,4.5,55,48,74,80,8,8.4,1.023,1.026,1,1,safe,2,intermediate
-lubbocks-fairy-wrasse,Lubbock's Fairy Wrasse,Cirrhilabrus lubbocki,saltwater,fish,Labridae,3.5,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,2,beginner
-blue-streak-cleaner-wrasse,Blue Streak Cleaner Wrasse,Labroides dimidiatus,saltwater,fish,Labridae,4.5,75,48,74,80,8,8.4,1.023,1.026,1,1,safe,2,expert
-blue-star-leopard-wrasse,Blue Star Leopard Wrasse,Macropharyngodon bipartitus,saltwater,fish,Labridae,5,75,48,74,80,8,8.4,1.023,1.026,1,1,safe,3,expert
-banggai-cardinalfish,Banggai Cardinalfish,Pterapogon kauderni,saltwater,fish,Apogonidae,3,20,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-pajama-cardinalfish,Pajama Cardinalfish,Sphaeramia nematoptera,saltwater,fish,Apogonidae,3.2,20,20,74,80,8,8.4,1.023,1.026,1,3,safe,1,beginner
-blue-eyed-cardinalfish,Blue-Eyed Threadfin Cardinal,Zoramia leptacanthus,saltwater,fish,Apogonidae,2.5,30,30,74,80,8,8.4,1.023,1.026,1,5,safe,1,intermediate
-lyretail-anthias,Lyretail Anthias,Pseudanthias squamipinnis,saltwater,fish,Anthiadidae,5,90,48,74,79,8.1,8.4,1.023,1.026,2,3,safe,2,intermediate
-bartletts-anthias,Bartlett's Anthias,Nemanthias bartlettorum,saltwater,fish,Anthiadidae,3.5,75,48,74,79,8.1,8.4,1.023,1.026,2,3,safe,2,intermediate
-ignitus-anthias,Ignitus Anthias,Nemanthias ignitus,saltwater,fish,Anthiadidae,3.5,75,48,74,79,8.1,8.4,1.023,1.026,1,4,safe,2,intermediate
-sunburst-anthias,Sunburst (Fathead) Anthias,Serranocirrhitus latus,saltwater,fish,Anthiadidae,4.5,50,36,72,78,8.1,8.4,1.023,1.026,1,1,safe,1,advanced
-flame-angelfish,Flame Angelfish,Centropyge loriculus,saltwater,fish,Pomacanthidae,4,55,36,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,intermediate
-coral-beauty-angelfish,Coral Beauty Angelfish,Centropyge bispinosa,saltwater,fish,Pomacanthidae,4,55,36,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,beginner
-cherub-pygmy-angelfish,Cherub Pygmy Angelfish,Centropyge argi,saltwater,fish,Pomacanthidae,3,40,36,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,intermediate
-potters-angelfish,Potter's Angelfish,Centropyge potteri,saltwater,fish,Pomacanthidae,4,55,48,73,78,8.1,8.4,1.023,1.026,3,1,caution,3,advanced
-bicolor-angelfish,Bicolor Angelfish,Centropyge bicolor,saltwater,fish,Pomacanthidae,6,70,48,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,advanced
-emperor-angelfish,Emperor Angelfish,Pomacanthus imperator,saltwater,fish,Pomacanthidae,15,220,72,74,80,8.1,8.4,1.022,1.026,4,1,not_safe,4,advanced
-queen-angelfish,Queen Angelfish,Holacanthus ciliaris,saltwater,fish,Pomacanthidae,18,250,72,74,80,8.1,8.4,1.022,1.026,4,1,not_safe,4,advanced
-regal-angelfish,Regal Angelfish,Pygoplites diacanthus,saltwater,fish,Pomacanthidae,10,125,60,74,79,8.1,8.4,1.023,1.026,2,1,caution,2,expert
-majestic-angelfish,Majestic (Blue Girdled) Angelfish,Pomacanthus navarchus,saltwater,fish,Pomacanthidae,11,180,72,74,80,8.1,8.4,1.023,1.026,3,1,not_safe,3,advanced
-copperband-butterflyfish,Copperband Butterflyfish,Chelmon rostratus,saltwater,fish,Chaetodontidae,8,100,48,74,79,8.1,8.4,1.023,1.026,1,1,caution,2,advanced
-raccoon-butterflyfish,Raccoon Butterflyfish,Chaetodon lunula,saltwater,fish,Chaetodontidae,8,100,48,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,intermediate
-auriga-butterflyfish,Auriga (Threadfin) Butterflyfish,Chaetodon auriga,saltwater,fish,Chaetodontidae,9,125,60,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,intermediate
-threadfin-butterflyfish,Pacific Double-Saddle Butterflyfish,Chaetodon ulietensis,saltwater,fish,Chaetodontidae,6,90,48,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,intermediate
-kleins-butterflyfish,Klein's Butterflyfish,Chaetodon kleinii,saltwater,fish,Chaetodontidae,5.5,75,48,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,beginner
-yellow-pyramid-butterflyfish,Yellow Pyramid Butterflyfish,Hemitaurichthys polylepis,saltwater,fish,Chaetodontidae,7,125,60,74,79,8.1,8.4,1.023,1.026,1,3,safe,2,intermediate
-blue-green-chromis,Blue Green Chromis,Chromis viridis,saltwater,fish,Pomacentridae,3.5,30,30,74,80,8,8.4,1.023,1.026,2,5,safe,2,beginner
-azure-damselfish,Azure Damselfish,Chrysiptera hemicyanea,saltwater,fish,Pomacentridae,2.5,20,20,74,80,8,8.4,1.023,1.026,3,1,safe,3,beginner
-yellowtail-damselfish,Yellowtail Blue Damselfish,Chrysiptera parasema,saltwater,fish,Pomacentridae,2.75,20,20,74,80,8,8.4,1.023,1.026,3,1,safe,4,beginner
-talbots-damselfish,Talbot's Damselfish,Chrysiptera talboti,saltwater,fish,Pomacentridae,2.5,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-three-stripe-damselfish,Three Stripe Damselfish,Dascyllus aruanus,saltwater,fish,Pomacentridae,3.5,30,30,74,80,8,8.4,1.022,1.026,5,1,safe,4,beginner
-royal-gramma,Royal Gramma Basslet,Gramma loreto,saltwater,fish,Grammatidae,3,25,24,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner
-black-cap-basslet,Black Cap Basslet,Gramma melacara,saltwater,fish,Grammatidae,4,30,30,73,79,8,8.4,1.023,1.026,2,1,safe,2,intermediate
-swissguard-basslet,Swissguard Basslet,Liopropoma rubre,saltwater,fish,Liopropomatidae,3.5,30,30,73,79,8,8.4,1.023,1.026,1,1,caution,1,intermediate
-orchid-dottyback,Orchid Dottyback,Pseudochromis fridmani,saltwater,fish,Pseudochromidae,3,25,24,74,80,8,8.4,1.023,1.026,3,1,caution,3,beginner
-neon-dottyback,Neon Dottyback,Pseudochromis aldabraensis,saltwater,fish,Pseudochromidae,4,30,30,74,80,8,8.4,1.023,1.026,4,1,caution,4,beginner
-flame-hawkfish,Flame Hawkfish,Neocirrhites armatus,saltwater,fish,Cirrhitidae,4,30,30,74,80,8,8.4,1.023,1.026,3,1,caution,3,beginner
-longnose-hawkfish,Longnose Hawkfish,Oxycirrhites typus,saltwater,fish,Cirrhitidae,5,30,30,74,80,8,8.4,1.023,1.026,2,1,caution,3,beginner
-falco-hawkfish,Falco Hawkfish,Cirrhitichthys falco,saltwater,fish,Cirrhitidae,3,30,30,74,80,8,8.4,1.023,1.026,3,1,caution,3,beginner
-foxface-lo,Foxface Lo,Siganus vulpinus,saltwater,fish,Siganidae,9,100,48,74,80,8.1,8.4,1.023,1.026,2,1,caution,3,beginner
-magnificent-foxface,Magnificent Foxface,Siganus magnificus,saltwater,fish,Siganidae,9,125,60,74,80,8.1,8.4,1.023,1.026,2,1,caution,3,intermediate
-green-mandarin-dragonet,Green Mandarin Dragonet,Synchiropus splendidus,saltwater,fish,Callionymidae,3,40,36,74,79,8.1,8.4,1.023,1.026,1,1,safe,3,advanced
-target-mandarin-dragonet,Spotted (Target) Mandarin,Synchiropus picturatus,saltwater,fish,Callionymidae,3,40,36,74,79,8.1,8.4,1.023,1.026,1,1,safe,3,advanced
-scooter-dragonet,Scooter Blenny (Dragonet),Synchiropus ocellatus,saltwater,fish,Callionymidae,3,30,30,74,79,8.1,8.4,1.023,1.026,1,1,safe,3,intermediate
-yellowhead-jawfish,Yellowhead Jawfish,Opistognathus aurifrons,saltwater,fish,Opistognathidae,4,30,30,74,79,8.1,8.4,1.023,1.026,1,1,safe,1,intermediate
-blue-spot-jawfish,Blue Spot Jawfish,Opistognathus rosenblatti,saltwater,fish,Opistognathidae,4.5,40,36,68,75,8.1,8.4,1.023,1.026,2,1,safe,1,expert
-volitan-lionfish,Volitan Lionfish,Pterois volitans,saltwater,fish,Scorpaenidae,15,125,60,74,80,8.1,8.4,1.022,1.026,3,1,caution,4,intermediate
-fuzzy-dwarf-lionfish,Fuzzy Dwarf Lionfish,Neochirus brachyptera,saltwater,fish,Scorpaenidae,7,40,36,74,80,8.1,8.4,1.022,1.026,2,1,caution,3,intermediate
-niger-triggerfish,Niger Triggerfish,Odonus niger,saltwater,fish,Balistidae,14,180,72,74,80,8.1,8.4,1.022,1.026,4,1,not_safe,4,intermediate
-picasso-triggerfish,Picasso (Humu) Triggerfish,Rhinecanthus aculeatus,saltwater,fish,Balistidae,10,125,60,74,80,8.1,8.4,1.022,1.026,5,1,not_safe,4,beginner
-blue-throat-triggerfish,Blue Throat Triggerfish,Xanthichthys auromarginatus,saltwater,fish,Balistidae,9,125,60,74,80,8.1,8.4,1.023,1.026,2,1,caution,3,intermediate
-valentini-puffer,Valentini Toby Puffer,Canthigaster valentini,saltwater,fish,Tetraodontidae,4,40,36,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,beginner
-porcupine-puffer,Porcupine Puffer,Diodon holocanthus,saltwater,fish,Diodontidae,14,180,72,74,80,8.1,8.4,1.022,1.026,3,1,not_safe,4,intermediate
-matted-filefish,Aiptasia-Eating Matted Filefish,Acreichthys tomentosus,saltwater,fish,Monacanthidae,4.5,30,30,74,80,8.1,8.4,1.023,1.026,1,1,caution,2,beginner
-snowflake-moray-eel,Snowflake Moray Eel,Echidna nebulosa,saltwater,fish,Muraenidae,24,75,48,74,80,8.1,8.4,1.022,1.026,3,1,caution,4,beginner
-acropora-staghorn,Acropora Staghorn SPS,Acropora yongei,saltwater,coral_sps,Acroporidae,8,25,24,76,80,8.1,8.4,1.025,1.026,2,1,safe,3,advanced
-acropora-millepora,Acropora Millepora SPS,Acropora millepora,saltwater,coral_sps,Acroporidae,6,25,24,76,80,8.1,8.4,1.025,1.026,2,1,safe,3,advanced
-acropora-tenuis,Acropora Tenuis SPS,Acropora tenuis,saltwater,coral_sps,Acroporidae,6,30,24,76,80,8.1,8.4,1.025,1.026,2,1,safe,3,expert
-montipora-capricornis,Plating Montipora Cap SPS,Montipora capricornis,saltwater,coral_sps,Acroporidae,9,20,24,75,80,8.1,8.4,1.024,1.026,2,1,safe,2,intermediate
-montipora-digitata,Montipora Digitata SPS,Montipora digitata,saltwater,coral_sps,Acroporidae,7,15,20,75,80,8.1,8.4,1.024,1.026,1,1,safe,2,intermediate
-green-birdsnest-sps,Green Birdsnest Coral SPS,Seriatopora guttata,saltwater,coral_sps,Pocilloporidae,6.5,15,20,75,80,8.1,8.4,1.024,1.026,1,1,safe,2,intermediate
-purple-stylophora,Purple Stylophora SPS,Stylophora pistillata,saltwater,coral_sps,Pocilloporidae,6,15,20,75,80,8.1,8.4,1.024,1.026,1,1,safe,2,intermediate
-pocillopora-damicornis,Pocillopora Cauliflower SPS,Pocillopora damicornis,saltwater,coral_sps,Pocilloporidae,5.5,15,20,75,80,8.1,8.4,1.024,1.026,2,1,safe,2,intermediate
-torch-coral,Torch Coral LPS,Euphyllia glabrescens,saltwater,coral_lps,Euphylliidae,6,15,20,75,80,8,8.4,1.024,1.026,4,1,safe,2,intermediate
-hammer-coral,Hammer Coral LPS,Fimbriaphyllia ancora,saltwater,coral_lps,Euphylliidae,6,15,20,75,80,8,8.4,1.024,1.026,3,1,safe,2,beginner
-frogspawn-coral,Frogspawn Coral LPS,Fimbriaphyllia divisa,saltwater,coral_lps,Euphylliidae,6,15,20,75,80,8,8.4,1.024,1.026,3,1,safe,2,beginner
-acan-lord-coral,Acan Lord (Micromussa) LPS,Micromussa lordhowensis,saltwater,coral_lps,Lobophylliidae,5,10,16,74,79,8,8.4,1.024,1.026,2,1,safe,2,beginner
-scolymia-coral,Bleeding Apple Scolymia LPS,Homophyllia australis,saltwater,coral_lps,Lobophylliidae,4.5,15,20,74,78,8,8.4,1.024,1.026,2,1,safe,3,intermediate
-elegance-coral,Elegance Coral LPS,Catalaphyllia jardinei,saltwater,coral_lps,Merulinidae,8,30,30,74,79,8,8.4,1.024,1.026,4,1,safe,3,advanced
-duncan-coral,Duncan Whisker Coral LPS,Duncanopsammia axifuga,saltwater,coral_lps,Dendrophylliidae,6,10,16,74,80,8,8.4,1.024,1.026,1,1,safe,1,beginner
-candy-cane-coral,Kryptonite Candy Cane LPS,Caulastraea furcata,saltwater,coral_lps,Merulinidae,5,10,16,74,80,8,8.4,1.024,1.026,1,1,safe,1,beginner
-open-brain-coral,Open Brain Coral (Trachyphyllia),Trachyphyllia geoffroyi,saltwater,coral_lps,Merulinidae,6,20,24,74,79,8,8.4,1.024,1.026,2,1,safe,2,beginner
-blastomussa-wellsi,Blastomussa Wellsi LPS,Blastomussa wellsi,saltwater,coral_lps,Plerogyridae,4.5,10,16,74,79,8,8.4,1.024,1.026,1,1,safe,2,beginner
-goniopora-flowerpot,Goniopora Flowerpot LPS,Goniopora stokesi,saltwater,coral_lps,Poritidae,6,20,24,75,79,8,8.4,1.024,1.026,2,1,safe,3,advanced
-favites-brain-coral,War Coral / Favites LPS,Favites pentagona,saltwater,coral_lps,Merulinidae,5.5,15,20,75,80,8,8.4,1.024,1.026,3,1,safe,2,beginner
-zoanthids-colony,Zoanthids (Zoa Garden),Zoanthus spp.,saltwater,coral_soft,Zoanthidae,4,5,12,74,81,8,8.4,1.023,1.026,1,1,safe,1,beginner
-palythoa-grandis,Cinnamon Palythoa Grandis,Palythoa grandis,saltwater,coral_soft,Sphenopidae,5,10,16,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner
-discosoma-mushroom,Discosoma Mushroom Coral,Discosoma spp.,saltwater,coral_soft,Discosomidae,4,5,12,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner
-ricordea-florida,Ricordea Florida Mushroom,Ricordea florida,saltwater,coral_soft,Ricordeidae,3.5,5,12,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner
-kenya-tree-coral,Kenya Tree Soft Coral,Capnella spp.,saltwater,coral_soft,Capnellidae,7,10,16,74,81,8,8.4,1.023,1.026,1,1,safe,1,beginner
-green-star-polyps,Green Star Polyps (GSP),Briareum violaceum,saltwater,coral_soft,Briareidae,6,5,12,74,82,8,8.4,1.023,1.026,2,1,safe,1,beginner
-toadstool-leather,Toadstool Leather Coral,Sarcophyton spp.,saltwater,coral_soft,Sarcophytidae,9,20,24,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner
-pulsing-xenia,Pulsing Xenia Soft Coral,Xenia elongata,saltwater,coral_soft,Xeniidae,6,10,16,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner
-sinularia-finger-leather,Neon Green Sinularia Leather,Sclerophytum flexibile,saltwater,coral_soft,Sarcophytidae,8,20,24,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner
-skunk-cleaner-shrimp,Skunk Cleaner Shrimp,Lysmata amboinensis,saltwater,invertebrate,Lysmatidae,2.5,10,16,74,80,8.1,8.4,1.024,1.026,1,1,safe,1,beginner
-peppermint-shrimp,Peppermint Shrimp,Lysmata wurdemanni,saltwater,invertebrate,Lysmatidae,2,10,16,74,80,8.1,8.4,1.024,1.026,1,1,caution,1,beginner
-blood-red-fire-shrimp,Blood Red Fire Shrimp,Lysmata debelius,saltwater,invertebrate,Lysmatidae,2.5,15,20,74,80,8.1,8.4,1.024,1.026,1,1,safe,1,beginner
-coral-banded-shrimp,Coral Banded Shrimp,Stenopus hispidus,saltwater,invertebrate,Stenopodidae,3,20,24,74,80,8.1,8.4,1.024,1.026,3,1,caution,2,beginner
-sexy-anemone-shrimp,Sexy Anemone Shrimp,Thor amboinensis,saltwater,invertebrate,Thoridae,0.75,5,12,74,80,8.1,8.4,1.024,1.026,1,3,caution,1,beginner
-emerald-mithrax-crab,Emerald Mithrax Crab,Mithraculus sculptus,saltwater,invertebrate,Mithracidae,2,10,16,74,80,8.1,8.4,1.024,1.026,2,1,caution,1,beginner
-blue-leg-hermit-crab,Dwarf Blue-Leg Hermit Crab,Clibanarius tricolor,saltwater,invertebrate,Diogenidae,1,5,12,74,81,8,8.4,1.023,1.026,2,3,caution,1,beginner
-scarlet-reef-hermit-crab,Scarlet Reef Hermit Crab,Paguristes cadenati,saltwater,invertebrate,Diogenidae,1.5,10,16,74,81,8,8.4,1.023,1.026,1,2,safe,1,beginner
-trochus-snail,Banded Trochus Snail,Tectus fenestratus,saltwater,invertebrate,Tegulidae,1.25,5,12,74,80,8.1,8.4,1.024,1.026,1,3,safe,1,beginner
-nassarius-snail,Nassarius Sand-Sifting Snail,Phrontis vibex,saltwater,invertebrate,Nassariidae,1,5,12,74,81,8,8.4,1.023,1.026,1,3,safe,1,beginner
-mexican-turbo-snail,Mexican Turbo Snail,Turbo fluctuosus,saltwater,invertebrate,Turbinidae,2,20,24,72,79,8.1,8.4,1.024,1.026,1,1,safe,2,beginner
-cerith-snail,Cerith Snail,Cerithium spp.,saltwater,invertebrate,Cerithiidae,1,5,12,74,81,8,8.4,1.023,1.026,1,4,safe,1,beginner
-astraea-turbo-snail,Astraea Star Snail,Lithopoma tectum,saltwater,invertebrate,Turbinidae,1,10,16,74,80,8.1,8.4,1.024,1.026,1,3,safe,1,beginner
-fighting-conch,Tiger Sand Conch,Conomurex luhuanus,saltwater,invertebrate,Strombidae,3.5,30,30,74,80,8.1,8.4,1.024,1.026,1,1,safe,1,beginner
-blue-tuxedo-urchin,Blue Tuxedo Urchin,Mespilia globulus,saltwater,invertebrate,Temnopleuridae,2.5,25,24,74,79,8.1,8.4,1.025,1.026,1,1,safe,3,intermediate
-maxima-clam,Ultra Maxima Clam,Tridacna maxima,saltwater,invertebrate,Cardiidae,12,40,36,75,80,8.1,8.4,1.025,1.026,1,1,safe,3,advanced
-derasa-clam,Derasa Giant Clam,Tridacna derasa,saltwater,invertebrate,Cardiidae,18,75,48,75,80,8.1,8.4,1.025,1.026,1,1,safe,3,intermediate
-rose-bubble-tip-anemone,Rose Bubble Tip Anemone (RBTA),Entacmaea quadricolor,saltwater,invertebrate,Actiniidae,12,30,24,75,80,8.1,8.4,1.025,1.026,4,1,caution,3,intermediate
-neon-tetra,Neon Tetra,Paracheirodon innesi,freshwater,fish,Acestrorhamphidae,1.5,10,20,70,78,6,7.2,,,1,6,na,1,beginner
-cardinal-tetra,Cardinal Tetra,Paracheirodon axelrodi,freshwater,fish,Acestrorhamphidae,2,20,24,74,84,5,7,,,1,6,na,1,intermediate
-rummy-nose-tetra,Rummy Nose Tetra,Petitella rhodostoma,freshwater,fish,Acestrorhamphidae,2.2,20,30,75,84,5.5,7,,,1,6,na,1,intermediate
-ember-tetra,Ember Tetra,Hyphessobrycon amandae,freshwater,fish,Acestrorhamphidae,0.8,10,16,72,82,5.5,7.2,,,1,6,na,1,beginner
-black-skirt-tetra,Black Skirt Tetra,Gymnocorymbus ternetzi,freshwater,fish,Acestrorhamphidae,2.5,20,24,70,79,6,7.5,,,2,6,na,2,beginner
-congo-tetra,Congo Tetra,Phenacogrammus interruptus,freshwater,fish,Alestidae,3.5,40,36,74,81,6,7.5,,,1,6,na,2,intermediate
-serpae-tetra,Serpae Tetra,Megalamphodus eques,freshwater,fish,Acestrorhamphidae,1.8,20,24,72,80,5.5,7.5,,,3,6,na,3,beginner
-black-neon-tetra,Black Neon Tetra,Hyphessobrycon herbertaxelrodi,freshwater,fish,Acestrorhamphidae,1.6,15,24,73,81,5.5,7.5,,,1,6,na,1,beginner
-lemon-tetra,Lemon Tetra,Hyphessobrycon pulchripinnis,freshwater,fish,Acestrorhamphidae,2,20,24,73,82,5.5,7.5,,,1,6,na,1,beginner
-diamond-tetra,Diamond Tetra,Makunaima pittieri,freshwater,fish,Acestrorhamphidae,2.4,29,30,75,82,5.5,7.2,,,2,6,na,2,beginner
-glowlight-tetra,Glowlight Tetra,Hemigrammus erythrozonus,freshwater,fish,Acestrorhamphidae,1.5,10,20,74,82,6,7.5,,,1,6,na,1,beginner
-emperor-tetra,Emperor Tetra,Nematobrycon palmeri,freshwater,fish,Acestrorhamphidae,2.2,20,24,73,81,5.5,7.5,,,2,6,na,2,beginner
-harlequin-rasbora,Harlequin Rasbora,Trigonostigma heteromorpha,freshwater,fish,Danionidae,2,15,20,72,81,6,7.5,,,1,6,na,1,beginner
-chili-rasbora,Chili Rasbora,Boraras brigittae,freshwater,fish,Danionidae,0.75,5,16,72,82,5,7,,,1,8,na,1,intermediate
-lambchop-rasbora,Lambchop (Espei) Rasbora,Trigonostigma espei,freshwater,fish,Danionidae,1.5,10,20,73,82,6,7.4,,,1,6,na,1,beginner
-celestial-pearl-danio,Celestial Pearl Danio (Galaxy Rasbora),Danio margaritatus,freshwater,fish,Danionidae,1,10,16,70,76,6.5,7.5,,,1,6,na,1,beginner
-emerald-dwarf-rasbora,Emerald Dwarf Rasbora,Danio erythromicron,freshwater,fish,Danionidae,1,10,16,68,76,6.8,7.8,,,1,6,na,1,intermediate
-scissortail-rasbora,Scissortail Rasbora,Rasbora trilineata,freshwater,fish,Danionidae,5,40,36,72,79,6,7.5,,,1,6,na,2,beginner
-male-betta,Male Betta (Siamese Fighting Fish),Betta splendens,freshwater,fish,Osphronemidae,2.75,5,16,76,82,6.5,7.5,,,4,1,na,3,beginner
-female-betta,Female Betta,Betta splendens,freshwater,fish,Osphronemidae,2.4,5,16,76,82,6.5,7.5,,,3,1,na,3,beginner
-alien-betta,Alien Hybrid Betta,Betta splendens hybrid,freshwater,fish,Osphronemidae,2.5,10,20,76,82,6.2,7.4,,,4,1,na,3,intermediate
-dwarf-gourami,Dwarf Gourami,Trichogaster lalius,freshwater,fish,Osphronemidae,3.5,15,20,74,82,6,7.5,,,2,1,na,2,beginner
-honey-gourami,Honey Gourami,Trichogaster chuna,freshwater,fish,Osphronemidae,2,10,20,73,82,6,7.5,,,1,1,na,2,beginner
-pearl-gourami,Pearl Gourami,Trichopodus leerii,freshwater,fish,Osphronemidae,4.5,30,36,75,82,6,7.5,,,2,1,na,2,beginner
-sparkling-gourami,Sparkling Pygmy Gourami,Trichopsis pumila,freshwater,fish,Osphronemidae,1.5,10,16,75,82,6,7.4,,,2,3,na,2,beginner
-moonlight-gourami,Moonlight Gourami,Trichopodus microlepis,freshwater,fish,Osphronemidae,6,40,36,77,84,6,7.4,,,2,1,na,2,beginner
-three-spot-gourami,Blue / Opaline Three-Spot Gourami,Trichopodus trichopterus,freshwater,fish,Osphronemidae,6,30,36,72,82,6,8,,,3,1,na,3,beginner
-chocolate-gourami,Chocolate Gourami,Sphaerichthys osphromenoides,freshwater,fish,Osphronemidae,2,15,20,77,84,4.5,6.5,,,1,4,na,1,advanced
-paradise-fish,Paradise Fish,Macropodus opercularis,freshwater,fish,Osphronemidae,4,20,24,60,78,6,8,,,4,1,na,4,beginner
-oscar-cichlid,Oscar Cichlid,Astronotus ocellatus,freshwater,fish,Cichlidae,14,75,48,74,81,6,7.8,,,5,1,na,4,intermediate
-freshwater-angelfish,Freshwater Angelfish,Pterophyllum scalare,freshwater,fish,Cichlidae,6,40,36,76,84,6,7.5,,,3,1,na,3,beginner
-discus,Discus,Symphysodon aequifasciatus,freshwater,fish,Cichlidae,8,55,48,82,86,5.5,7,,,2,5,na,2,advanced
-german-blue-ram,German Blue Ram,Mikrogeophagus ramirezi,freshwater,fish,Cichlidae,2.5,20,24,78,85,5.5,7,,,2,1,na,2,intermediate
-bolivian-ram,Bolivian Ram,Mikrogeophagus altispinosus,freshwater,fish,Cichlidae,3.5,20,30,72,79,6,7.5,,,2,1,na,2,beginner
-apistogramma-cacatuoides,Cockatoo Dwarf Cichlid,Apistogramma cacatuoides,freshwater,fish,Cichlidae,3.2,20,24,74,82,6,7.5,,,2,1,na,2,beginner
-apistogramma-agassizii,Agassizi's Dwarf Cichlid,Apistogramma agassizii,freshwater,fish,Cichlidae,3,20,24,75,84,5.5,7,,,2,1,na,2,intermediate
-electric-blue-acara,Electric Blue Acara,Andinoacara pulcher,freshwater,fish,Cichlidae,6,40,36,72,82,6.5,7.8,,,2,1,na,3,beginner
-convict-cichlid,Convict Cichlid,Amatitlania nigrofasciata,freshwater,fish,Cichlidae,5,30,36,72,82,6.8,8,,,5,1,na,4,beginner
-firemouth-cichlid,Firemouth Cichlid,Thorichthys meeki,freshwater,fish,Cichlidae,6,40,36,75,84,6.8,7.8,,,3,1,na,3,beginner
-severum-cichlid,Green / Gold Severum Cichlid,Heros efasciatus,freshwater,fish,Cichlidae,8,55,48,74,82,6,7.5,,,2,1,na,3,beginner
-keyhole-cichlid,Keyhole Cichlid,Cleithracara maronii,freshwater,fish,Cichlidae,4.5,30,36,72,79,6,7.4,,,1,1,na,1,beginner
-jack-dempsey,Jack Dempsey Cichlid,Rocio octofasciata,freshwater,fish,Cichlidae,10,55,48,74,82,6.5,7.8,,,5,1,na,4,beginner
-green-terror,Green Terror Cichlid,Andinoacara rivulatus,freshwater,fish,Cichlidae,10,75,48,72,80,6.5,7.8,,,5,1,na,4,intermediate
-kribensis,Kribensis Dwarf Cichlid,Pelvicachromis pulcher,freshwater,fish,Cichlidae,4,20,30,75,81,6,7.5,,,3,1,na,3,beginner
-yellow-lab-cichlid,Electric Yellow Lab (Mbuna),Labidochromis caeruleus,freshwater,fish,Cichlidae,4.5,55,48,75,82,7.6,8.6,,,3,4,na,2,beginner
-demasoni-cichlid,Demasoni Mbuna Cichlid,Chindongo demasoni,freshwater,fish,Cichlidae,3,55,48,75,82,7.8,8.6,,,5,12,na,4,intermediate
-red-zebra-mbuna,Red Zebra Mbuna,Maylandia estherae,freshwater,fish,Cichlidae,5,55,48,75,82,7.6,8.6,,,4,4,na,3,beginner
-peacock-cichlid,Aulonocara Peacock Cichlid,Aulonocara nyassae,freshwater,fish,Cichlidae,6,55,48,75,82,7.6,8.6,,,3,1,na,3,beginner
-multifasciatus-shell-dweller,Multifasciatus Shell Dweller,Neolamprologus multifasciatus,freshwater,fish,Cichlidae,1.75,10,20,75,80,7.8,8.8,,,2,6,na,1,beginner
-fancy-guppy,Fancy Guppy,Poecilia reticulata,freshwater,fish,Poeciliidae,2,10,20,72,82,6.8,8,,,1,3,na,1,beginner
-endlers-livebearer,Endler's Livebearer,Poecilia wingei,freshwater,fish,Poeciliidae,1.2,10,16,72,82,6.8,8,,,1,4,na,1,beginner
-platy,Platy (Sunburst / Mickey Mouse),Xiphophorus maculatus,freshwater,fish,Poeciliidae,2.5,15,20,70,80,7,8.2,,,1,3,na,1,beginner
-sailfin-molly,Sailfin Molly,Poecilia latipinna,freshwater,fish,Poeciliidae,4.5,30,36,74,82,7.4,8.4,,,2,3,na,2,beginner
-black-molly,Black Molly,Poecilia sphenops,freshwater,fish,Poeciliidae,3.5,20,30,74,82,7.2,8.2,,,1,3,na,1,beginner
-swordtail,Red Wag Swordtail,Xiphophorus hellerii,freshwater,fish,Poeciliidae,4.5,40,36,72,82,7,8.2,,,2,3,na,2,beginner
-least-killifish,Least Killifish (Dwarf Livebearer),Heterandria formosa,freshwater,fish,Poeciliidae,1,5,12,68,78,7,8,,,1,4,na,1,beginner
-bronze-corydoras,Bronze Corydoras Catfish,Osteogaster aenea,freshwater,fish,Callichthyidae,2.75,20,24,70,79,6,7.8,,,1,6,na,1,beginner
-panda-corydoras,Panda Corydoras,Hoplisoma panda,freshwater,fish,Callichthyidae,2,15,24,68,76,6,7.4,,,1,6,na,1,beginner
-pygmy-corydoras,Pygmy Corydoras,Gastrodermus pygmaeus,freshwater,fish,Callichthyidae,1.2,10,16,72,79,6,7.5,,,1,6,na,1,beginner
-sterbai-corydoras,Sterbai Corydoras,Hoplisoma sterbai,freshwater,fish,Callichthyidae,2.75,20,30,75,84,6,7.6,,,1,6,na,1,beginner
-peppered-corydoras,Peppered Corydoras,Hoplisoma paleatum,freshwater,fish,Callichthyidae,2.75,20,24,66,76,6,7.8,,,1,6,na,1,beginner
-julii-corydoras,False Julii (Three-Lined) Cory,Hoplisoma trilineatum,freshwater,fish,Callichthyidae,2.4,20,24,72,79,6,7.6,,,1,6,na,1,beginner
-habrosus-corydoras,Salt & Pepper Dwarf Cory,Hoplisoma habrosum,freshwater,fish,Callichthyidae,1.4,10,16,72,79,6,7.5,,,1,6,na,1,beginner
-glass-catfish,Ghost Glass Catfish,Kryptopterus vitreolus,freshwater,fish,Siluridae,3.2,30,30,74,80,6.2,7.2,,,1,6,na,1,intermediate
-pictus-catfish,Pictus Catfish,Pimelodus pictus,freshwater,fish,Pimelodidae,5,55,48,72,79,6.5,7.5,,,2,3,na,3,intermediate
-upside-down-catfish,Upside-Down Catfish,Synodontis nigriventris,freshwater,fish,Mochokidae,4,30,30,72,81,6.2,7.6,,,1,4,na,2,beginner
-kuhli-loach,Kuhli Loach,Pangio kuhlii,freshwater,fish,Cobitidae,4,20,24,72,80,5.5,7.2,,,1,6,na,1,beginner
-clown-loach,Clown Loach,Chromobotia macracanthus,freshwater,fish,Botiidae,12,125,72,76,84,6,7.5,,,2,5,na,2,intermediate
-yoyo-loach,Yo-Yo Loach,Botia almorhae,freshwater,fish,Botiidae,6,55,48,74,82,6.5,7.6,,,2,5,na,2,beginner
-dwarf-chain-loach,Dwarf Chain Loach,Ambastaia sidthimunki,freshwater,fish,Botiidae,2.4,20,30,74,82,6.5,7.5,,,1,6,na,1,beginner
-hillstream-loach,Reticulated Hillstream Loach,Sewellia lineolata,freshwater,fish,Gastromyzontidae,3,20,30,65,75,6.8,7.8,,,1,3,na,1,intermediate
-dojo-loach,Golden Dojo (Weather) Loach,Misgurnus anguillicaudatus,freshwater,fish,Cobitidae,10,55,48,55,72,6.5,7.8,,,1,3,na,1,beginner
-zebra-loach,Zebra Loach,Botia striata,freshwater,fish,Botiidae,3.5,30,36,72,79,6.5,7.5,,,1,5,na,1,beginner
-bristlenose-pleco,Bristlenose Pleco,Ancistrus cirrhosus,freshwater,fish,Loricariidae,5,20,30,72,80,6.5,7.6,,,1,1,na,1,beginner
-otocinclus-catfish,Otocinclus Dwarf Catfish,Otocinclus vittatus,freshwater,fish,Loricariidae,1.75,10,20,72,79,6.5,7.5,,,1,6,na,3,intermediate
-siamese-algae-eater,Siamese Algae Eater (SAE),Crossocheilus oblongus,freshwater,fish,Cyprinidae,6,55,48,73,80,6.5,7.5,,,2,3,na,2,beginner
-common-pleco,Common Sailfin Pleco,Pterygoplichthys pardalis,freshwater,fish,Loricariidae,20,125,72,72,82,6.5,7.8,,,2,1,na,3,beginner
-zebra-pleco-l046,Imperial Zebra Pleco (L046),Hypancistrus zebra,freshwater,fish,Loricariidae,3.5,20,24,80,86,6.5,7.4,,,1,3,na,1,advanced
-clown-pleco,Clown Pleco (L104),Panaqolus maccus,freshwater,fish,Loricariidae,3.5,20,24,73,82,6.5,7.6,,,1,1,na,1,beginner
-rubber-lip-pleco,Rubber Lip (Bulldog) Pleco,Chaetostoma milesi,freshwater,fish,Loricariidae,5,29,30,68,76,6.8,7.8,,,1,1,na,1,beginner
-chinese-algae-eater,Chinese Algae Eater (CAE),Gyrinocheilus aymonieri,freshwater,fish,Gyrinocheilidae,10,55,48,74,80,6.5,7.8,,,4,1,na,4,beginner
-cherry-barb,Cherry Barb,Puntius titteya,freshwater,fish,Cyprinidae,2,20,24,73,81,6,7.6,,,1,6,na,1,beginner
-tiger-barb,Tiger Barb,Puntigrus tetrazona,freshwater,fish,Cyprinidae,3,29,30,72,79,6,7.6,,,3,8,na,3,beginner
-odessa-barb,Odessa Barb,Pethia padamya,freshwater,fish,Cyprinidae,2.75,30,36,64,76,6.5,7.6,,,2,6,na,2,beginner
-rosy-barb,Rosy Barb,Pethia conchonius,freshwater,fish,Cyprinidae,4.5,30,36,64,75,6.5,7.8,,,2,6,na,2,beginner
-denison-barb,Denison Barb (Roseline Shark),Dawkinsia denisonii,freshwater,fish,Cyprinidae,6,55,48,66,77,6.8,7.8,,,1,6,na,2,intermediate
-five-banded-barb,Five-Banded Barb,Desmopuntius pentazona,freshwater,fish,Cyprinidae,3,20,30,74,82,5.5,7,,,1,6,na,1,beginner
-zebra-danio,Zebra Danio,Danio rerio,freshwater,fish,Danionidae,2,20,24,64,77,6.5,7.8,,,2,6,na,1,beginner
-pearl-danio,Pearl Danio,Danio albolineatus,freshwater,fish,Danionidae,2.2,20,30,68,78,6.5,7.6,,,1,6,na,1,beginner
-giant-danio,Giant Danio,Devario aequipinnatus,freshwater,fish,Danionidae,4,55,48,70,78,6.5,7.8,,,2,6,na,2,beginner
-white-cloud-mountain-minnow,White Cloud Mountain Minnow,Tanichthys albonubes,freshwater,fish,Tanichthyidae,1.6,10,20,60,72,6.5,7.8,,,1,6,na,1,beginner
-gold-white-cloud-minnow,Golden White Cloud Minnow,Tanichthys albonubes,freshwater,fish,Tanichthyidae,1.6,10,20,60,72,6.5,7.8,,,1,6,na,1,beginner
-clown-killifish,Rocket Clown Killifish,Epiplatys annulatus,freshwater,fish,Nothobranchiidae,1.4,10,16,72,78,6,7.2,,,1,4,na,1,intermediate
-golden-wonder-killifish,Golden Wonder Killifish,Aplocheilus lineatus,freshwater,fish,Aplocheilidae,4,20,30,72,79,6.5,7.5,,,3,1,na,3,beginner
-gardneri-killifish,Steel Blue Gardneri Killifish,Fundulopanchax gardneri,freshwater,fish,Nothobranchiidae,2.5,15,20,70,77,6,7.4,,,2,1,na,2,beginner
-boesemani-rainbowfish,Boesemani Rainbowfish,Melanotaenia boesemani,freshwater,fish,Melanotaeniidae,4.5,55,48,74,82,7,8.2,,,1,6,na,2,beginner
-neon-dwarf-rainbowfish,Dwarf Neon Rainbowfish,Melanotaenia praecox,freshwater,fish,Melanotaeniidae,2.5,29,30,74,82,6.5,7.8,,,1,6,na,1,beginner
-turquoise-rainbowfish,Turquoise Rainbowfish,Melanotaenia lacustris,freshwater,fish,Melanotaeniidae,4.5,55,48,72,79,7.2,8.2,,,1,6,na,2,beginner
-threadfin-rainbowfish,Threadfin Rainbowfish,Iriatherina werneri,freshwater,fish,Melanotaeniidae,1.75,15,24,74,82,6,7.4,,,1,6,na,1,intermediate
-forktail-blue-eye,Forktail Blue-Eye Rainbowfish,Pseudomugil furcatus,freshwater,fish,Pseudomugilidae,2,20,24,74,79,6.8,7.8,,,1,6,na,1,beginner
-red-neon-blue-eye,Red Neon Blue-Eye (Luminatus),Pseudomugil luminatus,freshwater,fish,Pseudomugilidae,1.4,10,20,72,80,6.2,7.5,,,1,6,na,1,beginner
-fancy-oranda-goldfish,Fancy Oranda Goldfish,Carassius auratus,freshwater,fish,Cyprinidae,8,40,36,64,74,7,8.2,,,1,2,na,2,beginner
-ranchu-goldfish,Ranchu Fancy Goldfish,Carassius auratus,freshwater,fish,Cyprinidae,6.5,40,36,65,74,7,8.2,,,1,2,na,2,intermediate
-common-comet-goldfish,Common / Comet Goldfish,Carassius auratus,freshwater,fish,Cyprinidae,12,75,48,55,72,7,8.2,,,1,2,na,2,beginner
-rosy-red-minnow,Rosy Red Fathead Minnow,Pimephales promelas,freshwater,fish,Leuciscidae,3,20,24,50,72,7,8,,,1,6,na,1,beginner
-senegal-bichir,Senegal Dinosaur Bichir,Polypterus senegalus,freshwater,fish,Polypteridae,12,55,48,75,82,6.5,7.8,,,3,1,na,3,intermediate
-pea-puffer,Pea Puffer (Dwarf Indian Puffer),Carinotetraodon travancoricus,freshwater,fish,Tetraodontidae,1.2,15,20,74,82,6.5,7.6,,,4,6,na,4,intermediate
-amazon-puffer,Amazon (South American) Puffer,Sphoeroides asellus,freshwater,fish,Tetraodontidae,3.5,30,36,74,82,6.2,7.4,,,2,3,na,2,advanced
-figure-8-puffer,Figure 8 Puffer (Brackish),Dichotomyctere ocellatus,brackish,fish,Tetraodontidae,3.2,20,24,75,82,7,8.4,1.004,1.01,4,1,na,4,intermediate
-african-butterflyfish-fw,Freshwater African Butterflyfish,Pantodon buchholzi,freshwater,fish,Pantodontidae,5,30,36,75,84,6,7.2,,,2,1,na,3,intermediate
-black-ghost-knifefish,Black Ghost Knifefish,Apteronotus albifrons,freshwater,fish,Apteronotidae,20,125,72,74,82,6,7.5,,,3,1,na,3,advanced
-ropefish,African Ropefish (Reedfish),Erpetoichthys calabaricus,freshwater,fish,Polypteridae,18,55,48,74,82,6.5,7.6,,,2,3,na,2,intermediate
-red-tailed-shark,Red-Tailed Black Shark,Epalzeorhynchos bicolor,freshwater,fish,Cyprinidae,6,55,48,74,80,6.5,7.6,,,4,1,na,4,beginner
-rainbow-shark,Rainbow Shark,Epalzeorhynchos frenatum,freshwater,fish,Cyprinidae,6,55,48,74,80,6.5,7.6,,,4,1,na,4,beginner
-red-cherry-shrimp,Red Cherry Shrimp,Neocaridina davidi,freshwater,invertebrate,Atyidae,1.2,5,12,65,78,6.5,8,,,1,6,na,1,beginner
-blue-dream-shrimp,Blue Dream Neocaridina Shrimp,Neocaridina davidi,freshwater,invertebrate,Atyidae,1.2,5,12,65,78,6.5,8,,,1,6,na,1,beginner
-amano-shrimp,Amano Algae-Eating Shrimp,Caridina multidentata,freshwater,invertebrate,Atyidae,2,10,16,65,79,6.2,7.6,,,1,3,na,1,beginner
-crystal-red-shrimp,Crystal Red Bee Shrimp (CRS),Caridina logemanni,freshwater,invertebrate,Atyidae,1.1,5,12,66,74,5.8,6.8,,,1,6,na,1,advanced
-bamboo-filter-shrimp,Bamboo Fan Filter Shrimp,Atyopsis moluccensis,freshwater,invertebrate,Atyidae,3.5,20,24,70,80,6.5,7.6,,,1,1,na,3,intermediate
-ghost-shrimp,American Ghost (Glass) Shrimp,Palaemon paludosus,freshwater,invertebrate,Palaemonidae,1.5,5,12,65,80,6.8,7.8,,,1,4,na,1,beginner
-zebra-nerite-snail,Zebra Nerite Snail,Vittina natalensis,freshwater,invertebrate,Neritidae,1,5,12,70,80,7,8.2,,,1,1,na,1,beginner
-mystery-snail,Gold / Ivory Mystery Snail,Pomacea diffusa,freshwater,invertebrate,Ampullariidae,2,10,16,68,80,7,8.2,,,1,1,na,1,beginner
-assassin-snail,Bumblebee Assassin Snail,Anentome helena,freshwater,invertebrate,Nassariidae,1,5,12,70,80,6.8,8,,,2,1,na,1,beginner
-ramshorn-snail,Pink / Blue Ramshorn Snail,Planorbella duryi,freshwater,invertebrate,Planorbidae,0.8,5,12,65,80,7,8.2,,,1,3,na,1,beginner
-malaysian-trumpet-snail,Malaysian Trumpet Snail,Melanoides tuberculata,freshwater,invertebrate,Thiaridae,1,5,12,68,82,7,8.2,,,1,4,na,1,beginner
-mexican-dwarf-crayfish,Orange Mexican Dwarf Crayfish (CPO),Cambarellus patzcuarensis,freshwater,invertebrate,Cambaridae,1.6,10,16,65,76,7,8.2,,,3,1,na,2,beginner
-anubias-barteri,Anubias Barteri,Anubias barteri,freshwater,plant,Araceae,8,5,12,68,84,6,8,,,1,1,na,1,beginner
-anubias-nana-petite,Anubias Barteri var. Nana Petite,Anubias barteri var. nana petite,freshwater,plant,Araceae,2.5,5,12,68,84,6,8,,,1,1,na,1,beginner
-java-fern,Java Fern,Microsorum pteropus,freshwater,plant,Polypodiaceae,10,5,12,65,82,6,7.8,,,1,1,na,1,beginner
-java-fern-windelov,Windelov Crested Java Fern,Microsorum pteropus Windelov,freshwater,plant,Polypodiaceae,7,5,12,65,82,6,7.8,,,1,1,na,1,beginner
-rotala-rotundifolia,Rotala Rotundifolia,Rotala rotundifolia,freshwater,plant,Lythraceae,14,10,16,68,82,6,7.6,,,1,1,na,1,beginner
-rotala-hra,Rotala Rotundifolia H'ra,Rotala rotundifolia H'ra,freshwater,plant,Lythraceae,12,10,16,70,82,5.8,7.2,,,1,1,na,1,intermediate
-monte-carlo-carpet,Monte Carlo Carpet,Micranthemum tweediei,freshwater,plant,Linderniaceae,1.5,5,12,68,79,6,7.4,,,1,1,na,1,intermediate
-dwarf-baby-tears,Dwarf Baby Tears (HC Cuba),Micranthemum callitrichoides,freshwater,plant,Linderniaceae,1,5,12,68,78,5.8,7,,,1,1,na,1,advanced
-amazon-sword,Amazon Sword,Echinodorus grisebachii,freshwater,plant,Alismataceae,18,29,30,70,84,6.2,7.8,,,1,1,na,1,beginner
-jungle-vallisneria,Jungle Vallisneria,Vallisneria americana,freshwater,plant,Hydrocharitaceae,24,20,24,65,82,6.5,8.2,,,1,1,na,1,beginner
-italian-vallisneria,Italian Vallisneria,Vallisneria spiralis,freshwater,plant,Hydrocharitaceae,16,15,20,65,82,6.5,8,,,1,1,na,1,beginner
-cryptocoryne-wendtii,Cryptocoryne Wendtii Bronze,Cryptocoryne wendtii,freshwater,plant,Araceae,7,10,16,70,82,6,7.8,,,1,1,na,1,beginner
-cryptocoryne-parva,Cryptocoryne Parva,Cryptocoryne parva,freshwater,plant,Araceae,2.5,5,12,68,82,6,7.6,,,1,1,na,1,beginner
-bucephalandra-kedagang,Bucephalandra Kedagang,Bucephalandra sp. Kedagang,freshwater,plant,Araceae,4,5,12,68,82,6,7.6,,,1,1,na,1,beginner
-bucephalandra-brownie-ghost,Bucephalandra Brownie Ghost,Bucephalandra sp. Brownie Ghost,freshwater,plant,Araceae,3,5,12,68,80,6,7.4,,,1,1,na,1,intermediate
-java-moss,Java Moss,Taxiphyllum barbieri,freshwater,plant,Hypnaceae,4,5,12,60,84,5.5,8,,,1,1,na,1,beginner
-christmas-moss,Christmas Moss,Vesicularia montagnei,freshwater,plant,Hypnaceae,4,5,12,65,79,6,7.6,,,1,1,na,1,beginner
-ludwigia-super-red,Ludwigia Palustris Super Red,Ludwigia palustris Super Red,freshwater,plant,Onagraceae,14,10,16,68,82,6,7.6,,,1,1,na,1,beginner
-dwarf-hairgrass,Dwarf Hairgrass,Eleocharis acicularis Mini,freshwater,plant,Cyperaceae,2.5,5,12,65,79,6,7.5,,,1,1,na,1,intermediate
-alternanthera-reineckii-mini,Alternanthera Reineckii Mini,Alternanthera reineckii Mini,freshwater,plant,Amaranthaceae,4.5,10,16,68,80,6,7.4,,,1,1,na,1,intermediate
-staurogyne-repens,Staurogyne Repens,Staurogyne repens,freshwater,plant,Acanthaceae,3,5,12,68,82,6,7.6,,,1,1,na,1,beginner
-red-root-floater,Red Root Floater,Phyllanthus fluitans,freshwater,plant,Phyllanthaceae,2,5,12,70,82,6,7.6,,,1,1,na,1,beginner
+id,commonName,scientificName,waterType,category,family,adultSizeInches,minTankGallons,minTankLengthInches,tempMinF,tempMaxF,phMin,phMax,salinityMinSg,salinityMaxSg,aggression,schoolingMin,reefSafe,stockingOrderTier,careLevel,sourceAuthority,fishbaseId,wormsAphiaId
+ocellaris-clownfish,Ocellaris Clownfish,Amphiprion ocellaris,saltwater,fish,Pomacentridae,3,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,6509,278400
+percula-clownfish,True Percula Clownfish,Amphiprion percula,saltwater,fish,Pomacentridae,3,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,9209,278402
+maroon-clownfish,Maroon Clownfish,Amphiprion biaculeatus,saltwater,fish,Pomacentridae,6,40,36,74,80,8,8.4,1.023,1.026,4,1,safe,4,intermediate,FishBase,6632,1605249
+clarkii-clownfish,Clarkii Clownfish,Amphiprion clarkii,saltwater,fish,Pomacentridae,5,30,30,74,80,8,8.4,1.023,1.026,3,1,safe,3,beginner,FishBase,5448,212783
+pink-skunk-clownfish,Pink Skunk Clownfish,Amphiprion perideraion,saltwater,fish,Pomacentridae,3.5,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,2024,278403
+tomato-clownfish,Tomato Clownfish,Amphiprion frenatus,saltwater,fish,Pomacentridae,5,30,30,74,80,8,8.4,1.023,1.026,4,1,safe,4,beginner,FishBase,6522,278394
+yellow-tang,Yellow Tang,Zebrasoma flavescens,saltwater,fish,Acanthuridae,8,100,48,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate,FishBase,6018,219683
+blue-hippo-tang,Blue Hippo Tang,Paracanthurus hepatus,saltwater,fish,Acanthuridae,12,180,72,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate,FishBase,6017,219676
+achilles-tang,Achilles Tang,Acanthurus achilles,saltwater,fish,Acanthuridae,9.5,180,72,75,79,8.1,8.4,1.024,1.026,5,1,safe,4,expert,FishBase,4306,272957
+kole-yellow-eye-tang,Kole Yellow Eye Tang,Ctenochaetus strigosus,saltwater,fish,Acanthuridae,7,75,48,75,80,8.1,8.4,1.023,1.026,2,1,safe,4,intermediate,FishBase,6015,219658
+tomini-tang,Tomini Tang,Ctenochaetus tominiensis,saltwater,fish,Acanthuridae,6,70,48,75,80,8.1,8.4,1.023,1.026,2,1,safe,4,intermediate,FishBase,6016,277562
+sailfin-tang,Sailfin Tang,Zebrasoma velifer,saltwater,fish,Acanthuridae,15,180,72,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate,FishBase,1266,712902
+powder-blue-tang,Powder Blue Tang,Acanthurus leucosternon,saltwater,fish,Acanthuridae,9,125,60,75,80,8.1,8.4,1.024,1.026,5,1,safe,4,advanced,FishBase,1257,219628
+purple-tang,Purple Tang,Zebrasoma xanthurum,saltwater,fish,Acanthuridae,10,100,48,75,80,8.1,8.4,1.023,1.026,4,1,safe,4,intermediate,FishBase,12023,219681
+naso-tang,Blonde Naso Tang,Naso elegans,saltwater,fish,Acanthuridae,18,220,72,75,80,8.1,8.4,1.023,1.026,2,1,safe,4,advanced,FishBase,60074,278005
+powder-brown-tang,Powder Brown Tang,Acanthurus japonicus,saltwater,fish,Acanthuridae,8.5,125,60,75,80,8.1,8.4,1.024,1.026,4,1,safe,4,advanced,FishBase,23375,272962
+scopas-tang,Scopas Tang,Zebrasoma scopas,saltwater,fish,Acanthuridae,8,75,48,75,80,8.1,8.4,1.023,1.026,3,1,safe,4,intermediate,FishBase,5951,219679
+yellow-watchman-goby,Yellow Watchman Goby,Cryptocentrus cinctus,saltwater,fish,Gobiidae,4,20,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,7208,278326
+diamond-watchman-goby,Diamond Watchman Goby,Valenciennea puellaris,saltwater,fish,Gobiidae,6,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,3,intermediate,FishBase,7246,219595
+neon-blue-goby,Neon Blue Goby,Elacatinus oceanops,saltwater,fish,Gobiidae,2,10,16,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,3876,280616
+yellow-clown-goby,Yellow Clown Goby,Gobiodon okinawae,saltwater,fish,Gobiidae,1.5,10,16,74,80,8,8.4,1.023,1.026,1,1,caution,1,beginner,FishBase,7217,276931
+citron-clown-goby,Citron Clown Goby,Gobiodon citrinus,saltwater,fish,Gobiidae,2.5,15,20,74,80,8,8.4,1.023,1.026,1,1,caution,1,intermediate,FishBase,7789,219479
+yasha-hase-goby,Yasha Hase Goby,Stonogobiops yasha,saltwater,fish,Gobiidae,2.5,10,16,74,80,8,8.4,1.023,1.026,1,1,safe,1,intermediate,FishBase,58585,279110
+hi-fin-red-banded-goby,Hi Fin Red Banded Goby,Stonogobiops nematodes,saltwater,fish,Gobiidae,2.5,10,16,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,4312,219571
+pink-spotted-watchman-goby,Pink Spotted Watchman Goby,Cryptocentrus leptocephalus,saltwater,fish,Gobiidae,4.5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,25799,278334
+red-firefish,Red Firefish Goby,Nemateleotris magnifica,saltwater,fish,Microdesmidae,3,15,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,6629,219611
+purple-firefish,Purple Firefish,Nemateleotris decora,saltwater,fish,Microdesmidae,3,15,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,6616,219612
+helfrichi-firefish,Helfrichi Firefish,Nemateleotris helfrichi,saltwater,fish,Microdesmidae,2.5,15,20,72,78,8,8.4,1.023,1.026,1,1,safe,1,intermediate,FishBase,12750,277115
+tailspot-blenny,Tailspot Blenny,Ecsenius stigmatura,saltwater,fish,Blenniidae,2.5,15,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,7663,277686
+midas-blenny,Midas Blenny,Ecsenius midas,saltwater,fish,Blenniidae,5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,7561,219271
+lawnmower-blenny,Lawnmower Blenny,Salarias fasciatus,saltwater,fish,Blenniidae,5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,3,beginner,FishBase,6058,219340
+bicolor-blenny,Bicolor Blenny,Ecsenius bicolor,saltwater,fish,Blenniidae,4,29,30,74,80,8,8.4,1.023,1.026,2,1,caution,2,beginner,FishBase,6033,277652
+starry-blenny,Starry Blenny,Salarias ramosus,saltwater,fish,Blenniidae,5.5,30,30,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,59272,278376
+forktail-blenny,Forktail Fang Blenny,Meiacanthus atrodorsalis,saltwater,fish,Blenniidae,4,30,30,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,6067,279304
+six-line-wrasse,Six Line Wrasse,Pseudocheilinus hexataenia,saltwater,fish,Labridae,3,30,30,74,80,8,8.4,1.023,1.026,4,1,caution,4,beginner,FishBase,5617,208915
+yellow-coris-wrasse,Yellow Coris Wrasse,Halichoeres chrysus,saltwater,fish,Labridae,5,50,36,74,80,8,8.4,1.023,1.026,2,1,caution,2,beginner,FishBase,4855,275759
+melanurus-wrasse,Melanurus Wrasse,Halichoeres melanurus,saltwater,fish,Labridae,5.5,55,48,74,80,8,8.4,1.023,1.026,2,1,caution,3,beginner,FishBase,4858,275776
+mccoskers-flasher-wrasse,McCosker's Flasher Wrasse,Paracheilinus mccoskeri,saltwater,fish,Labridae,3.5,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,2,intermediate,FishBase,4842,219042
+carpenters-flasher-wrasse,Carpenter's Flasher Wrasse,Paracheilinus carpenteri,saltwater,fish,Labridae,3.5,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,2,intermediate,FishBase,4843,278282
+exquisite-fairy-wrasse,Exquisite Fairy Wrasse,Cirrhilabrus exquisitus,saltwater,fish,Labridae,4.5,55,48,74,80,8,8.4,1.023,1.026,1,1,safe,2,intermediate,FishBase,5614,218954
+lubbocks-fairy-wrasse,Lubbock's Fairy Wrasse,Cirrhilabrus lubbocki,saltwater,fish,Labridae,3.5,40,36,74,80,8,8.4,1.023,1.026,1,1,safe,2,beginner,FishBase,13041,277854
+blue-streak-cleaner-wrasse,Blue Streak Cleaner Wrasse,Labroides dimidiatus,saltwater,fish,Labridae,4.5,75,48,74,80,8,8.4,1.023,1.026,1,1,safe,2,expert,FishBase,5459,219014
+blue-star-leopard-wrasse,Blue Star Leopard Wrasse,Macropharyngodon bipartitus,saltwater,fish,Labridae,5,75,48,74,80,8,8.4,1.023,1.026,1,1,safe,3,expert,FishBase,7801,219032
+banggai-cardinalfish,Banggai Cardinalfish,Pterapogon kauderni,saltwater,fish,Apogonidae,3,20,20,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,FishBase,15426,282494
+pajama-cardinalfish,Pajama Cardinalfish,Sphaeramia nematoptera,saltwater,fish,Apogonidae,3.2,20,20,74,80,8,8.4,1.023,1.026,1,3,safe,1,beginner,FishBase,5778,278349
+blue-eyed-cardinalfish,Blue-Eyed Threadfin Cardinal,Zoramia leptacanthus,saltwater,fish,Apogonidae,2.5,30,30,74,80,8,8.4,1.023,1.026,1,5,safe,1,intermediate,FishBase,5773,713323
+lyretail-anthias,Lyretail Anthias,Pseudanthias squamipinnis,saltwater,fish,Anthiadidae,5,90,48,74,79,8.1,8.4,1.023,1.026,2,3,safe,2,intermediate,FishBase,6568,218278
+bartletts-anthias,Bartlett's Anthias,Nemanthias bartlettorum,saltwater,fish,Anthiadidae,3.5,75,48,74,79,8.1,8.4,1.023,1.026,2,3,safe,2,intermediate,FishBase,12719,1908909
+ignitus-anthias,Ignitus Anthias,Nemanthias ignitus,saltwater,fish,Anthiadidae,3.5,75,48,74,79,8.1,8.4,1.023,1.026,1,4,safe,2,intermediate,FishBase,23766,1908920
+sunburst-anthias,Sunburst (Fathead) Anthias,Serranocirrhitus latus,saltwater,fish,Anthiadidae,4.5,50,36,72,78,8.1,8.4,1.023,1.026,1,1,safe,1,advanced,FishBase,10771,282763
+flame-angelfish,Flame Angelfish,Centropyge loriculus,saltwater,fish,Pomacanthidae,4,55,36,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,intermediate,FishBase,7814,402161
+coral-beauty-angelfish,Coral Beauty Angelfish,Centropyge bispinosa,saltwater,fish,Pomacanthidae,4,55,36,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,beginner,FishBase,5458,278830
+cherub-pygmy-angelfish,Cherub Pygmy Angelfish,Centropyge argi,saltwater,fish,Pomacanthidae,3,40,36,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,intermediate,FishBase,3607,278827
+potters-angelfish,Potter's Angelfish,Centropyge potteri,saltwater,fish,Pomacanthidae,4,55,48,73,78,8.1,8.4,1.023,1.026,3,1,caution,3,advanced,FishBase,7812,278848
+bicolor-angelfish,Bicolor Angelfish,Centropyge bicolor,saltwater,fish,Pomacanthidae,6,70,48,74,80,8.1,8.4,1.023,1.026,3,1,caution,3,advanced,FishBase,5454,211780
+emperor-angelfish,Emperor Angelfish,Pomacanthus imperator,saltwater,fish,Pomacanthidae,15,220,72,74,80,8.1,8.4,1.022,1.026,4,1,not_safe,4,advanced,FishBase,6504,220001
+queen-angelfish,Queen Angelfish,Holacanthus ciliaris,saltwater,fish,Pomacanthidae,18,250,72,74,80,8.1,8.4,1.022,1.026,4,1,not_safe,4,advanced,FishBase,3609,276012
+regal-angelfish,Regal Angelfish,Pygoplites diacanthus,saltwater,fish,Pomacanthidae,10,125,60,74,79,8.1,8.4,1.023,1.026,2,1,caution,2,expert,FishBase,6572,211773
+majestic-angelfish,Majestic (Blue Girdled) Angelfish,Pomacanthus navarchus,saltwater,fish,Pomacanthidae,11,180,72,74,80,8.1,8.4,1.023,1.026,3,1,not_safe,3,advanced,FishBase,5661,276024
+copperband-butterflyfish,Copperband Butterflyfish,Chelmon rostratus,saltwater,fish,Chaetodontidae,8,100,48,74,79,8.1,8.4,1.023,1.026,1,1,caution,2,advanced,FishBase,5483,218758
+raccoon-butterflyfish,Raccoon Butterflyfish,Chaetodon lunula,saltwater,fish,Chaetodontidae,8,100,48,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,intermediate,FishBase,5565,218733
+auriga-butterflyfish,Auriga (Threadfin) Butterflyfish,Chaetodon auriga,saltwater,fish,Chaetodontidae,9,125,60,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,intermediate,FishBase,5557,218730
+threadfin-butterflyfish,Pacific Double-Saddle Butterflyfish,Chaetodon ulietensis,saltwater,fish,Chaetodontidae,6,90,48,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,intermediate,FishBase,5580,218717
+kleins-butterflyfish,Klein's Butterflyfish,Chaetodon kleinii,saltwater,fish,Chaetodontidae,5.5,75,48,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,beginner,FishBase,5446,218738
+yellow-pyramid-butterflyfish,Yellow Pyramid Butterflyfish,Hemitaurichthys polylepis,saltwater,fish,Chaetodontidae,7,125,60,74,79,8.1,8.4,1.023,1.026,1,3,safe,2,intermediate,FishBase,5586,277575
+blue-green-chromis,Blue Green Chromis,Chromis viridis,saltwater,fish,Pomacentridae,3.5,30,30,74,80,8,8.4,1.023,1.026,2,5,safe,2,beginner,FishBase,5679,212811
+azure-damselfish,Azure Damselfish,Chrysiptera hemicyanea,saltwater,fish,Pomacentridae,2.5,20,20,74,80,8,8.4,1.023,1.026,3,1,safe,3,beginner,FishBase,6919,276832
+yellowtail-damselfish,Yellowtail Blue Damselfish,Chrysiptera parasema,saltwater,fish,Pomacentridae,2.75,20,20,74,80,8,8.4,1.023,1.026,3,1,safe,4,beginner,FishBase,12448,276836
+talbots-damselfish,Talbot's Damselfish,Chrysiptera talboti,saltwater,fish,Pomacentridae,2.5,20,20,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,5700,276845
+three-stripe-damselfish,Three Stripe Damselfish,Dascyllus aruanus,saltwater,fish,Pomacentridae,3.5,30,30,74,80,8,8.4,1.022,1.026,5,1,safe,4,beginner,FishBase,5110,212843
+royal-gramma,Royal Gramma Basslet,Gramma loreto,saltwater,fish,Grammatidae,3,25,24,74,80,8,8.4,1.023,1.026,2,1,safe,2,beginner,FishBase,5281,280932
+black-cap-basslet,Black Cap Basslet,Gramma melacara,saltwater,fish,Grammatidae,4,30,30,73,79,8,8.4,1.023,1.026,2,1,safe,2,intermediate,FishBase,12131,280933
+swissguard-basslet,Swissguard Basslet,Liopropoma rubre,saltwater,fish,Liopropomatidae,3.5,30,30,73,79,8,8.4,1.023,1.026,1,1,caution,1,intermediate,FishBase,3332,275954
+orchid-dottyback,Orchid Dottyback,Pseudochromis fridmani,saltwater,fish,Pseudochromidae,3,25,24,74,80,8,8.4,1.023,1.026,3,1,caution,3,beginner,FishBase,12741,218336
+neon-dottyback,Neon Dottyback,Pseudochromis aldabraensis,saltwater,fish,Pseudochromidae,4,30,30,74,80,8,8.4,1.023,1.026,4,1,caution,4,beginner,FishBase,26181,218333
+flame-hawkfish,Flame Hawkfish,Neocirrhites armatus,saltwater,fish,Cirrhitidae,4,30,30,74,80,8,8.4,1.023,1.026,3,1,caution,3,beginner,FishBase,5832,281678
+longnose-hawkfish,Longnose Hawkfish,Oxycirrhites typus,saltwater,fish,Cirrhitidae,5,30,30,74,80,8,8.4,1.023,1.026,2,1,caution,3,beginner,FishBase,5833,218865
+falco-hawkfish,Falco Hawkfish,Cirrhitichthys falco,saltwater,fish,Cirrhitidae,3,30,30,74,80,8,8.4,1.023,1.026,3,1,caution,3,beginner,FishBase,5445,218854
+foxface-lo,Foxface Lo,Siganus vulpinus,saltwater,fish,Siganidae,9,100,48,74,80,8.1,8.4,1.023,1.026,2,1,caution,3,beginner,FishBase,4629,273929
+magnificent-foxface,Magnificent Foxface,Siganus magnificus,saltwater,fish,Siganidae,9,125,60,74,80,8.1,8.4,1.023,1.026,2,1,caution,3,intermediate,FishBase,4628,273917
+green-mandarin-dragonet,Green Mandarin Dragonet,Synchiropus splendidus,saltwater,fish,Callionymidae,3,40,36,74,79,8.1,8.4,1.023,1.026,1,1,safe,3,advanced,FishBase,12644,273264
+target-mandarin-dragonet,Spotted (Target) Mandarin,Synchiropus picturatus,saltwater,fish,Callionymidae,3,40,36,74,79,8.1,8.4,1.023,1.026,1,1,safe,3,advanced,FishBase,12740,273257
+scooter-dragonet,Scooter Blenny (Dragonet),Synchiropus ocellatus,saltwater,fish,Callionymidae,3,30,30,74,79,8.1,8.4,1.023,1.026,1,1,safe,3,intermediate,FishBase,7981,315019
+yellowhead-jawfish,Yellowhead Jawfish,Opistognathus aurifrons,saltwater,fish,Opistognathidae,4,30,30,74,79,8.1,8.4,1.023,1.026,1,1,safe,1,intermediate,FishBase,3684,276442
+blue-spot-jawfish,Blue Spot Jawfish,Opistognathus rosenblatti,saltwater,fish,Opistognathidae,4.5,40,36,68,75,8.1,8.4,1.023,1.026,2,1,safe,1,expert,FishBase,46578,276476
+volitan-lionfish,Volitan Lionfish,Pterois volitans,saltwater,fish,Scorpaenidae,15,125,60,74,80,8.1,8.4,1.022,1.026,3,1,caution,4,intermediate,FishBase,5195,159559
+fuzzy-dwarf-lionfish,Fuzzy Dwarf Lionfish,Neochirus brachyptera,saltwater,fish,Scorpaenidae,7,40,36,74,80,8.1,8.4,1.022,1.026,2,1,caution,3,intermediate,FishBase,4912,1871495
+niger-triggerfish,Niger Triggerfish,Odonus niger,saltwater,fish,Balistidae,14,180,72,74,80,8.1,8.4,1.022,1.026,4,1,not_safe,4,intermediate,FishBase,1311,219883
+picasso-triggerfish,Picasso (Humu) Triggerfish,Rhinecanthus aculeatus,saltwater,fish,Balistidae,10,125,60,74,80,8.1,8.4,1.022,1.026,5,1,not_safe,4,beginner,FishBase,5839,219890
+blue-throat-triggerfish,Blue Throat Triggerfish,Xanthichthys auromarginatus,saltwater,fish,Balistidae,9,125,60,74,80,8.1,8.4,1.023,1.026,2,1,caution,3,intermediate,FishBase,6030,219897
+valentini-puffer,Valentini Toby Puffer,Canthigaster valentini,saltwater,fish,Tetraodontidae,4,40,36,74,80,8.1,8.4,1.022,1.026,2,1,not_safe,3,beginner,FishBase,6544,219947
+porcupine-puffer,Porcupine Puffer,Diodon holocanthus,saltwater,fish,Diodontidae,14,180,72,74,80,8.1,8.4,1.022,1.026,3,1,not_safe,4,intermediate,FishBase,4659,127402
+matted-filefish,Aiptasia-Eating Matted Filefish,Acreichthys tomentosus,saltwater,fish,Monacanthidae,4.5,30,30,74,80,8.1,8.4,1.023,1.026,1,1,caution,2,beginner,FishBase,7849,220054
+snowflake-moray-eel,Snowflake Moray Eel,Echidna nebulosa,saltwater,fish,Muraenidae,24,75,48,74,80,8.1,8.4,1.022,1.026,3,1,caution,4,beginner,FishBase,5388,217469
+acropora-staghorn,Acropora Staghorn SPS,Acropora yongei,saltwater,coral_sps,Acroporidae,8,25,24,76,80,8.1,8.4,1.025,1.026,2,1,safe,3,advanced,WoRMS,,207032
+acropora-millepora,Acropora Millepora SPS,Acropora millepora,saltwater,coral_sps,Acroporidae,6,25,24,76,80,8.1,8.4,1.025,1.026,2,1,safe,3,advanced,WoRMS,,207023
+acropora-tenuis,Acropora Tenuis SPS,Acropora tenuis,saltwater,coral_sps,Acroporidae,6,30,24,76,80,8.1,8.4,1.025,1.026,2,1,safe,3,expert,WoRMS,,207105
+montipora-capricornis,Plating Montipora Cap SPS,Montipora capricornis,saltwater,coral_sps,Acroporidae,9,20,24,75,80,8.1,8.4,1.024,1.026,2,1,safe,2,intermediate,WoRMS,,287698
+montipora-digitata,Montipora Digitata SPS,Montipora digitata,saltwater,coral_sps,Acroporidae,7,15,20,75,80,8.1,8.4,1.024,1.026,1,1,safe,2,intermediate,WoRMS,,207185
+green-birdsnest-sps,Green Birdsnest Coral SPS,Seriatopora guttata,saltwater,coral_sps,Pocilloporidae,6.5,15,20,75,80,8.1,8.4,1.024,1.026,1,1,safe,2,intermediate,WoRMS,,763800
+purple-stylophora,Purple Stylophora SPS,Stylophora pistillata,saltwater,coral_sps,Pocilloporidae,6,15,20,75,80,8.1,8.4,1.024,1.026,1,1,safe,2,intermediate,WoRMS,,206982
+pocillopora-damicornis,Pocillopora Cauliflower SPS,Pocillopora damicornis,saltwater,coral_sps,Pocilloporidae,5.5,15,20,75,80,8.1,8.4,1.024,1.026,2,1,safe,2,intermediate,WoRMS,,206953
+torch-coral,Torch Coral LPS,Euphyllia glabrescens,saltwater,coral_lps,Euphylliidae,6,15,20,75,80,8,8.4,1.024,1.026,4,1,safe,2,intermediate,WoRMS,,207617
+hammer-coral,Hammer Coral LPS,Fimbriaphyllia ancora,saltwater,coral_lps,Euphylliidae,6,15,20,75,80,8,8.4,1.024,1.026,3,1,safe,2,beginner,WoRMS,,1048073
+frogspawn-coral,Frogspawn Coral LPS,Fimbriaphyllia divisa,saltwater,coral_lps,Euphylliidae,6,15,20,75,80,8,8.4,1.024,1.026,3,1,safe,2,beginner,WoRMS,,1048074
+acan-lord-coral,Acan Lord (Micromussa) LPS,Micromussa lordhowensis,saltwater,coral_lps,Lobophylliidae,5,10,16,74,79,8,8.4,1.024,1.026,2,1,safe,2,beginner,WoRMS,,886929
+scolymia-coral,Bleeding Apple Scolymia LPS,Homophyllia australis,saltwater,coral_lps,Lobophylliidae,4.5,15,20,74,78,8,8.4,1.024,1.026,2,1,safe,3,intermediate,WoRMS,,550314
+elegance-coral,Elegance Coral LPS,Catalaphyllia jardinei,saltwater,coral_lps,Merulinidae,8,30,30,74,79,8,8.4,1.024,1.026,4,1,safe,3,advanced,WoRMS,,207618
+duncan-coral,Duncan Whisker Coral LPS,Duncanopsammia axifuga,saltwater,coral_lps,Dendrophylliidae,6,10,16,74,80,8,8.4,1.024,1.026,1,1,safe,1,beginner,WoRMS,,289843
+candy-cane-coral,Kryptonite Candy Cane LPS,Caulastraea furcata,saltwater,coral_lps,Merulinidae,5,10,16,74,80,8,8.4,1.024,1.026,1,1,safe,1,beginner,WoRMS,,289577
+open-brain-coral,Open Brain Coral (Trachyphyllia),Trachyphyllia geoffroyi,saltwater,coral_lps,Merulinidae,6,20,24,74,79,8,8.4,1.024,1.026,2,1,safe,2,beginner,WoRMS,,207495
+blastomussa-wellsi,Blastomussa Wellsi LPS,Blastomussa wellsi,saltwater,coral_lps,Plerogyridae,4.5,10,16,74,79,8,8.4,1.024,1.026,1,1,safe,2,beginner,WoRMS,,207386
+goniopora-flowerpot,Goniopora Flowerpot LPS,Goniopora stokesi,saltwater,coral_lps,Poritidae,6,20,24,75,79,8,8.4,1.024,1.026,2,1,safe,3,advanced,WoRMS,,207219
+favites-brain-coral,War Coral / Favites LPS,Favites pentagona,saltwater,coral_lps,Merulinidae,5.5,15,20,75,80,8,8.4,1.024,1.026,3,1,safe,2,beginner,WoRMS,,207446
+zoanthids-colony,Zoanthids (Zoa Garden),Zoanthus spp.,saltwater,coral_soft,Zoanthidae,4,5,12,74,81,8,8.4,1.023,1.026,1,1,safe,1,beginner,WoRMS,,206284
+palythoa-grandis,Cinnamon Palythoa Grandis,Palythoa grandis,saltwater,coral_soft,Sphenopidae,5,10,16,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner,WoRMS,,288461
+discosoma-mushroom,Discosoma Mushroom Coral,Discosoma spp.,saltwater,coral_soft,Discosomidae,4,5,12,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner,WoRMS,,267394
+ricordea-florida,Ricordea Florida Mushroom,Ricordea florida,saltwater,coral_soft,Ricordeidae,3.5,5,12,74,80,8,8.4,1.023,1.026,1,1,safe,1,beginner,WoRMS,,290995
+kenya-tree-coral,Kenya Tree Soft Coral,Capnella spp.,saltwater,coral_soft,Capnellidae,7,10,16,74,81,8,8.4,1.023,1.026,1,1,safe,1,beginner,WoRMS,,146763
+green-star-polyps,Green Star Polyps (GSP),Briareum violaceum,saltwater,coral_soft,Briareidae,6,5,12,74,82,8,8.4,1.023,1.026,2,1,safe,1,beginner,WoRMS,,517640
+toadstool-leather,Toadstool Leather Coral,Sarcophyton spp.,saltwater,coral_soft,Sarcophytidae,9,20,24,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner,WoRMS,,205483
+pulsing-xenia,Pulsing Xenia Soft Coral,Xenia elongata,saltwater,coral_soft,Xeniidae,6,10,16,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner,WoRMS,,287872
+sinularia-finger-leather,Neon Green Sinularia Leather,Sclerophytum flexibile,saltwater,coral_soft,Sarcophytidae,8,20,24,74,81,8,8.4,1.023,1.026,2,1,safe,1,beginner,WoRMS,,1608860
+skunk-cleaner-shrimp,Skunk Cleaner Shrimp,Lysmata amboinensis,saltwater,invertebrate,Lysmatidae,2.5,10,16,74,80,8.1,8.4,1.024,1.026,1,1,safe,1,beginner,WoRMS,,241289
+peppermint-shrimp,Peppermint Shrimp,Lysmata wurdemanni,saltwater,invertebrate,Lysmatidae,2,10,16,74,80,8.1,8.4,1.024,1.026,1,1,caution,1,beginner,WoRMS,,158365
+blood-red-fire-shrimp,Blood Red Fire Shrimp,Lysmata debelius,saltwater,invertebrate,Lysmatidae,2.5,15,20,74,80,8.1,8.4,1.024,1.026,1,1,safe,1,beginner,WoRMS,,515365
+coral-banded-shrimp,Coral Banded Shrimp,Stenopus hispidus,saltwater,invertebrate,Stenopodidae,3,20,24,74,80,8.1,8.4,1.024,1.026,3,1,caution,2,beginner,WoRMS,,210370
+sexy-anemone-shrimp,Sexy Anemone Shrimp,Thor amboinensis,saltwater,invertebrate,Thoridae,0.75,5,12,74,80,8.1,8.4,1.024,1.026,1,3,caution,1,beginner,WoRMS,,107534
+emerald-mithrax-crab,Emerald Mithrax Crab,Mithraculus sculptus,saltwater,invertebrate,Mithracidae,2,10,16,74,80,8.1,8.4,1.024,1.026,2,1,caution,1,beginner,WoRMS,,421990
+blue-leg-hermit-crab,Dwarf Blue-Leg Hermit Crab,Clibanarius tricolor,saltwater,invertebrate,Diogenidae,1,5,12,74,81,8,8.4,1.023,1.026,2,3,caution,1,beginner,WoRMS,,367527
+scarlet-reef-hermit-crab,Scarlet Reef Hermit Crab,Paguristes cadenati,saltwater,invertebrate,Diogenidae,1.5,10,16,74,81,8,8.4,1.023,1.026,1,2,safe,1,beginner,WoRMS,,368215
+trochus-snail,Banded Trochus Snail,Tectus fenestratus,saltwater,invertebrate,Tegulidae,1.25,5,12,74,80,8.1,8.4,1.024,1.026,1,3,safe,1,beginner,WoRMS,,567234
+nassarius-snail,Nassarius Sand-Sifting Snail,Phrontis vibex,saltwater,invertebrate,Nassariidae,1,5,12,74,81,8,8.4,1.023,1.026,1,3,safe,1,beginner,WoRMS,,877061
+mexican-turbo-snail,Mexican Turbo Snail,Turbo fluctuosus,saltwater,invertebrate,Turbinidae,2,20,24,72,79,8.1,8.4,1.024,1.026,1,1,safe,2,beginner,WoRMS,,413380
+cerith-snail,Cerith Snail,Cerithium spp.,saltwater,invertebrate,Cerithiidae,1,5,12,74,81,8,8.4,1.023,1.026,1,4,safe,1,beginner,WoRMS,,137760
+astraea-turbo-snail,Astraea Star Snail,Lithopoma tectum,saltwater,invertebrate,Turbinidae,1,10,16,74,80,8.1,8.4,1.024,1.026,1,3,safe,1,beginner,WoRMS,,419499
+fighting-conch,Tiger Sand Conch,Conomurex luhuanus,saltwater,invertebrate,Strombidae,3.5,30,30,74,80,8.1,8.4,1.024,1.026,1,1,safe,1,beginner,WoRMS,,565370
+blue-tuxedo-urchin,Blue Tuxedo Urchin,Mespilia globulus,saltwater,invertebrate,Temnopleuridae,2.5,25,24,74,79,8.1,8.4,1.025,1.026,1,1,safe,3,intermediate,WoRMS,,214476
+maxima-clam,Ultra Maxima Clam,Tridacna maxima,saltwater,invertebrate,Cardiidae,12,40,36,75,80,8.1,8.4,1.025,1.026,1,1,safe,3,advanced,WoRMS,,207675
+derasa-clam,Derasa Giant Clam,Tridacna derasa,saltwater,invertebrate,Cardiidae,18,75,48,75,80,8.1,8.4,1.025,1.026,1,1,safe,3,intermediate,WoRMS,,382205
+rose-bubble-tip-anemone,Rose Bubble Tip Anemone (RBTA),Entacmaea quadricolor,saltwater,invertebrate,Actiniidae,12,30,24,75,80,8.1,8.4,1.025,1.026,4,1,caution,3,intermediate,WoRMS,,289898
+neon-tetra,Neon Tetra,Paracheirodon innesi,freshwater,fish,Acestrorhamphidae,1.5,10,20,70,78,6,7.2,,,1,6,na,1,beginner,FishBase,10691,
+cardinal-tetra,Cardinal Tetra,Paracheirodon axelrodi,freshwater,fish,Acestrorhamphidae,2,20,24,74,84,5,7,,,1,6,na,1,intermediate,FishBase,8195,
+rummy-nose-tetra,Rummy Nose Tetra,Petitella rhodostoma,freshwater,fish,Acestrorhamphidae,2.2,20,30,75,84,5.5,7,,,1,6,na,1,intermediate,FishBase,12370,
+ember-tetra,Ember Tetra,Hyphessobrycon amandae,freshwater,fish,Acestrorhamphidae,0.8,10,16,72,82,5.5,7.2,,,1,6,na,1,beginner,FishBase,12376,
+black-skirt-tetra,Black Skirt Tetra,Gymnocorymbus ternetzi,freshwater,fish,Acestrorhamphidae,2.5,20,24,70,79,6,7.5,,,2,6,na,2,beginner,FishBase,4682,
+congo-tetra,Congo Tetra,Phenacogrammus interruptus,freshwater,fish,Alestidae,3.5,40,36,74,81,6,7.5,,,1,6,na,2,intermediate,FishBase,10660,
+serpae-tetra,Serpae Tetra,Megalamphodus eques,freshwater,fish,Acestrorhamphidae,1.8,20,24,72,80,5.5,7.5,,,3,6,na,3,beginner,FishBase,46294,
+black-neon-tetra,Black Neon Tetra,Hyphessobrycon herbertaxelrodi,freshwater,fish,Acestrorhamphidae,1.6,15,24,73,81,5.5,7.5,,,1,6,na,1,beginner,FishBase,10654,
+lemon-tetra,Lemon Tetra,Hyphessobrycon pulchripinnis,freshwater,fish,Acestrorhamphidae,2,20,24,73,82,5.5,7.5,,,1,6,na,1,beginner,FishBase,10656,
+diamond-tetra,Diamond Tetra,Makunaima pittieri,freshwater,fish,Acestrorhamphidae,2.4,29,30,75,82,5.5,7.2,,,2,6,na,2,beginner,FishBase,10664,
+glowlight-tetra,Glowlight Tetra,Hemigrammus erythrozonus,freshwater,fish,Acestrorhamphidae,1.5,10,20,74,82,6,7.5,,,1,6,na,1,beginner,FishBase,10642,
+emperor-tetra,Emperor Tetra,Nematobrycon palmeri,freshwater,fish,Acestrorhamphidae,2.2,20,24,73,81,5.5,7.5,,,2,6,na,2,beginner,FishBase,10683,
+harlequin-rasbora,Harlequin Rasbora,Trigonostigma heteromorpha,freshwater,fish,Danionidae,2,15,20,72,81,6,7.5,,,1,6,na,1,beginner,FishBase,10881,
+chili-rasbora,Chili Rasbora,Boraras brigittae,freshwater,fish,Danionidae,0.75,5,16,72,82,5,7,,,1,8,na,1,intermediate,FishBase,22509,
+lambchop-rasbora,Lambchop (Espei) Rasbora,Trigonostigma espei,freshwater,fish,Danionidae,1.5,10,20,73,82,6,7.4,,,1,6,na,1,beginner,FishBase,27073,
+celestial-pearl-danio,Celestial Pearl Danio (Galaxy Rasbora),Danio margaritatus,freshwater,fish,Danionidae,1,10,16,70,76,6.5,7.5,,,1,6,na,1,beginner,FishBase,63298,
+emerald-dwarf-rasbora,Emerald Dwarf Rasbora,Danio erythromicron,freshwater,fish,Danionidae,1,10,16,68,76,6.8,7.8,,,1,6,na,1,intermediate,FishBase,24410,
+scissortail-rasbora,Scissortail Rasbora,Rasbora trilineata,freshwater,fish,Danionidae,5,40,36,72,79,6,7.5,,,1,6,na,2,beginner,FishBase,4771,
+male-betta,Male Betta (Siamese Fighting Fish),Betta splendens,freshwater,fish,Osphronemidae,2.75,5,16,76,82,6.5,7.5,,,4,1,na,3,beginner,FishBase,4768,
+female-betta,Female Betta,Betta splendens,freshwater,fish,Osphronemidae,2.4,5,16,76,82,6.5,7.5,,,3,1,na,3,beginner,FishBase,4768,
+alien-betta,Alien Hybrid Betta,Betta splendens hybrid,freshwater,fish,Osphronemidae,2.5,10,20,76,82,6.2,7.4,,,4,1,na,3,intermediate,FishBase,4768,
+dwarf-gourami,Dwarf Gourami,Trichogaster lalius,freshwater,fish,Osphronemidae,3.5,15,20,74,82,6,7.5,,,2,1,na,2,beginner,FishBase,4774,
+honey-gourami,Honey Gourami,Trichogaster chuna,freshwater,fish,Osphronemidae,2,10,20,73,82,6,7.5,,,1,1,na,2,beginner,FishBase,11201,
+pearl-gourami,Pearl Gourami,Trichopodus leerii,freshwater,fish,Osphronemidae,4.5,30,36,75,82,6,7.5,,,2,1,na,2,beginner,FishBase,4674,
+sparkling-gourami,Sparkling Pygmy Gourami,Trichopsis pumila,freshwater,fish,Osphronemidae,1.5,10,16,75,82,6,7.4,,,2,3,na,2,beginner,FishBase,12082,
+moonlight-gourami,Moonlight Gourami,Trichopodus microlepis,freshwater,fish,Osphronemidae,6,40,36,77,84,6,7.4,,,2,1,na,2,beginner,FishBase,4729,
+three-spot-gourami,Blue / Opaline Three-Spot Gourami,Trichopodus trichopterus,freshwater,fish,Osphronemidae,6,30,36,72,82,6,8,,,3,1,na,3,beginner,FishBase,4675,
+chocolate-gourami,Chocolate Gourami,Sphaerichthys osphromenoides,freshwater,fish,Osphronemidae,2,15,20,77,84,4.5,6.5,,,1,4,na,1,advanced,FishBase,11235,
+paradise-fish,Paradise Fish,Macropodus opercularis,freshwater,fish,Osphronemidae,4,20,24,60,78,6,8,,,4,1,na,4,beginner,FishBase,4777,
+oscar-cichlid,Oscar Cichlid,Astronotus ocellatus,freshwater,fish,Cichlidae,14,75,48,74,81,6,7.8,,,5,1,na,4,intermediate,FishBase,3612,
+freshwater-angelfish,Freshwater Angelfish,Pterophyllum scalare,freshwater,fish,Cichlidae,6,40,36,76,84,6,7.5,,,3,1,na,3,beginner,FishBase,4717,
+discus,Discus,Symphysodon aequifasciatus,freshwater,fish,Cichlidae,8,55,48,82,86,5.5,7,,,2,5,na,2,advanced,FishBase,11185,
+german-blue-ram,German Blue Ram,Mikrogeophagus ramirezi,freshwater,fish,Cichlidae,2.5,20,24,78,85,5.5,7,,,2,1,na,2,intermediate,FishBase,12305,
+bolivian-ram,Bolivian Ram,Mikrogeophagus altispinosus,freshwater,fish,Cichlidae,3.5,20,30,72,79,6,7.5,,,2,1,na,2,beginner,FishBase,15902,
+apistogramma-cacatuoides,Cockatoo Dwarf Cichlid,Apistogramma cacatuoides,freshwater,fish,Cichlidae,3.2,20,24,74,82,6,7.5,,,2,1,na,2,beginner,FishBase,12282,
+apistogramma-agassizii,Agassizi's Dwarf Cichlid,Apistogramma agassizii,freshwater,fish,Cichlidae,3,20,24,75,84,5.5,7,,,2,1,na,2,intermediate,FishBase,26703,
+electric-blue-acara,Electric Blue Acara,Andinoacara pulcher,freshwater,fish,Cichlidae,6,40,36,72,82,6.5,7.8,,,2,1,na,3,beginner,FishBase,4727,
+convict-cichlid,Convict Cichlid,Amatitlania nigrofasciata,freshwater,fish,Cichlidae,5,30,36,72,82,6.8,8,,,5,1,na,4,beginner,FishBase,3615,
+firemouth-cichlid,Firemouth Cichlid,Thorichthys meeki,freshwater,fish,Cichlidae,6,40,36,75,84,6.8,7.8,,,3,1,na,3,beginner,FishBase,4676,
+severum-cichlid,Green / Gold Severum Cichlid,Heros efasciatus,freshwater,fish,Cichlidae,8,55,48,74,82,6,7.5,,,2,1,na,3,beginner,FishBase,52199,
+keyhole-cichlid,Keyhole Cichlid,Cleithracara maronii,freshwater,fish,Cichlidae,4.5,30,36,72,79,6,7.4,,,1,1,na,1,beginner,FishBase,11136,
+jack-dempsey,Jack Dempsey Cichlid,Rocio octofasciata,freshwater,fish,Cichlidae,10,55,48,74,82,6.5,7.8,,,5,1,na,4,beginner,FishBase,3616,
+green-terror,Green Terror Cichlid,Andinoacara rivulatus,freshwater,fish,Cichlidae,10,75,48,72,80,6.5,7.8,,,5,1,na,4,intermediate,FishBase,12209,
+kribensis,Kribensis Dwarf Cichlid,Pelvicachromis pulcher,freshwater,fish,Cichlidae,4,20,30,75,81,6,7.5,,,3,1,na,3,beginner,FishBase,7778,
+yellow-lab-cichlid,Electric Yellow Lab (Mbuna),Labidochromis caeruleus,freshwater,fish,Cichlidae,4.5,55,48,75,82,7.6,8.6,,,3,4,na,2,beginner,FishBase,2327,
+demasoni-cichlid,Demasoni Mbuna Cichlid,Chindongo demasoni,freshwater,fish,Cichlidae,3,55,48,75,82,7.8,8.6,,,5,12,na,4,intermediate,FishBase,53380,
+red-zebra-mbuna,Red Zebra Mbuna,Maylandia estherae,freshwater,fish,Cichlidae,5,55,48,75,82,7.6,8.6,,,4,4,na,3,beginner,FishBase,60044,
+peacock-cichlid,Aulonocara Peacock Cichlid,Aulonocara nyassae,freshwater,fish,Cichlidae,6,55,48,75,82,7.6,8.6,,,3,1,na,3,beginner,FishBase,2173,
+multifasciatus-shell-dweller,Multifasciatus Shell Dweller,Neolamprologus multifasciatus,freshwater,fish,Cichlidae,1.75,10,20,75,80,7.8,8.8,,,2,6,na,1,beginner,FishBase,8744,
+fancy-guppy,Fancy Guppy,Poecilia reticulata,freshwater,fish,Poeciliidae,2,10,20,72,82,6.8,8,,,1,3,na,1,beginner,FishBase,3228,
+endlers-livebearer,Endler's Livebearer,Poecilia wingei,freshwater,fish,Poeciliidae,1.2,10,16,72,82,6.8,8,,,1,4,na,1,beginner,FishBase,63223,
+platy,Platy (Sunburst / Mickey Mouse),Xiphophorus maculatus,freshwater,fish,Poeciliidae,2.5,15,20,70,80,7,8.2,,,1,3,na,1,beginner,FishBase,3232,
+sailfin-molly,Sailfin Molly,Poecilia latipinna,freshwater,fish,Poeciliidae,4.5,30,36,74,82,7.4,8.4,,,2,3,na,2,beginner,FishBase,3226,
+black-molly,Black Molly,Poecilia sphenops,freshwater,fish,Poeciliidae,3.5,20,30,74,82,7.2,8.2,,,1,3,na,1,beginner,FishBase,4680,
+swordtail,Red Wag Swordtail,Xiphophorus hellerii,freshwater,fish,Poeciliidae,4.5,40,36,72,82,7,8.2,,,2,3,na,2,beginner,FishBase,3231,
+least-killifish,Least Killifish (Dwarf Livebearer),Heterandria formosa,freshwater,fish,Poeciliidae,1,5,12,68,78,7,8,,,1,4,na,1,beginner,FishBase,3224,
+bronze-corydoras,Bronze Corydoras Catfish,Osteogaster aenea,freshwater,fish,Callichthyidae,2.75,20,24,70,79,6,7.8,,,1,6,na,1,beginner,FishBase,7777,
+panda-corydoras,Panda Corydoras,Hoplisoma panda,freshwater,fish,Callichthyidae,2,15,24,68,76,6,7.4,,,1,6,na,1,beginner,FishBase,12188,
+pygmy-corydoras,Pygmy Corydoras,Gastrodermus pygmaeus,freshwater,fish,Callichthyidae,1.2,10,16,72,79,6,7.5,,,1,6,na,1,beginner,FishBase,12194,
+sterbai-corydoras,Sterbai Corydoras,Hoplisoma sterbai,freshwater,fish,Callichthyidae,2.75,20,30,75,84,6,7.6,,,1,6,na,1,beginner,FishBase,46235,
+peppered-corydoras,Peppered Corydoras,Hoplisoma paleatum,freshwater,fish,Callichthyidae,2.75,20,24,66,76,6,7.8,,,1,6,na,1,beginner,FishBase,10926,
+julii-corydoras,False Julii (Three-Lined) Cory,Hoplisoma trilineatum,freshwater,fish,Callichthyidae,2.4,20,24,72,79,6,7.6,,,1,6,na,1,beginner,FishBase,12199,
+habrosus-corydoras,Salt & Pepper Dwarf Cory,Hoplisoma habrosum,freshwater,fish,Callichthyidae,1.4,10,16,72,79,6,7.5,,,1,6,na,1,beginner,FishBase,46083,
+glass-catfish,Ghost Glass Catfish,Kryptopterus vitreolus,freshwater,fish,Siluridae,3.2,30,30,74,80,6.2,7.2,,,1,6,na,1,intermediate,FishBase,67132,
+pictus-catfish,Pictus Catfish,Pimelodus pictus,freshwater,fish,Pimelodidae,5,55,48,72,79,6.5,7.5,,,2,3,na,3,intermediate,FishBase,13115,
+upside-down-catfish,Upside-Down Catfish,Synodontis nigriventris,freshwater,fish,Mochokidae,4,30,30,72,81,6.2,7.6,,,1,4,na,2,beginner,FishBase,9599,
+kuhli-loach,Kuhli Loach,Pangio kuhlii,freshwater,fish,Cobitidae,4,20,24,72,80,5.5,7.2,,,1,6,na,1,beginner,FishBase,12276,
+clown-loach,Clown Loach,Chromobotia macracanthus,freshwater,fish,Botiidae,12,125,72,76,84,6,7.5,,,2,5,na,2,intermediate,FishBase,10897,
+yoyo-loach,Yo-Yo Loach,Botia almorhae,freshwater,fish,Botiidae,6,55,48,74,82,6.5,7.6,,,2,5,na,2,beginner,FishBase,24687,
+dwarf-chain-loach,Dwarf Chain Loach,Ambastaia sidthimunki,freshwater,fish,Botiidae,2.4,20,30,74,82,6.5,7.5,,,1,6,na,1,beginner,FishBase,10910,
+hillstream-loach,Reticulated Hillstream Loach,Sewellia lineolata,freshwater,fish,Gastromyzontidae,3,20,30,65,75,6.8,7.8,,,1,3,na,1,intermediate,FishBase,26831,
+dojo-loach,Golden Dojo (Weather) Loach,Misgurnus anguillicaudatus,freshwater,fish,Cobitidae,10,55,48,55,72,6.5,7.8,,,1,3,na,1,beginner,FishBase,3016,
+zebra-loach,Zebra Loach,Botia striata,freshwater,fish,Botiidae,3.5,30,36,72,79,6.5,7.5,,,1,5,na,1,beginner,FishBase,12255,
+bristlenose-pleco,Bristlenose Pleco,Ancistrus cirrhosus,freshwater,fish,Loricariidae,5,20,30,72,80,6.5,7.6,,,1,1,na,1,beginner,FishBase,23347,
+otocinclus-catfish,Otocinclus Dwarf Catfish,Otocinclus vittatus,freshwater,fish,Loricariidae,1.75,10,20,72,79,6.5,7.5,,,1,6,na,3,intermediate,FishBase,50462,
+siamese-algae-eater,Siamese Algae Eater (SAE),Crossocheilus oblongus,freshwater,fish,Cyprinidae,6,55,48,73,80,6.5,7.5,,,2,3,na,2,beginner,FishBase,12063,
+common-pleco,Common Sailfin Pleco,Pterygoplichthys pardalis,freshwater,fish,Loricariidae,20,125,72,72,82,6.5,7.8,,,2,1,na,3,beginner,FishBase,25741,
+zebra-pleco-l046,Imperial Zebra Pleco (L046),Hypancistrus zebra,freshwater,fish,Loricariidae,3.5,20,24,80,86,6.5,7.4,,,1,3,na,1,advanced,FishBase,53570,
+clown-pleco,Clown Pleco (L104),Panaqolus maccus,freshwater,fish,Loricariidae,3.5,20,24,73,82,6.5,7.6,,,1,1,na,1,beginner,FishBase,52350,
+rubber-lip-pleco,Rubber Lip (Bulldog) Pleco,Chaetostoma milesi,freshwater,fish,Loricariidae,5,29,30,68,76,6.8,7.8,,,1,1,na,1,beginner,FishBase,50053,
+chinese-algae-eater,Chinese Algae Eater (CAE),Gyrinocheilus aymonieri,freshwater,fish,Gyrinocheilidae,10,55,48,74,80,6.5,7.8,,,4,1,na,4,beginner,FishBase,12298,
+cherry-barb,Cherry Barb,Puntius titteya,freshwater,fish,Cyprinidae,2,20,24,73,81,6,7.6,,,1,6,na,1,beginner,FishBase,6147,
+tiger-barb,Tiger Barb,Puntigrus tetrazona,freshwater,fish,Cyprinidae,3,29,30,72,79,6,7.6,,,3,8,na,3,beginner,FishBase,4766,
+odessa-barb,Odessa Barb,Pethia padamya,freshwater,fish,Cyprinidae,2.75,30,36,64,76,6.5,7.6,,,2,6,na,2,beginner,FishBase,64645,
+rosy-barb,Rosy Barb,Pethia conchonius,freshwater,fish,Cyprinidae,4.5,30,36,64,75,6.5,7.8,,,2,6,na,2,beginner,FishBase,4714,
+denison-barb,Denison Barb (Roseline Shark),Dawkinsia denisonii,freshwater,fish,Cyprinidae,6,55,48,66,77,6.8,7.8,,,1,6,na,2,intermediate,FishBase,24148,
+five-banded-barb,Five-Banded Barb,Desmopuntius pentazona,freshwater,fish,Cyprinidae,3,20,30,74,82,5.5,7,,,1,6,na,1,beginner,FishBase,12143,
+zebra-danio,Zebra Danio,Danio rerio,freshwater,fish,Danionidae,2,20,24,64,77,6.5,7.8,,,2,6,na,1,beginner,FishBase,4653,
+pearl-danio,Pearl Danio,Danio albolineatus,freshwater,fish,Danionidae,2.2,20,30,68,78,6.5,7.6,,,1,6,na,1,beginner,FishBase,10824,
+giant-danio,Giant Danio,Devario aequipinnatus,freshwater,fish,Danionidae,4,55,48,70,78,6.5,7.8,,,2,6,na,2,beginner,FishBase,10829,
+white-cloud-mountain-minnow,White Cloud Mountain Minnow,Tanichthys albonubes,freshwater,fish,Tanichthyidae,1.6,10,20,60,72,6.5,7.8,,,1,6,na,1,beginner,FishBase,4758,
+gold-white-cloud-minnow,Golden White Cloud Minnow,Tanichthys albonubes,freshwater,fish,Tanichthyidae,1.6,10,20,60,72,6.5,7.8,,,1,6,na,1,beginner,FishBase,4758,
+clown-killifish,Rocket Clown Killifish,Epiplatys annulatus,freshwater,fish,Nothobranchiidae,1.4,10,16,72,78,6,7.2,,,1,4,na,1,intermediate,FishBase,9821,
+golden-wonder-killifish,Golden Wonder Killifish,Aplocheilus lineatus,freshwater,fish,Aplocheilidae,4,20,30,72,79,6.5,7.5,,,3,1,na,3,beginner,FishBase,4690,
+gardneri-killifish,Steel Blue Gardneri Killifish,Fundulopanchax gardneri,freshwater,fish,Nothobranchiidae,2.5,15,20,70,77,6,7.4,,,2,1,na,2,beginner,FishBase,9739,
+boesemani-rainbowfish,Boesemani Rainbowfish,Melanotaenia boesemani,freshwater,fish,Melanotaeniidae,4.5,55,48,74,82,7,8.2,,,1,6,na,2,beginner,FishBase,10489,
+neon-dwarf-rainbowfish,Dwarf Neon Rainbowfish,Melanotaenia praecox,freshwater,fish,Melanotaeniidae,2.5,29,30,74,82,6.5,7.8,,,1,6,na,1,beginner,FishBase,10516,
+turquoise-rainbowfish,Turquoise Rainbowfish,Melanotaenia lacustris,freshwater,fish,Melanotaeniidae,4.5,55,48,72,79,7.2,8.2,,,1,6,na,2,beginner,FishBase,10497,
+threadfin-rainbowfish,Threadfin Rainbowfish,Iriatherina werneri,freshwater,fish,Melanotaeniidae,1.75,15,24,74,82,6,7.4,,,1,6,na,1,intermediate,FishBase,22673,
+forktail-blue-eye,Forktail Blue-Eye Rainbowfish,Pseudomugil furcatus,freshwater,fish,Pseudomugilidae,2,20,24,74,79,6.8,7.8,,,1,6,na,1,beginner,FishBase,10530,
+red-neon-blue-eye,Red Neon Blue-Eye (Luminatus),Pseudomugil luminatus,freshwater,fish,Pseudomugilidae,1.4,10,20,72,80,6.2,7.5,,,1,6,na,1,beginner,FishBase,69397,
+fancy-oranda-goldfish,Fancy Oranda Goldfish,Carassius auratus,freshwater,fish,Cyprinidae,8,40,36,64,74,7,8.2,,,1,2,na,2,beginner,FishBase,271,
+ranchu-goldfish,Ranchu Fancy Goldfish,Carassius auratus,freshwater,fish,Cyprinidae,6.5,40,36,65,74,7,8.2,,,1,2,na,2,intermediate,FishBase,271,
+common-comet-goldfish,Common / Comet Goldfish,Carassius auratus,freshwater,fish,Cyprinidae,12,75,48,55,72,7,8.2,,,1,2,na,2,beginner,FishBase,271,
+rosy-red-minnow,Rosy Red Fathead Minnow,Pimephales promelas,freshwater,fish,Leuciscidae,3,20,24,50,72,7,8,,,1,6,na,1,beginner,FishBase,4785,
+senegal-bichir,Senegal Dinosaur Bichir,Polypterus senegalus,freshwater,fish,Polypteridae,12,55,48,75,82,6.5,7.8,,,3,1,na,3,intermediate,FishBase,5024,
+pea-puffer,Pea Puffer (Dwarf Indian Puffer),Carinotetraodon travancoricus,freshwater,fish,Tetraodontidae,1.2,15,20,74,82,6.5,7.6,,,4,6,na,4,intermediate,FishBase,25293,
+amazon-puffer,Amazon (South American) Puffer,Sphoeroides asellus,freshwater,fish,Tetraodontidae,3.5,30,36,74,82,6.2,7.4,,,2,3,na,2,advanced,FishBase,51376,
+figure-8-puffer,Figure 8 Puffer (Brackish),Dichotomyctere ocellatus,brackish,fish,Tetraodontidae,3.2,20,24,75,82,7,8.4,1.004,1.01,4,1,na,4,intermediate,FishBase,25175,994327
+african-butterflyfish-fw,Freshwater African Butterflyfish,Pantodon buchholzi,freshwater,fish,Pantodontidae,5,30,36,75,84,6,7.2,,,2,1,na,3,intermediate,FishBase,2075,
+black-ghost-knifefish,Black Ghost Knifefish,Apteronotus albifrons,freshwater,fish,Apteronotidae,20,125,72,74,82,6,7.5,,,3,1,na,3,advanced,FishBase,12220,
+ropefish,African Ropefish (Reedfish),Erpetoichthys calabaricus,freshwater,fish,Polypteridae,18,55,48,74,82,6.5,7.6,,,2,3,na,2,intermediate,FishBase,4830,
+red-tailed-shark,Red-Tailed Black Shark,Epalzeorhynchos bicolor,freshwater,fish,Cyprinidae,6,55,48,74,80,6.5,7.6,,,4,1,na,4,beginner,FishBase,10835,
+rainbow-shark,Rainbow Shark,Epalzeorhynchos frenatum,freshwater,fish,Cyprinidae,6,55,48,74,80,6.5,7.6,,,4,1,na,4,beginner,FishBase,12069,
+red-cherry-shrimp,Red Cherry Shrimp,Neocaridina davidi,freshwater,invertebrate,Atyidae,1.2,5,12,65,78,6.5,8,,,1,6,na,1,beginner,WoRMS,,1579333
+blue-dream-shrimp,Blue Dream Neocaridina Shrimp,Neocaridina davidi,freshwater,invertebrate,Atyidae,1.2,5,12,65,78,6.5,8,,,1,6,na,1,beginner,WoRMS,,1579333
+amano-shrimp,Amano Algae-Eating Shrimp,Caridina multidentata,freshwater,invertebrate,Atyidae,2,10,16,65,79,6.2,7.6,,,1,3,na,1,beginner,WoRMS,,586329
+crystal-red-shrimp,Crystal Red Bee Shrimp (CRS),Caridina logemanni,freshwater,invertebrate,Atyidae,1.1,5,12,66,74,5.8,6.8,,,1,6,na,1,advanced,WoRMS,,877335
+bamboo-filter-shrimp,Bamboo Fan Filter Shrimp,Atyopsis moluccensis,freshwater,invertebrate,Atyidae,3.5,20,24,70,80,6.5,7.6,,,1,1,na,3,intermediate,WoRMS,,586093
+ghost-shrimp,American Ghost (Glass) Shrimp,Palaemon paludosus,freshwater,invertebrate,Palaemonidae,1.5,5,12,65,80,6.8,7.8,,,1,4,na,1,beginner,WoRMS,,932400
+zebra-nerite-snail,Zebra Nerite Snail,Vittina natalensis,freshwater,invertebrate,Neritidae,1,5,12,70,80,7,8.2,,,1,1,na,1,beginner,WoRMS,,1353177
+mystery-snail,Gold / Ivory Mystery Snail,Pomacea diffusa,freshwater,invertebrate,Ampullariidae,2,10,16,68,80,7,8.2,,,1,1,na,1,beginner,WoRMS,,848365
+assassin-snail,Bumblebee Assassin Snail,Anentome helena,freshwater,invertebrate,Nassariidae,1,5,12,70,80,6.8,8,,,2,1,na,1,beginner,WoRMS,,1027029
+ramshorn-snail,Pink / Blue Ramshorn Snail,Planorbella duryi,freshwater,invertebrate,Planorbidae,0.8,5,12,65,80,7,8.2,,,1,3,na,1,beginner,WoRMS,,1001496
+malaysian-trumpet-snail,Malaysian Trumpet Snail,Melanoides tuberculata,freshwater,invertebrate,Thiaridae,1,5,12,68,82,7,8.2,,,1,4,na,1,beginner,WoRMS,,225694
+mexican-dwarf-crayfish,Orange Mexican Dwarf Crayfish (CPO),Cambarellus patzcuarensis,freshwater,invertebrate,Cambaridae,1.6,10,16,65,76,7,8.2,,,3,1,na,2,beginner,WoRMS,,885124
+anubias-barteri,Anubias Barteri,Anubias barteri,freshwater,plant,Araceae,8,5,12,68,84,6,8,,,1,1,na,1,beginner,Flowgrow,,
+anubias-nana-petite,Anubias Barteri var. Nana Petite,Anubias barteri var. nana petite,freshwater,plant,Araceae,2.5,5,12,68,84,6,8,,,1,1,na,1,beginner,Flowgrow,,
+java-fern,Java Fern,Microsorum pteropus,freshwater,plant,Polypodiaceae,10,5,12,65,82,6,7.8,,,1,1,na,1,beginner,Flowgrow,,
+java-fern-windelov,Windelov Crested Java Fern,Microsorum pteropus Windelov,freshwater,plant,Polypodiaceae,7,5,12,65,82,6,7.8,,,1,1,na,1,beginner,Tropica,,
+rotala-rotundifolia,Rotala Rotundifolia,Rotala rotundifolia,freshwater,plant,Lythraceae,14,10,16,68,82,6,7.6,,,1,1,na,1,beginner,Flowgrow,,
+rotala-hra,Rotala Rotundifolia H'ra,Rotala rotundifolia H'ra,freshwater,plant,Lythraceae,12,10,16,70,82,5.8,7.2,,,1,1,na,1,intermediate,Tropica,,
+monte-carlo-carpet,Monte Carlo Carpet,Micranthemum tweediei,freshwater,plant,Linderniaceae,1.5,5,12,68,79,6,7.4,,,1,1,na,1,intermediate,Tropica,,
+dwarf-baby-tears,Dwarf Baby Tears (HC Cuba),Micranthemum callitrichoides,freshwater,plant,Linderniaceae,1,5,12,68,78,5.8,7,,,1,1,na,1,advanced,Flowgrow,,
+amazon-sword,Amazon Sword,Echinodorus grisebachii,freshwater,plant,Alismataceae,18,29,30,70,84,6.2,7.8,,,1,1,na,1,beginner,Flowgrow,,
+jungle-vallisneria,Jungle Vallisneria,Vallisneria americana,freshwater,plant,Hydrocharitaceae,24,20,24,65,82,6.5,8.2,,,1,1,na,1,beginner,Flowgrow,,
+italian-vallisneria,Italian Vallisneria,Vallisneria spiralis,freshwater,plant,Hydrocharitaceae,16,15,20,65,82,6.5,8,,,1,1,na,1,beginner,Flowgrow,,
+cryptocoryne-wendtii,Cryptocoryne Wendtii Bronze,Cryptocoryne wendtii,freshwater,plant,Araceae,7,10,16,70,82,6,7.8,,,1,1,na,1,beginner,Tropica,,
+cryptocoryne-parva,Cryptocoryne Parva,Cryptocoryne parva,freshwater,plant,Araceae,2.5,5,12,68,82,6,7.6,,,1,1,na,1,beginner,Tropica,,
+bucephalandra-kedagang,Bucephalandra Kedagang,Bucephalandra sp. Kedagang,freshwater,plant,Araceae,4,5,12,68,82,6,7.6,,,1,1,na,1,beginner,Tropica,,
+bucephalandra-brownie-ghost,Bucephalandra Brownie Ghost,Bucephalandra sp. Brownie Ghost,freshwater,plant,Araceae,3,5,12,68,80,6,7.4,,,1,1,na,1,intermediate,GBIF,,
+java-moss,Java Moss,Taxiphyllum barbieri,freshwater,plant,Hypnaceae,4,5,12,60,84,5.5,8,,,1,1,na,1,beginner,Tropica,,
+christmas-moss,Christmas Moss,Vesicularia montagnei,freshwater,plant,Hypnaceae,4,5,12,65,79,6,7.6,,,1,1,na,1,beginner,Tropica,,
+ludwigia-super-red,Ludwigia Palustris Super Red,Ludwigia palustris Super Red,freshwater,plant,Onagraceae,14,10,16,68,82,6,7.6,,,1,1,na,1,beginner,Flowgrow,,
+dwarf-hairgrass,Dwarf Hairgrass,Eleocharis acicularis Mini,freshwater,plant,Cyperaceae,2.5,5,12,65,79,6,7.5,,,1,1,na,1,intermediate,Tropica,,
+alternanthera-reineckii-mini,Alternanthera Reineckii Mini,Alternanthera reineckii Mini,freshwater,plant,Amaranthaceae,4.5,10,16,68,80,6,7.4,,,1,1,na,1,intermediate,Tropica,,
+staurogyne-repens,Staurogyne Repens,Staurogyne repens,freshwater,plant,Acanthaceae,3,5,12,68,82,6,7.6,,,1,1,na,1,beginner,Flowgrow,,
+red-root-floater,Red Root Floater,Phyllanthus fluitans,freshwater,plant,Phyllanthaceae,2,5,12,70,82,6,7.6,,,1,1,na,1,beginner,Flowgrow,,
